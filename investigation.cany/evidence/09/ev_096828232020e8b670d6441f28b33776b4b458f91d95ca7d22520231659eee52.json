@@ -1,0 +1,54 @@
+{
+  "id": "ev_096828232020e8b670d6441f28b33776b4b458f91d95ca7d22520231659eee52",
+  "subject": {
+    "kind": "script",
+    "sha256": "1eb3834006ab081aa04220aca41b09626e73de183f560dc75e2bb16428b41f2f",
+    "name": "index.html"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 80,
+    "offset": 640,
+    "path": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\index.html"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 224121,
+    "lines": 80,
+    "more": true,
+    "offset": 640,
+    "path": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\index.html",
+    "replaced_sequences": 0,
+    "text": "    if (text.length > 400) text = text.slice(-200);\n    return out;\n  };\n}\n\nfunction describe(said) {\n  const m = /^st m=(\\d) f=([0-9a-f]{8}) rssi=([0-9a-f]{3}) open=(\\d) sq=(\\d)(?: tx=(\\d))?$/.exec(said);\n  if (!m) return null;\n  const f = parseInt(m[2], 16);\n  if (m[6] === \"1\") return \"TRANSMITTING on \" + (f / 100000).toFixed(4) + \" MHz\";\n  if (m[1] === \"2\") return \"FM broadcast \" + (f / 10).toFixed(1) + \" MHz\";\n  return (f / 100000).toFixed(4) + \" MHz, signal \" + parseInt(m[3], 16) + (m[4] === \"1\" ? \", receiving\" : \", quiet\") + \", squelch \" + m[5];\n}\n\n// The whole run. control.done is set by the Done button.\nasync function run(port, control) {\n  const img = programImage();\n  const link = await openLink(port);\n  result.verdict = null; result.lines.length = 0; result.events.length = 0; result.presses = 0;\n  result.blocks = 0; result.heardBytes = 0; result.firstHeard = \"\"; result.afterSilence = null;\n  result.failures.length = 0; result.entry = null; delete result.chip; delete result.lineGlitches;   // one report file describes one run\n  try {\n    ui.say(\"Looking for the radio…\");\n    let c = await catchLoader(link, 0, TIMING.look);\n    if (c.status === null) {\n      ui.ask(\"Turn the radio off, wait two seconds, then turn it on normally (no buttons). Then just wait.\");\n      c = await catchLoader(link, 0, TIMING.find);\n    }\n    if (c.status === null) throw new Error(\"NOT_FOUND\");\n    result.entry = c;\n    ui.say(\"Radio found. Loading the firmware…\");\n    const total = Math.ceil(img.length / PKG) + 1;\n    await storeImage(link, img, (k) => ui.progress(k, total));\n    await finish(link, []);\n    ui.say(\"Loaded. Waiting for the radio to get ready…\");\n    const next = lineReader(link);\n    const until = performance.now() + TIMING.listen;\n    let ready = false;\n    while (!ready && performance.now() < until) {\n      for (const said of await next(TIMING.listenStep)) {\n        result.lines.push(said); log(\"radio: \" + said);\n        if (/^chip /.test(said)) { ready = true; result.chip = said; }\n      }\n    }\n    ui.progress(total, total);\n    if (!ready) {\n      result.verdict = result.lines.length ? \"STOPPED_EARLY\" : \"SILENT\";\n      if (result.verdict === \"SILENT\") {\n        // Did the loader start the program at all? See the screen-test page for the reasoning.\n        const probe = await catchLoader(link, 0, 3000);\n        result.afterSilence = { status: probe.status, t: probe.t };\n        if (probe.status === 0xE5) result.verdict = \"NOT_STARTED\";\n        if (probe.status !== null) await finish(link, []);\n      }\n      return result;\n    }\n    // Record what the program reports while the keys are pressed.\n    ui.ready();\n    const t0 = performance.now();\n    let lastHeard = t0, warned = false;\n    ui.ask(\"Loaded and running. Click Done, then unplug the cable from the radio to hear it.\");\n    while (!control.done && performance.now() - t0 < TIMING.capture) {\n      const lines = await next(TIMING.listenStep);\n      const now = performance.now();\n      if (lines.length) { lastHeard = now; warned = false; }\n      for (const said of lines) {\n        if (/^tick /.test(said)) continue;\n        result.events.push([Math.round(now - t0), said]);\n        const what = describe(said);\n        if (what) result.presses++;\n        if (what) ui.ask(\"Running: \" + what + \". Click Done, then unplug the cable to hear it.\"); else log(\"radio: \" + said);\n      }\n      if (!warned && now - lastHeard > TIMING.quiet) {\n        warned = true;\n        ui.ask(\"Nothing heard from the radio for a while. Check it is still on and the cable is in. Click Done to stop.\");\n      }\n    }\n    result.verdict = \"CAPTURED\";\n    return result;\n  } finally { result.lineGlitches = link.lineErrors; await link.close(); log(\"port closed\"); }\n",
+    "total_lines": 864
+  },
+  "summary": "index.html: lines 641–720 of 864 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 80,
+    "total": 864,
+    "next_offset": 720
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\index.html"
+    }
+  ],
+  "links": []
+}

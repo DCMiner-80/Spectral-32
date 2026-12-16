@@ -1,0 +1,407 @@
+{
+  "id": "ev_58a76c7d3541e2b965b4c7e502aa1a661653eff91f11e36ea22a90d755a7e876",
+  "subject": {
+    "kind": "directory",
+    "sha256": "3ed1438aa626181364a1345d0c409a5aec4a7bdeba418047982c66ab622278ad",
+    "name": "craft-anything-extract-2930a2338c708dbc"
+  },
+  "operation": "core_evidence_browse",
+  "params": {
+    "show": {
+      "fields": [
+        "path",
+        "size",
+        "kind"
+      ],
+      "kind": "rows",
+      "limit": 69,
+      "list": "entries"
+    },
+    "source": {
+      "evidence_id": "ev_eb260fd899be8e364772c1ebc42779e55f5956661cf6a97986408c6d5d01c223",
+      "kind": "saved"
+    }
+  },
+  "result": {
+    "coverage": {
+      "at_end": true,
+      "examined": 69,
+      "next_offset": null,
+      "status": "page",
+      "total": 69
+    },
+    "from_evidence": "ev_eb260fd899be8e364772c1ebc42779e55f5956661cf6a97986408c6d5d01c223",
+    "from_tool": "core_archive_show",
+    "shown": {
+      "items": [
+        {
+          "kind": "directory",
+          "path": "wavex-uv32-9.0",
+          "size": 0
+        },
+        {
+          "kind": "text",
+          "path": "wavex-uv32-9.0/.gitattributes",
+          "size": 30
+        },
+        {
+          "kind": "directory",
+          "path": "wavex-uv32-9.0/.github",
+          "size": 0
+        },
+        {
+          "kind": "text",
+          "path": "wavex-uv32-9.0/.github/FUNDING.yml",
+          "size": 61
+        },
+        {
+          "kind": "directory",
+          "path": "wavex-uv32-9.0/.github/ISSUE_TEMPLATE",
+          "size": 0
+        },
+        {
+          "kind": "text",
+          "path": "wavex-uv32-9.0/.github/ISSUE_TEMPLATE/radio-report.md",
+          "size": 272
+        },
+        {
+          "kind": "directory",
+          "path": "wavex-uv32-9.0/.github/workflows",
+          "size": 0
+        },
+        {
+          "kind": "text",
+          "path": "wavex-uv32-9.0/.github/workflows/build.yml",
+          "size": 1106
+        },
+        {
+          "kind": "text",
+          "path": "wavex-uv32-9.0/.gitignore",
+          "size": 48
+        },
+        {
+          "kind": "text",
+          "path": "wavex-uv32-9.0/CHANGELOG.md",
+          "size": 26670
+        },
+        {
+          "kind": "text",
+          "path": "wavex-uv32-9.0/LICENSE",
+          "size": 35149
+        },
+        {
+          "kind": "text",
+          "path": "wavex-uv32-9.0/README.md",
+          "size": 13753
+        },
+        {
+          "kind": "directory",
+          "path": "wavex-uv32-9.0/assets",
+          "size": 0
+        },
+        {
+          "kind": "png",
+          "path": "wavex-uv32-9.0/assets/social-preview.png",
+          "size": 70038
+        },
+        {
+          "kind": "png",
+          "path": "wavex-uv32-9.0/assets/wavex-logo.png",
+          "size": 14230
+        },
+        {
+          "kind": "directory",
+          "path": "wavex-uv32-9.0/docs",
+          "size": 0
+        },
+        {
+          "kind": "text",
+          "path": "wavex-uv32-9.0/docs/BLUETOOTH.md",
+          "size": 3490
+        },
+        {
+          "kind": "text",
+          "path": "wavex-uv32-9.0/docs/FEATURES.md",
+          "size": 13610
+        },
+        {
+          "kind": "text",
+          "path": "wavex-uv32-9.0/docs/HARDWARE.md",
+          "size": 11618
+        },
+        {
+          "kind": "directory",
+          "path": "wavex-uv32-9.0/firmware",
+          "size": 0
+        },
+        {
+          "kind": "binary",
+          "path": "wavex-uv32-9.0/firmware/wavex-uv32-6.8.bin",
+          "size": 119808
+        },
+        {
+          "kind": "binary",
+          "path": "wavex-uv32-9.0/firmware/wavex-uv32-7.3.bin",
+          "size": 113200
+        },
+        {
+          "kind": "binary",
+          "path": "wavex-uv32-9.0/firmware/wavex-uv32-7.4.bin",
+          "size": 115064
+        },
+        {
+          "kind": "binary",
+          "path": "wavex-uv32-9.0/firmware/wavex-uv32-8.0.bin",
+          "size": 122692
+        },
+        {
+          "kind": "binary",
+          "path": "wavex-uv32-9.0/firmware/wavex-uv32-8.1.bin",
+          "size": 122432
+        },
+        {
+          "kind": "binary",
+          "path": "wavex-uv32-9.0/firmware/wavex-uv32-8.2.bin",
+          "size": 122808
+        },
+        {
+          "kind": "binary",
+          "path": "wavex-uv32-9.0/firmware/wavex-uv32-8.3.bin",
+          "size": 122824
+        },
+        {
+          "kind": "binary",
+          "path": "wavex-uv32-9.0/firmware/wavex-uv32-8.4.bin",
+          "size": 122748
+        },
+        {
+          "kind": "binary",
+          "path": "wavex-uv32-9.0/firmware/wavex-uv32-8.5.bin",
+          "size": 119504
+        },
+        {
+          "kind": "binary",
+          "path": "wavex-uv32-9.0/firmware/wavex-uv32-8.5a.bin",
+          "size": 120052
+        },
+        {
+          "kind": "binary",
+          "path": "wavex-uv32-9.0/firmware/wavex-uv32-8.5b.bin",
+          "size": 114016
+        },
+        {
+          "kind": "binary",
+          "path": "wavex-uv32-9.0/firmware/wavex-uv32-8.5c.bin",
+          "size": 115680
+        },
+        {
+          "kind": "binary",
+          "path": "wavex-uv32-9.0/firmware/wavex-uv32-8.5e.bin",
+          "size": 119972
+        },
+        {
+          "kind": "binary",
+          "path": "wavex-uv32-9.0/firmware/wavex-uv32-8.5f.bin",
+          "size": 120596
+        },
+        {
+          "kind": "binary",
+          "path": "wavex-uv32-9.0/firmware/wavex-uv32-9.0.bin",
+          "size": 122664
+        },
+        {
+          "kind": "html",
+          "path": "wavex-uv32-9.0/index.html",
+          "size": 224121
+        },
+        {
+          "kind": "html",
+          "path": "wavex-uv32-9.0/link.html",
+          "size": 76736
+        },
+        {
+          "kind": "directory",
+          "path": "wavex-uv32-9.0/screenshots",
+          "size": 0
+        },
+        {
+          "kind": "png",
+          "path": "wavex-uv32-9.0/screenshots/apps.png",
+          "size": 7893
+        },
+        {
+          "kind": "png",
+          "path": "wavex-uv32-9.0/screenshots/auto-tone.png",
+          "size": 7677
+        },
+        {
+          "kind": "png",
+          "path": "wavex-uv32-9.0/screenshots/banner.png",
+          "size": 150597
+        },
+        {
+          "kind": "png",
+          "path": "wavex-uv32-9.0/screenshots/fm-watch.png",
+          "size": 6199
+        },
+        {
+          "kind": "png",
+          "path": "wavex-uv32-9.0/screenshots/home.png",
+          "size": 7425
+        },
+        {
+          "kind": "png",
+          "path": "wavex-uv32-9.0/screenshots/repeaters.png",
+          "size": 11596
+        },
+        {
+          "kind": "png",
+          "path": "wavex-uv32-9.0/screenshots/settings.png",
+          "size": 8688
+        },
+        {
+          "kind": "png",
+          "path": "wavex-uv32-9.0/screenshots/smeter.png",
+          "size": 7778
+        },
+        {
+          "kind": "directory",
+          "path": "wavex-uv32-9.0/src",
+          "size": 0
+        },
+        {
+          "kind": "text",
+          "path": "wavex-uv32-9.0/src/au_cb.h",
+          "size": 1135
+        },
+        {
+          "kind": "text",
+          "path": "wavex-uv32-9.0/src/build.sh",
+          "size": 866
+        },
+        {
+          "kind": "text",
+          "path": "wavex-uv32-9.0/src/channels.csv",
+          "size": 2840
+        },
+        {
+          "kind": "text",
+          "path": "wavex-uv32-9.0/src/chans.h",
+          "size": 4874
+        },
+        {
+          "kind": "text",
+          "path": "wavex-uv32-9.0/src/compact_fonts.py",
+          "size": 2699
+        },
+        {
+          "kind": "text",
+          "path": "wavex-uv32-9.0/src/fontfrq.h",
+          "size": 5783
+        },
+        {
+          "kind": "text",
+          "path": "wavex-uv32-9.0/src/fonts.h",
+          "size": 24505
+        },
+        {
+          "kind": "text",
+          "path": "wavex-uv32-9.0/src/gen_chans.py",
+          "size": 2702
+        },
+        {
+          "kind": "text",
+          "path": "wavex-uv32-9.0/src/gen_fonts.py",
+          "size": 2103
+        },
+        {
+          "kind": "text",
+          "path": "wavex-uv32-9.0/src/icons.h",
+          "size": 3626
+        },
+        {
+          "kind": "text",
+          "path": "wavex-uv32-9.0/src/icons36.h",
+          "size": 13624
+        },
+        {
+          "kind": "text",
+          "path": "wavex-uv32-9.0/src/link.ld",
+          "size": 873
+        },
+        {
+          "kind": "text",
+          "path": "wavex-uv32-9.0/src/logo.h",
+          "size": 2876
+        },
+        {
+          "kind": "text",
+          "path": "wavex-uv32-9.0/src/main.c",
+          "size": 464729
+        },
+        {
+          "kind": "text",
+          "path": "wavex-uv32-9.0/src/pager_app.h",
+          "size": 11512
+        },
+        {
+          "kind": "text",
+          "path": "wavex-uv32-9.0/src/pocsag_history.h",
+          "size": 920
+        },
+        {
+          "kind": "text",
+          "path": "wavex-uv32-9.0/src/pocsag_rx.h",
+          "size": 3009
+        },
+        {
+          "kind": "text",
+          "path": "wavex-uv32-9.0/src/start.S",
+          "size": 646
+        },
+        {
+          "kind": "text",
+          "path": "wavex-uv32-9.0/src/t9dict.h",
+          "size": 5518
+        },
+        {
+          "kind": "directory",
+          "path": "wavex-uv32-9.0/tests",
+          "size": 0
+        },
+        {
+          "kind": "text",
+          "path": "wavex-uv32-9.0/tests/test_au_cb.c",
+          "size": 901
+        },
+        {
+          "kind": "text",
+          "path": "wavex-uv32-9.0/tests/test_pocsag_rx.c",
+          "size": 3480
+        }
+      ],
+      "list": "entries",
+      "offset": 0,
+      "total": 69
+    }
+  },
+  "summary": "Part of core_archive_show evidence (page).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 69,
+    "total": 69
+  },
+  "locations": [],
+  "links": [
+    "ev_eb260fd899be8e364772c1ebc42779e55f5956661cf6a97986408c6d5d01c223"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ev_defaf69dcbfb92b10989ad571900912dc6287f1c729ee26fb3f91a428806198b",
+  "subject": {
+    "kind": "text",
+    "sha256": "3e5565f774c66dc927175baddc027499da4eb136a853270366d4d6717338572a",
+    "name": "main.c"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 150,
+    "offset": 11500,
+    "path": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\src\\main.c"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 464729,
+    "lines": 150,
+    "more": true,
+    "offset": 11500,
+    "path": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\src\\main.c",
+    "replaced_sequences": 0,
+    "text": "        uint8_t *b = (uint8_t *)0x20003400u;\n        uint32_t woke = xf_wake();\n        bl_on();\n        for (uint32_t y = 0; y < HEIGHT; y++) {\n            xf_read(PIC_BASE + y * 480u, b, 480);\n            lcd_window(0, y, WIDTH, 1);\n            for (uint32_t i = 0; i < 480u; i++)\n                wr_byte(b[i]);\n            R32(GPIOC + BSRR) = LCD_CS;\n        }\n        if (woke)\n            hw_release();\n        y0 = 276;\n    } else {\n    half_disc(120, 126, 8, C_YEL, 1);                                /* the antenna */\n    lcd_rect(117, 134, 6, 43, C_CYAN);\n    lcd_rect(105, 177, 30, 5, C_CYAN);\n    lcd_rect(96, 187, 48, 3, C_BLUE);\n    for (uint32_t y = 0; y < 52; y++) {                                /* the name */\n        uint32_t start = 0, on = 0;\n        for (uint32_t x = 0; x <= 140; x++) {\n            uint32_t bit = x < 140u && ((logo_word[y][x >> 3] >> (7u - (x & 7u))) & 1u);\n            if (bit && !on) { start = x; on = 1; }\n            if (!bit && on) { lcd_rect(50 + start, 205 + y, x - start, 1, C_TEXT); on = 0; }\n        }\n    }\n    if (!(stu_fl & 4u))\n        text(&F_MED, 60, 268, \"UV-32 RADIO\", C_DIM, C_BG);\n    lcd_rect(82, 312, 76, 3, C_CYAN);\n    if (stu_fl & 4u)                               /* 9.0: the version at a glance (Parsons): under the name, or in the\n                                                      corner when a call sign takes that place; not over a Studio picture */\n        text(&F_S8, 164, 4, \"WaveX \" FW_VER, C_DIM, C_BG);\n    else\n        text_c(&F_S8, 292, \"WaveX \" FW_VER, C_DIM, C_BG);\n    }\n    if (stu_fl & 4u) {                             /* the call sign, and under it Studio's second line */\n        char *t = xr(STU_BASE + 0x34u, 36, 0);\n        uint32_t two;\n        t[36] = t[11] = 0;\n        two = t[12] != 0;\n        if (y0 == 276u) {                          /* 8.5: over a picture: one even band along the bottom edge,\n                                                      not a box around each line */\n            uint32_t top = two ? 320u - 22u - 17u - 3u : 320u - 22u - 3u;\n            lcd_rect(0, top, 240, 320u - top, C_BG);\n            y0 = top + 2u;\n        }\n        text_c(&F_MED, y0, t, C_TEXT, C_BG);\n        if (two)\n            text_c(&F_SML, y0 + 22u, t + 12, C_DIM, C_BG);\n    }\n    bl_on();\n}\n\n/* After the radio chip is set up (the speaker path only works then, as speech found): jingle and waves. */\nstatic void boot_play(void)\n{\n    static const uint16_t notes[7][2] = { { 523, 160 }, { 0, 40 }, { 659, 170 }, { 0, 40 }, { 784, 190 }, { 0, 40 }, { 1047, 480 } };\n    rf_write(0x30, 0x0000);\n    /* sound: timer 1 as speech sets it up */\n    for (uint32_t tries = 0; tries < 2; tries++) {   /* the same start as speech; again if the timer did not run */\n        spk_begin(1999u, 1000u);\n        tts_dead = 0;\n        boot_note(0, 30);\n        if (!tts_dead)\n            break;\n        delay_ms(50);\n    }\n    if (stu_nj || (stu_fl & 2u))                   /* 8.5: an own jingle or picture: no waves over it */\n        stu_play(notes[0], 7, 0x58, stu_nj);\n    else\n    for (uint32_t i = 0; i < 7; i++) {\n        boot_note(notes[i][0], notes[i][1]);\n        if (i == 1) boot_wave(34, C_GREEN);                          /* the waves go out with the notes */\n        if (i == 3) boot_wave(52, C_BLUE);\n        if (i == 5) boot_wave(70, C_CYAN);\n        if (i == 5) { boot_wave(52, C_BLUE); boot_wave(34, C_GREEN); }\n    }\n    R32(GPIOC + BRR) = SPK;\n    R32(TIM1_BASE + 0x00) = 0;\n    R32(TIM1_BASE + 0x44) = 0;\n    R32(GPIOA + 0x00) = R32(GPIOA + 0x00) & ~(3u << 22);\n    delay_ms(300);\n    rf_tune();\n}\n\nvoid main_c(void)\n{\n    uint32_t last = K_NONE, stable = 0, tick = 0, r30, hold_key = K_NONE;   /* K_NONE: no key is being timed (Back is key 0) */\n\n    SYST_CSR = 0;\n    SYST_RVR = 96000u - 1u;\n    SYST_CVR = 0;\n    SYST_CSR = 5;\n    pins_init();\n    ck_init();\n    make_input_pullup(GPIOC, 8);\n    make_input_pullup(GPIOC, 9);\n    R32(GPIOA + BSRR) = FM_SEL;\n    make_output(GPIOA, 13);\n    R32(GPIOF + BSRR) = FM_SDA | FM_SCL;\n    make_output(GPIOF, 4);\n    make_output(GPIOF, 5);\n#ifdef WX_PAGER_PREVIEW\n    say(\"uv32 fw \" FW_VER \" POCSAG preview\");\n#else\n    say(\"uv32 fw \" FW_VER);\n#endif\n    lcd_init();\n    lcd_clear();\n    sql = 3;\n    step_i = 2;\n    fm = 949;\n    mode = M_CH;\n    chx_init();                                   /* 8.4: a channel list in the memory chip, if one was loaded */\n    for (ch = 0; ch + 1 < NCHAN && CH(ch).f != 16255000u; ch++)     /* start on the weather channel if the list has it */\n        ;\n    if (CH(ch).f != 16255000u)                      /* 8.5: or on the first channel */\n        ch = 0;\n    freq = CH(ch).f;\n    other.mode = M_VFO;                           /* side B starts as a VFO on 146.520 */\n    other.freq = 14652000u;\n    tz12 = 12;                                    /* UTC until set otherwise (Settings > Zone) */\n    saver_off = 1;                                 /* battery saver: off unless switched on in Settings */\n    fmw_off = 1u;                                 /* 8.5: FM watch Off unless saved On */\n    set_load();                                   /* then whatever was saved last time */\n    if (mode == M_CH) {\n        if (ch_hide(ch))\n            bump(1);\n        freq = CH(ch).f;\n        ch_mp = CH(ch).mp;                          /* apply the memory's modulation and power before the first tune */\n    }\n    pal_load();\n    lcd_clear();\n    boot_show();                                  /* stays up until the home screen is drawn */\n    if (mode == M_VFO)\n        rp_match();\n    wp_load();\n    batt_init();\n    batt_read();\n    {                                              /* 8.4c: Settings > Chip, from the offsets page */\n        volatile const uint16_t *pg = (volatile const uint16_t *)OF_PAGE;\n        if (pg[511] == OF_MAGIC && pg[CHIP_WORD] == 1u)\n            chip_set = 1;\n        if (pg[511] == OF_MAGIC && pg[MIC_WORD] >= 1u && pg[MIC_WORD] <= 6u)\n            mic_lv = (uint8_t)pg[MIC_WORD];\n        if (pg[511] == OF_MAGIC && pg[BEEP_WORD] >= 1u && pg[BEEP_WORD] <= 4u)\n            beep_m = (uint8_t)(pg[BEEP_WORD] - 1u);\n        if (pg[511] == OF_MAGIC && pg[DCSI_WORD] == 2u)\n            dcs_inv = 1;\n        if (pg[511] == OF_MAGIC && (pg[SND_WORD] == 1u || pg[SND_WORD] == 2u))\n",
+    "total_lines": 12117
+  },
+  "summary": "main.c: lines 11501–11650 of 12117 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 150,
+    "total": 12117,
+    "next_offset": 11650
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\src\\main.c"
+    }
+  ],
+  "links": []
+}

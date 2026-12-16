@@ -1,0 +1,55 @@
+{
+  "id": "ev_77795e9d3e5aafd453c264ac7016c9300613448e6645a4fcbbf4445cebebb6a2",
+  "subject": {
+    "kind": "raw-binary",
+    "sha256": "70d8f96955522fc78226e72eff444682b2d0d9102a1599a7993815beb809cc5f",
+    "name": "wavex-uv32-9.0.bin"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0x08001011"
+  },
+  "result": {
+    "engine": "ghidra",
+    "engine_entry": "0x0",
+    "entry": "0x8001011",
+    "function": "MasterStackPointer",
+    "pseudo_code": "\r\nvoid MasterStackPointer(void)\r\n\r\n{\r\n  undefined *puVar1;\r\n  undefined4 *puVar2;\r\n  \r\n  puVar1 = Reserved6;\r\n  disableIRQinterrupts();\r\n  for (puVar2 = (undefined4 *)Reserved5; puVar2 < puVar1; puVar2 = puVar2 + 1) {\r\n    *puVar2 = 0;\r\n  }\r\n  func_0x000000f8();\r\n  do {\r\n                    /* WARNING: Do nothing block with infinite loop */\r\n  } while( true );\r\n}\r\n\r\n",
+    "signature": "void MasterStackPointer(void);"
+  },
+  "summary": "Pseudo-C for MasterStackPointer from the Deep engine (18 lines).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "ghidra",
+    "engine_version": "12.2",
+    "host": "windows-x86_64",
+    "language_id": "ARM:LE:32:Cortex"
+  },
+  "limitations": [
+    {
+      "code": "deep_engine",
+      "message": "the pseudo-C comes from the external Deep engine (Ghidra), not the original source"
+    },
+    {
+      "code": "engine_rebased",
+      "message": "Ghidra loaded this program at 0x0, not where the built-in engine reads it (0x8001011); entry is the built-in address, engine_entry Ghidra's, and the addresses in Ghidra's names inside the pseudo-C (FUN_…, DAT_…) are Ghidra's"
+    },
+    {
+      "code": "made_on_demand",
+      "message": "Ghidra's analysis had no function here, so it made one starting at this address (for this session, never saved); its bounds come from following the code from there"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x8001011"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

@@ -1,0 +1,139 @@
+{
+  "id": "ev_32b34564d09473700a77b2145ac71b6f1485bee220a78e9f576c3c6ba348d7de",
+  "subject": {
+    "kind": "raw-binary",
+    "sha256": "70d8f96955522fc78226e72eff444682b2d0d9102a1599a7993815beb809cc5f",
+    "name": "wavex-uv32-9.0.bin"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 200,
+    "mode": "literal",
+    "offset": 0,
+    "pattern": "FM"
+  },
+  "result": {
+    "matches": [
+      {
+        "address": "0x8007e13",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "%,\"`H)FmL"
+      },
+      {
+        "address": "0x800e606",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "A fM45(r\t "
+      },
+      {
+        "address": "0x8016e5a",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "Narrow FM"
+      },
+      {
+        "address": "0x8016f51",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "FM Radio"
+      },
+      {
+        "address": "0x801765f",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "FM watch"
+      },
+      {
+        "address": "0x8017954",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "Scanning FM"
+      },
+      {
+        "address": "0x80179ee",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "FM broadcast"
+      },
+      {
+        "address": "0x8017a07",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "FM  TONE"
+      },
+      {
+        "address": "0x8017b4f",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": " fm="
+      },
+      {
+        "address": "0x8017c43",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "FM RADIO"
+      },
+      {
+        "address": "0x8017ddc",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "Wide FM"
+      },
+      {
+        "address": "0x80180a5",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "FM radio"
+      }
+    ],
+    "total": 12
+  },
+  "summary": "12 strings match \"FM\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 12,
+    "total": 12
+  },
+  "locations": [],
+  "links": []
+}

@@ -1,0 +1,53 @@
+{
+  "id": "ev_193a133154a2fcc9adbae34f43380329b76b159e836b6305842a50757ea89aaa",
+  "subject": {
+    "kind": "text",
+    "sha256": "7882fd4210f4987835c9eddaf1ae00c0391ed11cd5968081965f37490228612f",
+    "name": "ARM.ldefs"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 86,
+    "offset": 380,
+    "path": "C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra\\ghidra_12.2_PUBLIC\\Ghidra\\Processors\\ARM\\data\\languages\\ARM.ldefs"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 19966,
+    "lines": 86,
+    "more": false,
+    "offset": 380,
+    "path": "C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra\\ghidra_12.2_PUBLIC\\Ghidra\\Processors\\ARM\\data\\languages\\ARM.ldefs",
+    "replaced_sequences": 0,
+    "text": "            endian=\"little\"\n            size=\"32\"\n            variant=\"v4t\"\n            version=\"1.108\"\n            slafile=\"ARM4t_le.sla\"\n            processorspec=\"ARMt_v45.pspec\"\n            manualindexfile=\"../manuals/ARM.idx\"\n            id=\"ARM:LE:32:v4t\"> \n    <description>Generic ARM/Thumb v4 little endian (T-variant)</description>\n    <compiler name=\"default\" spec=\"ARM_v45.cspec\" id=\"default\"/>\n    <compiler name=\"APCS\" spec=\"ARM_apcs.cspec\" id=\"apcs\"/>\n    <external_name tool=\"gnu\" name=\"armv4t\"/>\n    <external_name tool=\"gdis.disassembler.options.file\" name=\"ARM.gdis\"/>\n    <external_name tool=\"IDA-PRO\" name=\"arm\"/>\n    <external_name tool=\"DWARF.register.mapping.file\" name=\"ARM.dwarf\"/>\n    <external_name tool=\"qemu\" name=\"qemu-arm\"/>\n    <external_name tool=\"qemu_system\" name=\"qemu-system-arm\"/>\n  </language>\n\n  <language processor=\"ARM\"\n            endian=\"big\"\n            size=\"32\"\n            variant=\"v4t\"\n            version=\"1.108\"\n            slafile=\"ARM4t_be.sla\"\n            processorspec=\"ARMt_v45.pspec\"\n            manualindexfile=\"../manuals/ARM.idx\"\n            id=\"ARM:BE:32:v4t\">\n    <description>Generic ARM/Thumb v4 big endian (T-variant)</description>\n    <compiler name=\"default\" spec=\"ARM_v45.cspec\" id=\"default\"/>\n    <compiler name=\"APCS\" spec=\"ARM_apcs.cspec\" id=\"apcs\"/>\n    <external_name tool=\"gnu\" name=\"armv4t\"/>\n    <external_name tool=\"gdis.disassembler.options.file\" name=\"ARM.gdis\"/>\n    <external_name tool=\"IDA-PRO\" name=\"armb\"/>\n    <external_name tool=\"DWARF.register.mapping.file\" name=\"ARM.dwarf\"/>\n    <external_name tool=\"qemu\" name=\"qemu-armeb\"/>\n    <external_name tool=\"qemu_system\" name=\"qemu-system-arm\"/>\n  </language>\n\n  <language processor=\"ARM\"\n            endian=\"little\"\n            size=\"32\"\n            variant=\"v4\"\n            version=\"1.108\"\n            slafile=\"ARM4_le.sla\"\n            processorspec=\"ARM_v45.pspec\"\n            manualindexfile=\"../manuals/ARM.idx\"\n            id=\"ARM:LE:32:v4\">\n    <description>Generic ARM v4 little endian</description>\n    <compiler name=\"default\" spec=\"ARM_v45.cspec\" id=\"default\"/>\n    <compiler name=\"APCS\" spec=\"ARM_apcs.cspec\" id=\"apcs\"/>\n    <external_name tool=\"gnu\" name=\"armv4\"/>\n    <external_name tool=\"gnu\" name=\"armv2\"/>\n    <external_name tool=\"gnu\" name=\"armv2a\"/>\n    <external_name tool=\"gnu\" name=\"armv3\"/>\n    <external_name tool=\"gnu\" name=\"armv3m\"/>\n    <external_name tool=\"IDA-PRO\" name=\"arm\"/>\n    <external_name tool=\"DWARF.register.mapping.file\" name=\"ARM.dwarf\"/>\n    <external_name tool=\"qemu\" name=\"qemu-arm\"/>\n    <external_name tool=\"qemu_system\" name=\"qemu-system-arm\"/>\n  </language>\n\n  <language processor=\"ARM\"\n            endian=\"big\"\n            size=\"32\"\n            variant=\"v4\"\n            version=\"1.108\"\n            slafile=\"ARM4_be.sla\"\n            processorspec=\"ARM_v45.pspec\"\n            manualindexfile=\"../manuals/ARM.idx\"\n            id=\"ARM:BE:32:v4\">\n    <description>Generic ARM v4 big endian</description>\n    <compiler name=\"default\" spec=\"ARM_v45.cspec\" id=\"default\"/>\n    <compiler name=\"APCS\" spec=\"ARM_apcs.cspec\" id=\"apcs\"/>\n    <external_name tool=\"gnu\" name=\"armv4\"/>\n    <external_name tool=\"gnu\" name=\"armv2\"/>\n    <external_name tool=\"gnu\" name=\"armv2a\"/>\n    <external_name tool=\"gnu\" name=\"armv3\"/>\n    <external_name tool=\"gnu\" name=\"armv3m\"/>\n    <external_name tool=\"IDA-PRO\" name=\"armb\"/>\n    <external_name tool=\"DWARF.register.mapping.file\" name=\"ARM.dwarf\"/>\n    <external_name tool=\"qemu\" name=\"qemu-armeb\"/>\n    <external_name tool=\"qemu_system\" name=\"qemu-system-arm\"/>\n  </language>\n  \n</language_definitions>\n",
+    "total_lines": 466
+  },
+  "summary": "ARM.ldefs: lines 381–466 of 466 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 86,
+    "total": 466
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra\\ghidra_12.2_PUBLIC\\Ghidra\\Processors\\ARM\\data\\languages\\ARM.ldefs"
+    }
+  ],
+  "links": []
+}

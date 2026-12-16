@@ -1,0 +1,58 @@
+{
+  "id": "ev_1c471e581f6f3f6a05f0ea48aa872eeae32fc52803e7e8a0b5b823a2556c9a09",
+  "subject": {
+    "kind": "raw-binary",
+    "sha256": "70d8f96955522fc78226e72eff444682b2d0d9102a1599a7993815beb809cc5f",
+    "name": "wavex-uv32-9.0.bin"
+  },
+  "operation": "native_function_show",
+  "params": {
+    "function": "0x08001000"
+  },
+  "result": {
+    "basic_blocks": 1,
+    "body_ranges": [
+      [
+        "0x8001000",
+        "0x8001068"
+      ]
+    ],
+    "callers": 0,
+    "calls_out": 0,
+    "default_name": "entry",
+    "discovered_by": "entry_point",
+    "end": "0x8001068",
+    "entry": "0x8001000",
+    "instructions": 26,
+    "jump_tables": [],
+    "name": "entry",
+    "name_source": "entry_point",
+    "returns": false,
+    "signature": "int64_t entry(int64_t r0, int64_t r1, int64_t r3)",
+    "size": 104,
+    "tail_calls": 0,
+    "thunk_of": null,
+    "truncated": false,
+    "unresolved_indirect_jumps": 0
+  },
+  "summary": "entry at 0x8001000: 104 bytes in 1 blocks.",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x8001000"
+    }
+  ],
+  "links": []
+}

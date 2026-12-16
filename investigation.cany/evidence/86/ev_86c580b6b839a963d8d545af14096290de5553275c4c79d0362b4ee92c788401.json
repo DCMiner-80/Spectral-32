@@ -1,0 +1,47 @@
+{
+  "id": "ev_86c580b6b839a963d8d545af14096290de5553275c4c79d0362b4ee92c788401",
+  "subject": {
+    "kind": "zip",
+    "sha256": "bb1381bde34bde6cbf62a4bedf601acb179d34c736c4b11982e98d636783695b",
+    "name": "wavex-uv32-9.0.zip"
+  },
+  "operation": "core_target_triage",
+  "params": {
+    "path": "C:\\Users\\Dcimi\\Downloads\\wavex-uv32-9.0.zip"
+  },
+  "result": {
+    "description": "A ZIP archive",
+    "kind": "zip",
+    "next_steps": [
+      {
+        "tool": "core_archive_show",
+        "why": "list what's inside"
+      }
+    ],
+    "plain_english": "wavex-uv32-9.0.zip is a ZIP archive.",
+    "recommended_toolsets": [
+      "core"
+    ],
+    "size": 1771644
+  },
+  "summary": "wavex-uv32-9.0.zip is a ZIP archive.",
+  "confidence": "inferred",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "detected_by_content",
+      "message": "the kind is detected from the first bytes and, to break ties, the file name"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [],
+  "links": []
+}

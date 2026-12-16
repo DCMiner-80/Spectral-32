@@ -1,0 +1,54 @@
+{
+  "id": "ev_e2735b74486993d1b2620518724e0787d89e065c8db1c1f6b3f4b5384c50058e",
+  "subject": {
+    "kind": "text",
+    "sha256": "c6685a9e320715b00124d66eb5e9be088cf1f165678e832a86459f0026d215e9",
+    "name": "macos.rs"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 180,
+    "offset": 0,
+    "path": "C:\\Users\\Dcimi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\winit-0.30.13\\src\\platform\\macos.rs"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 18909,
+    "lines": 180,
+    "more": true,
+    "offset": 0,
+    "path": "C:\\Users\\Dcimi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\winit-0.30.13\\src\\platform\\macos.rs",
+    "replaced_sequences": 0,
+    "text": "//! # macOS / AppKit\n//!\n//! Winit has an OS requirement of macOS 10.11 or higher (same as Rust\n//! itself), and is regularly tested on macOS 10.14.\n//!\n//! ## Window initialization\n//!\n//! A lot of functionality expects the application to be ready before you\n//! start doing anything; this includes creating windows, fetching monitors,\n//! drawing, and so on, see issues [#2238], [#2051] and [#2087].\n//!\n//! If you encounter problems, you should try doing your initialization inside\n//! [`ApplicationHandler::resumed`].\n//!\n//! [#2238]: https://github.com/rust-windowing/winit/issues/2238\n//! [#2051]: https://github.com/rust-windowing/winit/issues/2051\n//! [#2087]: https://github.com/rust-windowing/winit/issues/2087\n//! [`ApplicationHandler::resumed`]: crate::application::ApplicationHandler::resumed\n//!\n//! ## Custom `NSApplicationDelegate`\n//!\n//! Winit usually handles everything related to the lifecycle events of the application. Sometimes,\n//! though, you might want to do more niche stuff, such as [handle when the user re-activates the\n//! application][reopen]. Such functionality is not exposed directly in Winit, since it would\n//! increase the API surface by quite a lot.\n//!\n//! [reopen]: https://developer.apple.com/documentation/appkit/nsapplicationdelegate/1428638-applicationshouldhandlereopen?language=objc\n//!\n//! Instead, Winit guarantees that it will not register an application delegate, so the solution is\n//! to register your own application delegate, as outlined in the following example (see\n//! `objc2-app-kit` for more detailed information).\n#![cfg_attr(target_os = \"macos\", doc = \"```\")]\n#![cfg_attr(not(target_os = \"macos\"), doc = \"```ignore\")]\n//! use objc2::rc::Retained;\n//! use objc2::runtime::ProtocolObject;\n//! use objc2::{declare_class, msg_send_id, mutability, ClassType, DeclaredClass};\n//! use objc2_app_kit::{NSApplication, NSApplicationDelegate};\n//! use objc2_foundation::{NSArray, NSURL, MainThreadMarker, NSObject, NSObjectProtocol};\n//! use winit::event_loop::EventLoop;\n//!\n//! declare_class!(\n//!     struct AppDelegate;\n//!\n//!     unsafe impl ClassType for AppDelegate {\n//!         type Super = NSObject;\n//!         type Mutability = mutability::MainThreadOnly;\n//!         const NAME: &'static str = \"MyAppDelegate\";\n//!     }\n//!\n//!     impl DeclaredClass for AppDelegate {}\n//!\n//!     unsafe impl NSObjectProtocol for AppDelegate {}\n//!\n//!     unsafe impl NSApplicationDelegate for AppDelegate {\n//!         #[method(application:openURLs:)]\n//!         fn application_openURLs(&self, application: &NSApplication, urls: &NSArray<NSURL>) {\n//!             // Note: To specifically get `application:openURLs:` to work, you _might_\n//!             // have to bundle your application. This is not done in this example.\n//!             println!(\"open urls: {application:?}, {urls:?}\");\n//!         }\n//!     }\n//! );\n//!\n//! impl AppDelegate {\n//!     fn new(mtm: MainThreadMarker) -> Retained<Self> {\n//!         unsafe { msg_send_id![super(mtm.alloc().set_ivars(())), init] }\n//!     }\n//! }\n//!\n//! fn main() -> Result<(), Box<dyn std::error::Error>> {\n//!     let event_loop = EventLoop::new()?;\n//!\n//!     let mtm = MainThreadMarker::new().unwrap();\n//!     let delegate = AppDelegate::new(mtm);\n//!     // Important: Call `sharedApplication` after `EventLoop::new`,\n//!     // doing it before is not yet supported.\n//!     let app = NSApplication::sharedApplication(mtm);\n//!     app.setDelegate(Some(ProtocolObject::from_ref(&*delegate)));\n//!\n//!     // event_loop.run_app(&mut my_app);\n//!     Ok(())\n//! }\n//! ```\n\nuse std::os::raw::c_void;\n\n#[cfg(feature = \"serde\")]\nuse serde::{Deserialize, Serialize};\n\nuse crate::event_loop::{ActiveEventLoop, EventLoopBuilder};\nuse crate::monitor::MonitorHandle;\nuse crate::window::{Window, WindowAttributes};\n\n/// Additional methods on [`Window`] that are specific to MacOS.\npub trait WindowExtMacOS {\n    /// Returns whether or not the window is in simple fullscreen mode.\n    fn simple_fullscreen(&self) -> bool;\n\n    /// Toggles a fullscreen mode that doesn't require a new macOS space.\n    /// Returns a boolean indicating whether the transition was successful (this\n    /// won't work if the window was already in the native fullscreen).\n    ///\n    /// This is how fullscreen used to work on macOS in versions before Lion.\n    /// And allows the user to have a fullscreen window without using another\n    /// space or taking control over the entire monitor.\n    fn set_simple_fullscreen(&self, fullscreen: bool) -> bool;\n\n    /// Returns whether or not the window has shadow.\n    fn has_shadow(&self) -> bool;\n\n    /// Sets whether or not the window has shadow.\n    fn set_has_shadow(&self, has_shadow: bool);\n\n    /// Group windows together by using the same tabbing identifier.\n    ///\n    /// <https://developer.apple.com/documentation/appkit/nswindow/1644704-tabbingidentifier>\n    fn set_tabbing_identifier(&self, identifier: &str);\n\n    /// Returns the window's tabbing identifier.\n    fn tabbing_identifier(&self) -> String;\n\n    /// Select next tab.\n    fn select_next_tab(&self);\n\n    /// Select previous tab.\n    fn select_previous_tab(&self);\n\n    /// Select the tab with the given index.\n    ///\n    /// Will no-op when the index is out of bounds.\n    fn select_tab_at_index(&self, index: usize);\n\n    /// Get the number of tabs in the window tab group.\n    fn num_tabs(&self) -> usize;\n\n    /// Get the window's edit state.\n    ///\n    /// # Examples\n    ///\n    /// ```ignore\n    /// WindowEvent::CloseRequested => {\n    ///     if window.is_document_edited() {\n    ///         // Show the user a save pop-up or similar\n    ///     } else {\n    ///         // Close the window\n    ///         drop(window);\n    ///     }\n    /// }\n    /// ```\n    fn is_document_edited(&self) -> bool;\n\n    /// Put the window in a state which indicates a file save is required.\n    fn set_document_edited(&self, edited: bool);\n\n    /// Set option as alt behavior as described in [`OptionAsAlt`].\n    ///\n    /// This will ignore diacritical marks and accent characters from\n    /// being processed as received characters. Instead, the input\n    /// device's raw character will be placed in event queues with the\n    /// Alt modifier set.\n    fn set_option_as_alt(&self, option_as_alt: OptionAsAlt);\n\n    /// Getter for the [`WindowExtMacOS::set_option_as_alt`].\n    fn option_as_alt(&self) -> OptionAsAlt;\n\n    /// Disable the Menu Bar and Dock in Simple or Borderless Fullscreen mode. Useful for games.\n    /// The effect is applied when [`WindowExtMacOS::set_simple_fullscreen`] or\n    /// [`Window::set_fullscreen`] is called.\n    fn set_borderless_game(&self, borderless_game: bool);\n\n    /// Getter for the [`WindowExtMacOS::set_borderless_game`].\n    fn is_borderless_game(&self) -> bool;\n}\n\nimpl WindowExtMacOS for Window {\n    #[inline]\n    fn simple_fullscreen(&self) -> bool {\n        self.window.maybe_wait_on_main(|w| w.simple_fullscreen())\n    }\n\n",
+    "total_lines": 531
+  },
+  "summary": "macos.rs: lines 1–180 of 531 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 180,
+    "total": 531,
+    "next_offset": 180
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Dcimi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\winit-0.30.13\\src\\platform\\macos.rs"
+    }
+  ],
+  "links": []
+}

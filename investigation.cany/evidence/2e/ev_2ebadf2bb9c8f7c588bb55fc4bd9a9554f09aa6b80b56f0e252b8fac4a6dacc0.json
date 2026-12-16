@@ -1,0 +1,54 @@
+{
+  "id": "ev_2ebadf2bb9c8f7c588bb55fc4bd9a9554f09aa6b80b56f0e252b8fac4a6dacc0",
+  "subject": {
+    "kind": "text",
+    "sha256": "7882fd4210f4987835c9eddaf1ae00c0391ed11cd5968081965f37490228612f",
+    "name": "ARM.ldefs"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 200,
+    "offset": 0,
+    "path": "C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra\\ghidra_12.2_PUBLIC\\Ghidra\\Processors\\ARM\\data\\languages\\ARM.ldefs"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 19966,
+    "lines": 200,
+    "more": true,
+    "offset": 0,
+    "path": "C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra\\ghidra_12.2_PUBLIC\\Ghidra\\Processors\\ARM\\data\\languages\\ARM.ldefs",
+    "replaced_sequences": 0,
+    "text": "<?xml version=\"1.1\" encoding=\"UTF-8\"?>\n<language_definitions>\n\n  <language processor=\"ARM\"\n            endian=\"little\"\n            size=\"32\"\n            variant=\"v8\"\n            version=\"1.108\"\n            slafile=\"ARM8_le.sla\"\n            processorspec=\"ARMt.pspec\"\n            manualindexfile=\"../manuals/ARM.idx\"\n            id=\"ARM:LE:32:v8\">\n    <description>Generic ARM/Thumb v8 little endian</description>\n    <compiler name=\"default\" spec=\"ARM.cspec\" id=\"default\"/>\n    <compiler name=\"Visual Studio\" spec=\"ARM_win.cspec\" id=\"windows\"/>\n    <compiler name=\"APCS\" spec=\"ARM_apcs.cspec\" id=\"apcs\"/>\n    <external_name tool=\"gnu\" name=\"iwmmxt\"/>\n    <external_name tool=\"gnu\" name=\"armv8-a\"/>\n    <external_name tool=\"gnu\" name=\"armv8-r\"/>\n    <external_name tool=\"gnu\" name=\"arm_any\"/>\n    <external_name tool=\"gdis.disassembler.options.file\" name=\"ARM.gdis\"/>\n    <external_name tool=\"IDA-PRO\" name=\"arm\"/>\n    <external_name tool=\"DWARF.register.mapping.file\" name=\"ARMneon.dwarf\"/>\n    <external_name tool=\"qemu\" name=\"qemu-arm\"/>\n    <external_name tool=\"qemu_system\" name=\"qemu-system-arm\"/>\n  </language>\n  \n  <language processor=\"ARM\"\n            endian=\"little\"\n            size=\"32\"\n            variant=\"v8T\"\n            version=\"1.108\"\n            slafile=\"ARM8_le.sla\"\n            processorspec=\"ARMtTHUMB.pspec\"\n            manualindexfile=\"../manuals/ARM.idx\"\n            id=\"ARM:LE:32:v8T\">\n    <description>Generic ARM/Thumb v8 little endian (Thumb is default)</description>\n    <compiler name=\"default\" spec=\"ARM.cspec\" id=\"default\"/>\n    <compiler name=\"Visual Studio\" spec=\"ARM_win.cspec\" id=\"windows\"/>\n    <compiler name=\"APCS\" spec=\"ARM_apcs.cspec\" id=\"apcs\"/>    \n    <external_name tool=\"gnu\" name=\"iwmmxt\"/>\n    <external_name tool=\"gnu\" name=\"arm_any\"/>\n    <external_name tool=\"gdis.disassembler.options.file\" name=\"ARM.gdis\"/>\n    <external_name tool=\"IDA-PRO\" name=\"arm\"/>\n    <external_name tool=\"DWARF.register.mapping.file\" name=\"ARMneon.dwarf\"/>\n    <external_name tool=\"qemu\" name=\"qemu-arm\"/>\n    <external_name tool=\"qemu_system\" name=\"qemu-system-arm\"/>\n  </language>\n  \n  <language processor=\"ARM\"\n            endian=\"big\"\n            instructionEndian=\"little\"\n            size=\"32\"\n            variant=\"v8LEInstruction\"\n            version=\"1.108\"\n            slafile=\"ARM8_le.sla\"\n            processorspec=\"ARMt.pspec\"\n            manualindexfile=\"../manuals/ARM.idx\"\n            id=\"ARM:LEBE:32:v8LEInstruction\">\n    <description>Generic ARM/Thumb v8 little endian instructions and big endian data</description>\n    <compiler name=\"default\" spec=\"ARM.cspec\" id=\"default\"/>\n    <compiler name=\"Visual Studio\" spec=\"ARM.cspec\" id=\"windows\"/>\n    <compiler name=\"APCS\" spec=\"ARM_apcs.cspec\" id=\"apcs\"/>\n    <external_name tool=\"DWARF.register.mapping.file\" name=\"ARMneon.dwarf\"/>\n  </language>\n  \n  <language processor=\"ARM\"\n            endian=\"big\"\n            size=\"32\"\n            variant=\"v8\"\n            version=\"1.108\"\n            slafile=\"ARM8_be.sla\"\n            processorspec=\"ARMt.pspec\"\n            manualindexfile=\"../manuals/ARM.idx\"\n            id=\"ARM:BE:32:v8\">\n    <description>Generic ARM/Thumb v8 big endian</description>\n    <compiler name=\"default\" spec=\"ARM.cspec\" id=\"default\"/>\n    <compiler name=\"APCS\" spec=\"ARM_apcs.cspec\" id=\"apcs\"/>\n    <external_name tool=\"gnu\" name=\"iwmmxt\"/>\n    <external_name tool=\"gnu\" name=\"armv8-a\"/>\n    <external_name tool=\"gnu\" name=\"armv8-r\"/>\n    <external_name tool=\"gnu\" name=\"arm_any\"/>\n    <external_name tool=\"gdis.disassembler.options.file\" name=\"ARM.gdis\"/>\n    <external_name tool=\"IDA-PRO\" name=\"armb\"/>\n    <external_name tool=\"DWARF.register.mapping.file\" name=\"ARMneon.dwarf\"/>\n    <external_name tool=\"qemu\" name=\"qemu-armeb\"/>\n    <external_name tool=\"qemu_system\" name=\"qemu-system-arm\"/>\n  </language>\n  \n  <language processor=\"ARM\"\n            endian=\"big\"\n            size=\"32\"\n            variant=\"v8T\"\n            version=\"1.108\"\n            slafile=\"ARM8_be.sla\"\n            processorspec=\"ARMtTHUMB.pspec\"\n            manualindexfile=\"../manuals/ARM.idx\"\n            id=\"ARM:BE:32:v8T\">\n    <description>Generic ARM/Thumb v8 big endian (Thumb is default)</description>\n    <compiler name=\"default\" spec=\"ARM.cspec\" id=\"default\"/>\n    <compiler name=\"APCS\" spec=\"ARM_apcs.cspec\" id=\"apcs\"/>\n    <external_name tool=\"gnu\" name=\"iwmmxt\"/>\n    <external_name tool=\"gnu\" name=\"arm_any\"/>\n    <external_name tool=\"IDA-PRO\" name=\"armb\"/>\n    <external_name tool=\"DWARF.register.mapping.file\" name=\"ARMneon.dwarf\"/>\n    <external_name tool=\"qemu\" name=\"qemu-armeb\"/>\n    <external_name tool=\"qemu_system\" name=\"qemu-system-arm\"/>\n  </language>\n  \n  <language processor=\"ARM\"\n            endian=\"little\"\n            size=\"32\"\n            variant=\"v7\"\n            version=\"1.108\"\n            slafile=\"ARM7_le.sla\"\n            processorspec=\"ARMt.pspec\"\n            manualindexfile=\"../manuals/ARM.idx\"\n            id=\"ARM:LE:32:v7\">\n    <description>Generic ARM/Thumb v7 little endian</description>\n    <compiler name=\"default\" spec=\"ARM.cspec\" id=\"default\"/>\n    <compiler name=\"Visual Studio\" spec=\"ARM_win.cspec\" id=\"windows\"/>\n    <compiler name=\"APCS\" spec=\"ARM_apcs.cspec\" id=\"apcs\"/>\n    <external_name tool=\"gnu\" name=\"iwmmxt\"/>\n    <external_name tool=\"gnu\" name=\"armv7\"/>\n    <external_name tool=\"gdis.disassembler.options.file\" name=\"ARM.gdis\"/>\n    <external_name tool=\"IDA-PRO\" name=\"arm\"/>\n    <external_name tool=\"DWARF.register.mapping.file\" name=\"ARMneon.dwarf\"/>\n    <external_name tool=\"qemu\" name=\"qemu-arm\"/>\n    <external_name tool=\"qemu_system\" name=\"qemu-system-arm\"/>\n  </language>\n\n  <language processor=\"ARM\"\n            endian=\"big\"\n            instructionEndian=\"little\"\n            size=\"32\"\n            variant=\"v7LEInstruction\"\n            version=\"1.108\"\n            slafile=\"ARM7_le.sla\"\n            processorspec=\"ARMt.pspec\"\n            manualindexfile=\"../manuals/ARM.idx\"\n            id=\"ARM:LEBE:32:v7LEInstruction\">\n    <description>Generic ARM/Thumb v7 little endian instructions and big endian data</description>\n    <compiler name=\"default\" spec=\"ARM.cspec\" id=\"default\"/>\n    <compiler name=\"Visual Studio\" spec=\"ARM.cspec\" id=\"windows\"/>\n    <compiler name=\"APCS\" spec=\"ARM_apcs.cspec\" id=\"apcs\"/>\n    <external_name tool=\"DWARF.register.mapping.file\" name=\"ARMneon.dwarf\"/>\n  </language>\n  \n  <language processor=\"ARM\"\n            endian=\"big\"\n            size=\"32\"\n            variant=\"v7\"\n            version=\"1.108\"\n            slafile=\"ARM7_be.sla\"\n            processorspec=\"ARMt.pspec\"\n            manualindexfile=\"../manuals/ARM.idx\"\n            id=\"ARM:BE:32:v7\">\n    <description>Generic ARM/Thumb v7 big endian</description>\n    <compiler name=\"default\" spec=\"ARM.cspec\" id=\"default\"/>\n    <compiler name=\"APCS\" spec=\"ARM_apcs.cspec\" id=\"apcs\"/>\n    <external_name tool=\"gnu\" name=\"iwmmxt\"/>\n    <external_name tool=\"gnu\" name=\"armv7\"/>\n    <external_name tool=\"gdis.disassembler.options.file\" name=\"ARM.gdis\"/>\n    <external_name tool=\"IDA-PRO\" name=\"armb\"/>\n    <external_name tool=\"DWARF.register.mapping.file\" name=\"ARMneon.dwarf\"/>\n    <external_name tool=\"qemu\" name=\"qemu-armeb\"/>\n    <external_name tool=\"qemu_system\" name=\"qemu-system-arm\"/>\n  </language>\n\n  <language processor=\"ARM\"\n            endian=\"little\"\n            size=\"32\"\n            variant=\"Cortex\"\n            version=\"1.108\"\n            slafile=\"ARM7_le.sla\"\n            processorspec=\"ARMCortex.pspec\"\n            manualindexfile=\"../manuals/ARM.idx\"\n            id=\"ARM:LE:32:Cortex\">\n    <description>ARM Cortex / Thumb little endian</description>\n    <compiler name=\"default\" spec=\"ARM.cspec\" id=\"default\"/>\n    <compiler name=\"APCS\" spec=\"ARM_apcs.cspec\" id=\"apcs\"/>\n    <external_name tool=\"gnu\" name=\"armv7e-m\"/>\n    <external_name tool=\"gnu\" name=\"armv6k\"/>\n    <external_name tool=\"gnu\" name=\"armv6kz\"/>\n    <external_name tool=\"gnu\" name=\"armv6-m\"/>\n    <external_name tool=\"gnu\" name=\"armv6s-m\"/>\n    <external_name tool=\"gdis.disassembler.options.file\" name=\"ARM.gdis\"/>\n    <external_name tool=\"IDA-PRO\" name=\"arm\"/>\n    <external_name tool=\"DWARF.register.mapping.file\" name=\"ARMneon.dwarf\"/>\n    <external_name tool=\"qemu\" name=\"qemu-arm\"/>\n    <external_name tool=\"qemu_system\" name=\"qemu-system-arm\"/>\n  </language>\n\n  <language processor=\"ARM\"\n            endian=\"big\"\n            size=\"32\"\n            variant=\"Cortex\"\n            version=\"1.108\"\n            slafile=\"ARM7_be.sla\"\n            processorspec=\"ARMCortex.pspec\"\n",
+    "total_lines": 466
+  },
+  "summary": "ARM.ldefs: lines 1–200 of 466 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 200,
+    "total": 466,
+    "next_offset": 200
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra\\ghidra_12.2_PUBLIC\\Ghidra\\Processors\\ARM\\data\\languages\\ARM.ldefs"
+    }
+  ],
+  "links": []
+}

@@ -1,0 +1,48 @@
+{
+  "id": "ev_24ec88cac4b99e3ae6070353606cbbdec76859487f378a2cb7a438e1e0db3e29",
+  "subject": {
+    "kind": "raw-binary",
+    "sha256": "70d8f96955522fc78226e72eff444682b2d0d9102a1599a7993815beb809cc5f",
+    "name": "wavex-uv32-9.0.bin"
+  },
+  "operation": "native_xrefs_list",
+  "params": {
+    "address": "0x08016edf",
+    "limit": 100,
+    "offset": 0
+  },
+  "result": {
+    "address": "0x8016edf",
+    "name": null,
+    "references_from": [],
+    "references_to": [],
+    "total_to": 0
+  },
+  "summary": "0x8016edf is referenced from 0 places and refers to 0.",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "static_references",
+      "message": "references made through computed pointers at run time are not seen"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 0,
+    "total": 0
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x8016edf"
+    }
+  ],
+  "links": []
+}

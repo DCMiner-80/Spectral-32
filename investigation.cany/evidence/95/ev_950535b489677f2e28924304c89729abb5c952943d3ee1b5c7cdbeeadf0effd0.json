@@ -1,0 +1,46 @@
+{
+  "id": "ev_950535b489677f2e28924304c89729abb5c952943d3ee1b5c7cdbeeadf0effd0",
+  "subject": {
+    "kind": "raw-binary",
+    "sha256": "70d8f96955522fc78226e72eff444682b2d0d9102a1599a7993815beb809cc5f",
+    "name": "wavex-uv32-9.0.bin"
+  },
+  "operation": "native_data_show",
+  "params": {
+    "address": "0x08001000",
+    "type": "u32"
+  },
+  "result": {
+    "address": "0x8001000",
+    "name": "entry",
+    "references_to": 0,
+    "section": "code",
+    "type": "u32",
+    "value": 536879104
+  },
+  "summary": "0x8001000 looks like u32.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "no_type_recovery",
+      "message": "the clean-room engine doesn't recover declared types; this reads the bytes and infers what they look like"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x8001000"
+    }
+  ],
+  "links": []
+}

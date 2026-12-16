@@ -1,0 +1,75 @@
+{
+  "id": "ev_b8ce4472f2422ab943547824eee5893ea4ec0f8bb5a69af14395aa605510c98e",
+  "subject": {
+    "kind": "raw-binary",
+    "sha256": "70d8f96955522fc78226e72eff444682b2d0d9102a1599a7993815beb809cc5f",
+    "name": "wavex-uv32-9.0.bin"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 200,
+    "mode": "literal",
+    "offset": 0,
+    "pattern": "Bluetooth"
+  },
+  "result": {
+    "matches": [
+      {
+        "address": "0x80171d1",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "UV32 fw 9.0 Bluetooth"
+      },
+      {
+        "address": "0x8017541",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "over Bluetooth"
+      },
+      {
+        "address": "0x8017924",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "Turn Bluetooth off first"
+      },
+      {
+        "address": "0x8017cd0",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "Bluetooth"
+      }
+    ],
+    "total": 4
+  },
+  "summary": "4 strings match \"Bluetooth\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 4,
+    "total": 4
+  },
+  "locations": [],
+  "links": []
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ev_91d873a089f1cf6229454631611b5e010800f2ac6f255954c3b262312e337f48",
+  "subject": {
+    "kind": "text",
+    "sha256": "d571877904ef8d283d81ffd487b536541fff348909397cf5aab0fe8d75c607b2",
+    "name": "FEATURES.md"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 55,
+    "offset": 0,
+    "path": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\docs\\FEATURES.md"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 13610,
+    "lines": 55,
+    "more": true,
+    "offset": 0,
+    "path": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\docs\\FEATURES.md",
+    "replaced_sequences": 0,
+    "text": "# WaveX features\n\nEverything WaveX adds to the Baofeng UV-32, as of firmware 9.0. Website: [wavexradio.com](https://wavexradio.com).\n\n## Radio\n\n- **Two sides, A and B.** `*` swaps. Each side remembers channel or VFO and its frequency. The side you are not on is shown in the lower card.\n- **Channels and VFO.** The top side button (the first under the talk button) switches; up to 8.5f it was the lower one. Up to 1000 channels: the flasher loads up to 118 of your own from a CHIRP CSV export, and **Send to radio** at [wavexradio.com/channels](https://wavexradio.com/channels) puts up to 990 in the radio's memory chip. Typing a frequency in VFO stays in VFO; a saved channel on that frequency shows its name above it. Settings → CTCSS and DCS set the VFO, and a channel keeps its own tone or code.\n- **Channel menu (8.5).** Hold the top side button (the lower one up to 8.5f): find a channel by typing its name on the keys, save the VFO as a channel, rename, delete, put the channel in one of 15 zones, show one zone only. Each channel can have its own receive mode and power.\n- **Frequency entry.** Type 6 digits (e.g. `146520`). Tuning steps 5, 6.25, 12.5, 25 and 100 kHz (Back on the home screen cycles the step).\n- **Modulation.** Settings → Modulation (8.5a; was Receive): **Auto** (AM in the air band 108–137 MHz with the factory's AM settings, FM elsewhere), **Wide FM**, **Narrow FM** (narrow receive filter and, from 8.5a, narrow transmit), **AM**, **USB**.\n- **Sound (8.5a).** Settings → Sound: **Clear** sets the radio chip's audio and microphone steps the way Baofeng's own firmware does on the 4829 chip; **Classic** is the sound of 8.5.\n- **Squelch 0–9** on P1/P2, **monitor**. **CTCSS** (50 standard tones) and **DCS** (104 standard codes): Settings → CTCSS and Settings → DCS each have Receive, Transmit, Ch squelch (channels listen for their own code) and Auto detect. Receive and transmit can differ; `#` turns a row off; digits type a value (885, 1000, 023). On the DCS page `*` switches between normal and inverted codes (D023N, D023I). A channel can listen for a different tone or code than it sends, and use its own DCS polarity each way (from a CHIRP list or the channel editor).\n- **Busy lock** (Settings): no transmitting while the channel is busy. **Tail** (Settings): 55 Hz / DCS turn-off tail when you let go, and other radios' tails are cut off. **VOX** (Settings): Off, 1 (loud voice) to 5 (soft voice); it reads the microphone level the way Baofeng's firmware does and ignores key and knob clicks. **Beep** (Settings): a key beep, a talk permit chirp before you transmit, or both. **1750 Hz** burst (Settings). **Caller ID** (Settings): MDC1200 IDs of stations heard.\n- **Roger** (Settings → Roger): Off, Beep, or MDC1200 PTT ID with your own ID (Settings → MDC ID).\n- **Two squelch types** (Settings → Sq). **Factory**, the default: the radio chip decides from signal strength and noise with the factory's thresholds for each band, the way the stock firmware does; level 1–3 is usual. **Classic**: by signal strength alone, as in 6.8.\n- **S-meter** with S-units and dBm, plus a full-screen needle meter app with peak hold and a line of the chip's raw numbers (strength, noise, crackle, open or not); with a receive tone or code set, that line shows what the chip reports about the tone or code. With the Factory squelch the home-screen meter shows nothing for noise.\n- **Dual watch.** Watches the other side; a signal there switches you to it.\n- **Scan** (`#`) through channels or VFO steps, with a **priority channel**. Settings → Scan picks a group: All, Ham, GMRS, Air or Other. While scanning, Up/Down moves on and **Back** leaves that channel out from now on (Settings → Skips brings them back).\n- **Key lock.** Hold `*`. The talk button still works.\n- **Battery saver** (Settings → Saver, off at first): after ten quiet seconds the receiver naps between short looks.\n- **Weather alert** (Settings → WX alert, experimental): checks the strongest NOAA weather channel for the alert tone every few quiet seconds.\n- **Activity log.** The last places a signal was heard are kept.\n\n## New in 8.5e\n- **Mic Auto** (Settings → Mic: 1-5, then Auto): the radio chip's voice compressor while transmitting. The mic starts at 4.\n- **Brightness** page (Settings → Brightness, 5-100% with the knob), and the light comes on with a received signal.\n- **My position** typed in the GPS app (P2) for APRS and repeaters without a fix.\n- **FM broadcast seek and scan** (P2 / P1 / #), **APRS on 432.500 MHz**, half-hour time zones, key lock remembered.\n\n## New in 8.5a\n\n| | |\n|---|---|\n| 🔊 **Sound** | Settings → Sound → **Clear**: crisper receive and transmit, microphone steps as the factory's (4829 radios). |\n| 📶 **Wide / narrow** | Settings → Modulation → **Narrow FM** now transmits narrow too, as the stock radio. |\n\n## New in 8.5\n\n| | |\n|---|---|\n| 🔌 **My radio** | [wavexradio.com/radio](https://wavexradio.com/radio) talks to the radio over the cable (the radio opens the link by itself from its home screen) or Bluetooth: what is on it, the channel list read back into the editor, the Heard log as a spreadsheet file, a backup of the memory chip. |\n| 🎨 **Studio** | [wavexradio.com/studio](https://wavexradio.com/studio): your own start-up picture, all 18 screen colours, start-up tune, roger beep, message chime, call sign on the start-up screen, what the side buttons do, an ID reminder. Settings → Colour → Studio. |\n| 📡 **4000 repeaters** | Sent from [wavexradio.com/repeaters](https://wavexradio.com/repeaters) into the memory chip; no reflash. |\n| 🛰 **Satellite passes and uplink** | [wavexradio.com/satellites](https://wavexradio.com/satellites) sends up to 890 passes. On the FM satellites the talk button in SAT transmits on the uplink with its tone, Doppler corrected. |\n| 📚 **Channels on the radio** | Channel menu (hold the top side button), 15 zones, a mode and power for each channel. |\n| 📋 **Copy a radio** | COUNTER: OK on a steady reading tunes the VFO to the radio keyed up next to you and offers to save it. |\n| 🧭 **Find my group** | TEXT: OK with nothing typed sends your GPS position; the others see distance and direction. |\n\n## New in 8.4\n| | |\n|---|---|\n| 📚 **1000 channels** | Send up to 990 channels (+10 built in) from [wavexradio.com/channels](https://wavexradio.com/channels) over the cable: **OK → TOOLS → Load channels**, then **Send to radio**. Kept in the radio's memory chip; no reflash. |\n| 🎯 **Crystal trim** | The radio's own crystal correction from its factory calibration is applied to every frequency, as the original firmware does. |\n\n",
+    "total_lines": 135
+  },
+  "summary": "FEATURES.md: lines 1–55 of 135 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 55,
+    "total": 135,
+    "next_offset": 55
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\docs\\FEATURES.md"
+    }
+  ],
+  "links": []
+}

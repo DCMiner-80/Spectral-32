@@ -1,0 +1,219 @@
+{
+  "id": "ev_35bcf16c6a259a7e37e79d2589236b5e8aea64a1ae3edade2eb610725aa2c4aa",
+  "subject": {
+    "kind": "text",
+    "sha256": "7882fd4210f4987835c9eddaf1ae00c0391ed11cd5968081965f37490228612f",
+    "name": "ARM.ldefs"
+  },
+  "operation": "native_bytes_find",
+  "params": {
+    "encoding": "utf8",
+    "limit": 100,
+    "offset": 0,
+    "path": "C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra\\ghidra_12.2_PUBLIC\\Ghidra\\Processors\\ARM\\data\\languages\\ARM.ldefs",
+    "pattern": null,
+    "text": "Thumb"
+  },
+  "result": {
+    "file_size": 19966,
+    "limit": 100,
+    "match_cap_reached": false,
+    "matches": [
+      {
+        "bytes": "5468756d62",
+        "file_offset": 376,
+        "file_offset_hex": "0x178",
+        "length": 5,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "5468756d62",
+        "file_offset": 1440,
+        "file_offset_hex": "0x5a0",
+        "length": 5,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "5468756d62",
+        "file_offset": 1464,
+        "file_offset_hex": "0x5b8",
+        "length": 5,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "5468756d62",
+        "file_offset": 2490,
+        "file_offset_hex": "0x9ba",
+        "length": 5,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "5468756d62",
+        "file_offset": 3152,
+        "file_offset_hex": "0xc50",
+        "length": 5,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "5468756d62",
+        "file_offset": 4142,
+        "file_offset_hex": "0x102e",
+        "length": 5,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "5468756d62",
+        "file_offset": 4163,
+        "file_offset_hex": "0x1043",
+        "length": 5,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "5468756d62",
+        "file_offset": 4978,
+        "file_offset_hex": "0x1372",
+        "length": 5,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "5468756d62",
+        "file_offset": 6001,
+        "file_offset_hex": "0x1771",
+        "length": 5,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "5468756d62",
+        "file_offset": 6663,
+        "file_offset_hex": "0x1a07",
+        "length": 5,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "5468756d62",
+        "file_offset": 7565,
+        "file_offset_hex": "0x1d8d",
+        "length": 5,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "5468756d62",
+        "file_offset": 8606,
+        "file_offset_hex": "0x219e",
+        "length": 5,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "5468756d62",
+        "file_offset": 11190,
+        "file_offset_hex": "0x2bb6",
+        "length": 5,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "5468756d62",
+        "file_offset": 12245,
+        "file_offset_hex": "0x2fd5",
+        "length": 5,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "5468756d62",
+        "file_offset": 13307,
+        "file_offset_hex": "0x33fb",
+        "length": 5,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "5468756d62",
+        "file_offset": 14214,
+        "file_offset_hex": "0x3786",
+        "length": 5,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "5468756d62",
+        "file_offset": 16650,
+        "file_offset_hex": "0x410a",
+        "length": 5,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "5468756d62",
+        "file_offset": 17509,
+        "file_offset_hex": "0x4465",
+        "length": 5,
+        "matched": "utf8"
+      }
+    ],
+    "native_container": null,
+    "offset": 0,
+    "path": "C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra\\ghidra_12.2_PUBLIC\\Ghidra\\Processors\\ARM\\data\\languages\\ARM.ldefs",
+    "searched_for": [
+      {
+        "kind": "utf8",
+        "length": 5
+      }
+    ],
+    "total_matches": 18
+  },
+  "summary": "18 match(es) for utf8 in ARM.ldefs; showing 18 from #0.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "file_bytes_only",
+      "message": "The file's bytes are searched as stored: compressed, encrypted or packed regions and data built at run time are not seen, so no match is not proof of absence."
+    },
+    {
+      "code": "no_addresses",
+      "message": "This file is not a readable ELF, PE or Mach-O program, so matches carry file offsets only."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 18,
+    "total": 18
+  },
+  "locations": [
+    {
+      "kind": "file_offset",
+      "value": "0x178"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0x5a0"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0x5b8"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0x9ba"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0xc50"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0x102e"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0x1043"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0x1372"
+    }
+  ],
+  "links": []
+}

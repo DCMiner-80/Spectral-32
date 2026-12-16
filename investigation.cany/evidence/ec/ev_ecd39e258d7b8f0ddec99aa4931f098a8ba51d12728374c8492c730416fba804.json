@@ -1,0 +1,161 @@
+{
+  "id": "ev_ecd39e258d7b8f0ddec99aa4931f098a8ba51d12728374c8492c730416fba804",
+  "subject": {
+    "kind": "directory",
+    "sha256": "27371c23cedbf840e987b3f0cb3d32cf5bf65bb3d34a7901cfce9183d9bd67b0",
+    "name": "platform"
+  },
+  "operation": "core_archive_show",
+  "params": {
+    "if_tampered": true,
+    "limit": 100,
+    "max_depth": 1,
+    "max_entries": 200000,
+    "max_total_bytes": 4294967296,
+    "offset": 0,
+    "path": "C:\\Users\\Dcimi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\winit-0.30.13\\src\\platform"
+  },
+  "result": {
+    "by_kind": {
+      "text": 14
+    },
+    "containers": [],
+    "content_id": "inv_27371c23cedbf840e987b3f0cb3d32cf5bf65bb3d34a7901cfce9183d9bd67b0",
+    "contradictions": [],
+    "entries": [
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "android.rs",
+        "sha256": "7a576387937d93c03654067a7197ec65da6c9f3e39b145a32182fe43f93609bc",
+        "size": 8150
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "ios.rs",
+        "sha256": "bfb43e3067cd74067ce6019048141f86c1524b5a7859756f7b938310e9d9984b",
+        "size": 17288
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "macos.rs",
+        "sha256": "c6685a9e320715b00124d66eb5e9be088cf1f165678e832a86459f0026d215e9",
+        "size": 18909
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "mod.rs",
+        "sha256": "371ae3adce64ba6353c03cc5f7251325b50f0516bed4eca50496f1e42b5f6dfc",
+        "size": 1216
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "modifier_supplement.rs",
+        "sha256": "e23c4a667aec84232ce072b7066a2aa2c912a1a7d5c0b7d9b5b648f877fb642d",
+        "size": 1312
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "orbital.rs",
+        "sha256": "e511445fa2d06fc7210a88abbc760395710c60a4c0376d1a4a0ee29e522bf2ac",
+        "size": 201
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "pump_events.rs",
+        "sha256": "bbdc0f490758f91609f1b46998976e071775bf9f17a7c4a3a12bd6781b0c6b3c",
+        "size": 6272
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "run_on_demand.rs",
+        "sha256": "007047afc1e916f1bc01c5ee1bc959dd865049f17be97dc517abb7bacda66262",
+        "size": 4676
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "scancode.rs",
+        "sha256": "2ce520012ee3ab6b5884d2f74e84380811b6e50c7139eee176fb233d75b25df2",
+        "size": 1820
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "startup_notify.rs",
+        "sha256": "c2b3ba714649268109ab48ef5cc7dddd7dab0198518987f8735c174fe6b2c5b8",
+        "size": 3673
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "wayland.rs",
+        "sha256": "4fd4601c7733275031f14c40d33caca8e493197c40bc721fdd055297f9690d00",
+        "size": 4268
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "web.rs",
+        "sha256": "4dac8e96213a4ca4ec586946f18d16dfbad3666ce1e60b34c4e28eac6e213c5e",
+        "size": 16678
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "windows.rs",
+        "sha256": "1a480966b317ac2f3117b26d379954b2d9af1740472a9ae07e055598862a24eb",
+        "size": 27788
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "x11.rs",
+        "sha256": "a64f13d1e3e77c4cb3b21faafe87d74e8063bd901e5cb38af98738dbdd0fa911",
+        "size": 9358
+      }
+    ],
+    "entries_total": 14,
+    "files": 14,
+    "hashed_bytes": 121609,
+    "path": "C:\\Users\\Dcimi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\winit-0.30.13\\src\\platform",
+    "root": "platform",
+    "root_kind": "directory",
+    "truncated": false,
+    "unopened_nested": 0
+  },
+  "summary": "platform (directory) holds 14 files in 14 entries; 0 nested container(s).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "no_disk_images",
+      "message": "Disk images (DMG), installers (PKG/MSI) and compressed tarballs are listed as single files, not opened."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 14,
+    "total": 14
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Dcimi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\winit-0.30.13\\src\\platform"
+    }
+  ],
+  "links": []
+}

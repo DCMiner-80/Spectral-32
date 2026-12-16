@@ -1,0 +1,54 @@
+{
+  "id": "ev_76cd3b6ca56f8d86a48d5f344fafe7960859c590b624d2eede1910f652403e71",
+  "subject": {
+    "kind": "text",
+    "sha256": "3e5565f774c66dc927175baddc027499da4eb136a853270366d4d6717338572a",
+    "name": "main.c"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 260,
+    "offset": 0,
+    "path": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\src\\main.c"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 464729,
+    "lines": 260,
+    "more": true,
+    "offset": 0,
+    "path": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\src\\main.c",
+    "replaced_sequences": 0,
+    "text": "/* uv32-fw: custom firmware 7.4 for the Baofeng UV-32. Loaded through the radio's update loader\n * at 0x08001000; the loader is not touched. Transmit exists from 0.2: only while the talk button\n * is held, only inside 144-148 MHz, 420-450 MHz and on GMRS channels and repeater inputs, at a fixed low power setting, 3 minutes at most.\n *\n * Hardware facts are in ../docs/HARDWARE.md (taken from the factory program; receive, screen and keys\n * confirmed on the radio). The FM broadcast part follows the factory routines 0x0800889C\n * (start-up) and 0x0800DA6C (tune) and is not yet confirmed on the radio.\n */\n#include <stdint.h>\n\n#define R32(a) (*(volatile uint32_t *)(a))\n#define R16(a) (*(volatile uint16_t *)(a))\n\n#define GPIOA 0x48000000u\n#define GPIOB 0x48000400u\n#define GPIOC 0x48000800u\n#define GPIOD 0x48000C00u\n#define GPIOF 0x48001400u\n#define MODER   0x00\n#define OTYPER  0x04\n#define OSPEEDR 0x08\n#define PUPDR   0x0C\n#define IDR     0x10\n#define ODR     0x14\n#define BSRR    0x18\n#define BRR     0x28\n#define RCC_AHBENR R32(0x40021014u)\n\n#define SYST_CSR R32(0xE000E010u)\n#define SYST_RVR R32(0xE000E014u)\n#define SYST_CVR R32(0xE000E018u)\n#define SCB_AIRCR R32(0xE000ED0Cu)\n\n#define U_ISR R32(0x4001381Cu)\n#define U_ICR R32(0x40013820u)\n#define U_RDR R32(0x40013824u)\n#define U_TDR R32(0x40013828u)\n\n#define LCD_CS  (1u << 10)   /* PC10 */\n#define LCD_DC  (1u << 11)   /* PC11 */\n#define LCD_WR  (1u << 12)   /* PC12 */\n#define LCD_RST (1u << 6)    /* PF6 */\n#define LCD_BL  (1u << 4)    /* PA4 */\n#define WIDTH  240u\n#define HEIGHT 320u\n\n/* ---- serial port, exactly as the loader left it ---------------------------------- */\nstatic uint32_t hist_hi, hist_lo;\n\nstatic void restart(void)\n{\n    SCB_AIRCR = 0x05FA0004u;\n    for (;;)\n        ;\n}\n\n/* Watch for the loader's \"enter update mode\" frame: AA 42 00 00 00 83 F4 EF. */\nstatic uint32_t lk_ff;\nstatic void poll(void)\n{\n    if (R32(0x40013800u) & 0x20u)                  /* Bluetooth: its interrupt takes the bytes */\n        return;\n    uint32_t s = U_ISR;\n    if (s & 0x0Fu)\n        U_ICR = 0x0Fu;\n    if (s & 0x20u) {\n        uint32_t b = U_RDR & 0xFFu;\n        hist_hi = (hist_hi << 8) | (hist_lo >> 24);\n        hist_lo = (hist_lo << 8) | b;\n        lk_ff = b == 0xFFu ? lk_ff + 1u : 0;        /* 8.5: a run of FF bytes is wavexradio.com knocking */\n        if (hist_hi == 0xAA420000u && hist_lo == 0x0083F4EFu)\n            restart();\n    }\n}\n\nstatic volatile uint32_t u1q_r, u1q_w, u1q_on;  /* Bluetooth: bytes go out by interrupt (the module's serial is slow) */\nstatic volatile uint8_t u1q[256];\nstatic void put(uint32_t c)\n{\n    if (u1q_on) {\n        uint32_t pm;\n        __asm__ volatile(\"mrs %0, primask\" : \"=r\"(pm));\n        while (u1q_w - u1q_r >= 255u)             /* full: wait, or send one ourselves if interrupts are off */\n            if ((pm & 1u) && (U_ISR & 0x80u)) {\n                U_TDR = u1q[u1q_r & 255u];\n                u1q_r++;\n            }\n        u1q[u1q_w & 255u] = (uint8_t)c;\n        u1q_w++;\n        R32(0x40013800u) |= 0x80u;               /* the send interrupt */\n        return;\n    }\n    while (!(U_ISR & 0x80u))\n        ;\n    U_TDR = c & 0xFFu;\n}\n\nstatic void puts_(const char *s)\n{\n    while (*s)\n        put((uint8_t)*s++);\n}\n\nstatic void put_hex(uint32_t v, int digits)\n{\n    for (int i = (digits - 1) * 4; i >= 0; i -= 4)\n        put(\"0123456789abcdef\"[(v >> i) & 15u]);\n}\n\nstatic void eol(void)\n{\n    put('\\r');\n    put('\\n');\n}\n\nstatic void say(const char *s)\n{\n    put('#');\n    puts_(s);\n    eol();\n}\n\nstatic void delay_ms(uint32_t ms)\n{\n    while (ms--) {\n        while (!(SYST_CSR & 0x10000u))\n            poll();\n    }\n}\n\n/* ---- pins ---------------------------------------------------------------------------- */\nstatic void make_output(uint32_t port, uint32_t pin)\n{\n    uint32_t sh = pin * 2u;\n    R32(port + OTYPER) &= ~(1u << pin);\n    R32(port + OSPEEDR) |= 3u << sh;\n    R32(port + PUPDR) &= ~(3u << sh);\n    R32(port + MODER) = (R32(port + MODER) & ~(3u << sh)) | (1u << sh);\n}\n\nstatic void make_input_pullup(uint32_t port, uint32_t pin)\n{\n    uint32_t sh = pin * 2u;\n    R32(port + MODER) &= ~(3u << sh);\n    R32(port + PUPDR) = (R32(port + PUPDR) & ~(3u << sh)) | (1u << sh);\n}\n\nstatic void pins_init(void)\n{\n    RCC_AHBENR |= (1u << 17) | (1u << 18) | (1u << 19) | (1u << 20) | (1u << 22);   /* ports A, B, C, D, F */\n    (void)RCC_AHBENR;\n    R32(GPIOA + BRR) = LCD_BL;\n    R32(GPIOC + BSRR) = LCD_CS | LCD_DC | LCD_WR;\n    R32(GPIOF + BSRR) = LCD_RST;\n    for (uint32_t i = 8; i < 16; i++)\n        make_output(GPIOB, i);\n    make_output(GPIOC, 10);\n    make_output(GPIOC, 11);\n    make_output(GPIOC, 12);\n    make_output(GPIOF, 6);\n    make_output(GPIOA, 4);\n    for (uint32_t i = 2; i < 6; i++)             /* keypad columns */\n        make_input_pullup(GPIOB, i);\n    make_input_pullup(GPIOF, 7);                 /* the two keys with their own pins */\n    make_input_pullup(GPIOD, 2);\n}\n\n/* ---- screen bus: the same order of edges as the factory program ------------------- */\nstatic inline void bus(uint32_t b)\n{\n    R16(GPIOB + ODR) = (uint16_t)((R16(GPIOB + ODR) & 0x00FFu) | (b << 8));\n}\n\nstatic void wr_byte(uint32_t b)\n{\n    R32(GPIOC + BRR) = LCD_WR;\n    bus(b);\n    __asm__ volatile(\"nop\");\n    R32(GPIOC + BSRR) = LCD_WR;\n}\n\nstatic void lcd_cmd(uint32_t c)\n{\n    R32(GPIOC + BRR) = LCD_CS;\n    R32(GPIOC + BRR) = LCD_DC;\n    wr_byte(c);\n    R32(GPIOC + BSRR) = LCD_CS;\n}\n\nstatic void lcd_data(uint32_t d)\n{\n    R32(GPIOC + BRR) = LCD_CS;\n    R32(GPIOC + BSRR) = LCD_DC;\n    wr_byte(d);\n    R32(GPIOC + BSRR) = LCD_CS;\n}\n\nstatic void lcd_data16(uint32_t d)\n{\n    lcd_data(d >> 8);\n    lcd_data(d & 0xFFu);\n}\n\nstatic const uint8_t init_seq[] = {\n    0xB2, 5, 0x05, 0x05, 0x00, 0x33, 0x33,\n    0xB7, 1, 0x35,\n    0xC0, 1, 0x2C,\n    0xC2, 1, 0x01,\n    0xC3, 1, 0x0F,\n    0xC4, 1, 0x20,\n    0xC6, 1, 0x11,\n    0xD0, 2, 0xA4, 0xA1,\n    0xE8, 1, 0x03,\n    0xE9, 3, 0x09, 0x09, 0x08,\n    0xBB, 1, 0x3F,\n    0xE0, 14, 0xD0, 0x05, 0x09, 0x09, 0x08, 0x14, 0x28, 0x33, 0x3F, 0x07, 0x13, 0x14, 0x28, 0x30,\n    0xE1, 14, 0xD0, 0x05, 0x09, 0x09, 0x08, 0x03, 0x24, 0x32, 0x32, 0x3B, 0x14, 0x13, 0x28, 0x2F,\n    0x36, 1, 0xC0,\n    0x3A, 1, 0x05,\n    0x21, 0,\n    0x29, 0\n};\n\nstatic void lcd_init(void)\n{\n    R32(GPIOF + BSRR) = LCD_RST;\n    delay_ms(5);\n    R32(GPIOF + BRR) = LCD_RST;\n    delay_ms(15);\n    R32(GPIOF + BSRR) = LCD_RST;\n    delay_ms(150);\n    lcd_cmd(0x11);\n    delay_ms(150);\n    for (uint32_t i = 0; i < sizeof init_seq;) {\n        uint32_t n;\n        lcd_cmd(init_seq[i++]);\n        for (n = init_seq[i++]; n; n--)\n            lcd_data(init_seq[i++]);\n    }\n}\n\nstatic uint32_t cx(uint32_t c);\nstatic void lcd_rect(uint32_t x, uint32_t y, uint32_t w, uint32_t h, uint32_t color)\n{\n    color = cx(color);\n    if (!w || !h || x >= WIDTH || y >= HEIGHT)\n        return;\n    if (x + w > WIDTH)\n        w = WIDTH - x;\n    if (y + h > HEIGHT)\n        h = HEIGHT - y;\n    lcd_cmd(0x2A);\n    lcd_data16(x);\n    lcd_data16(x + w - 1);\n    lcd_cmd(0x2B);\n    lcd_data16(y);\n    lcd_data16(y + h - 1);\n    lcd_cmd(0x2C);\n    R32(GPIOC + BRR) = LCD_CS;\n    R32(GPIOC + BSRR) = LCD_DC;\n",
+    "total_lines": 12117
+  },
+  "summary": "main.c: lines 1–260 of 12117 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 260,
+    "total": 12117,
+    "next_offset": 260
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\src\\main.c"
+    }
+  ],
+  "links": []
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ev_281a73cac708f60bee79b981b9ca5698ff64080f6270ea14163db7f93466a97f",
+  "subject": {
+    "kind": "script",
+    "sha256": "1eb3834006ab081aa04220aca41b09626e73de183f560dc75e2bb16428b41f2f",
+    "name": "index.html"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 80,
+    "offset": 560,
+    "path": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\index.html"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 224121,
+    "lines": 80,
+    "more": true,
+    "offset": 560,
+    "path": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\index.html",
+    "replaced_sequences": 0,
+    "text": "    tail.push(...got);\n    for (let i = 0; i + 8 <= tail.length; i++) {\n      if (tail[i] === 0x5A && tail[i + 1] === 0x62 && tail[i + 2] <= 8) seen.beacon = tail[i + 2];\n      if (tail[i] !== 0xAA || tail[i + 1] !== 0x42 || tail[i + 3] || tail[i + 4] || tail[i + 7] !== 0xEF) continue;\n      if (crc16(tail.slice(i + 1, i + 5)) !== ((tail[i + 5] << 8) | tail[i + 6])) continue;\n      seen.status = tail[i + 2];\n      seen.t = Math.round(performance.now() - since);\n      if (verbose) log(\"loader answered \\\"enter update mode\\\" with \" + seen.status.toString(16) + \" after \" + seen.t + \" ms\");\n      await link.drain(120);\n      return seen;\n    }\n    tail = tail.slice(-7);\n  }\n  seen.t = null;\n  if (verbose) log(\"no answer from the loader in \" + Math.round(maxMs / 1000) + \" s\" + (seen.bytes ? \" (\" + seen.bytes + \" other bytes heard)\" : \"\"));\n  return seen;\n}\n\n// ---------------------------------------------------------------------------\n// Reading through restart timing.\n// ---------------------------------------------------------------------------\nasync function openLink(port) {\n  const link = new Link(port);\n  try { await link.open(BAUD); }\n  catch (e) { log(\"could not open the port: \" + String(e && e.message || e)); throw new Error(\"OPEN_FAILED\"); }\n  log(\"port open at \" + BAUD + \" baud\");\n  return link;\n}\n\n\n// Store a program of one to four blocks (the loader must be in update mode). The loader wants\n// the blocks in order, each exactly 1024 bytes; the last one is filled up with FF.\nasync function storeImage(link, img, tick) {\n  const n = Math.ceil(img.length / PKG);\n  if (n < 5 || n > MAX_BLOCKS) throw new Error(\"IMAGE_BAD\");\n  const rec = [];\n  const fail = (code, detail) => { result.failures.push({ code, detail, frames: rec }); const e = new Error(code); e.detail = detail; return e; };\n  let st = await loaderCommand(link, \"greeting\", 0x01, 0, ascii(\"BOOTLOADER\"), TIMING.loaderReply, 3, rec);\n  if (st !== 0x06) throw fail(st === null ? \"LOADER_SILENT\" : \"LOADER_REFUSED\", { stage: \"greeting\", status: st });\n  st = await loaderCommand(link, \"count\", 0x04, 0, [n], TIMING.loaderReply, 3, rec);\n  if (st !== 0x06) throw fail(st === null ? \"LOADER_STOPPED\" : \"LOADER_REFUSED\", { stage: \"count\", status: st });\n  for (let k = 0; k < n; k++) {\n    const block = new Uint8Array(PKG).fill(0xFF);\n    block.set(img.subarray(k * PKG, Math.min(img.length, (k + 1) * PKG)));\n    scramble(block, k, n);\n    let stored = false, unanswered = false;\n    for (let i = 1; i <= 4 && !stored; i++) {\n      st = await loaderCommand(link, \"block \" + (k + 1) + \" of \" + n, 0x03, k, block, TIMING.loaderWrite, 1, rec);\n      // \"out of order\" after an unanswered try means the first try was stored and only its answer was lost\n      if (st === 0x06 || (st === 0xE2 && unanswered)) stored = true;\n      else if (st === null) unanswered = true;\n      else if (st !== 0xE3 && st !== 0xE1) throw fail(\"LOADER_REFUSED\", { stage: \"block\", block: k, status: st });\n      if (!stored) await link.drain(250);\n    }\n    if (!stored) throw fail(unanswered ? \"LOADER_STOPPED\" : \"WRITE_FAILED\", { stage: \"block\", block: k });\n    result.blocks = k + 1;\n    if (tick) tick(k + 1, n);\n  }\n}\n\n// Lines the program sends (\"#...\" up to the end of the line), as they complete. Nothing is ever\n// sent to the program: the loader's frame would make it restart.\nfunction lineReader(link) {\n  let text = \"\";\n  return async function next(ms) {\n    const got = await link.read(4096, ms);\n    const out = [];\n    if (!got.length) return out;\n    result.heardBytes += got.length;\n    if (!result.firstHeard) result.firstHeard = hex(got.subarray(0, 24));\n    text += Array.from(got, b => (b >= 0x20 && b < 0x7F) || b === 10 ? String.fromCharCode(b) : \"\").join(\"\");\n    for (;;) {\n      const nl = text.indexOf(\"\\n\");\n      if (nl < 0) break;\n      const line = text.slice(0, nl); text = text.slice(nl + 1);\n      const at = line.lastIndexOf(\"#\");\n      if (at < 0) continue;\n      const said = line.slice(at + 1).trim();\n      if (said) out.push(said);\n    }\n",
+    "total_lines": 864
+  },
+  "summary": "index.html: lines 561–640 of 864 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 80,
+    "total": 864,
+    "next_offset": 640
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\index.html"
+    }
+  ],
+  "links": []
+}

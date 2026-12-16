@@ -1,0 +1,155 @@
+{
+  "id": "ev_4cda6d2ae26d6c69c1029e33441ff200b053147ad0a84ff51982c1dbe2ae6f9d",
+  "subject": {
+    "kind": "raw-binary",
+    "sha256": "70d8f96955522fc78226e72eff444682b2d0d9102a1599a7993815beb809cc5f",
+    "name": "wavex-uv32-9.0.bin"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 200,
+    "mode": "regex",
+    "offset": 0,
+    "pattern": "Squelch|frequency|Narrow FM|Wide FM|FM watch|Scanning FM|FM broadcast|Type frequency|Channels|CHANNELS|Save as channel"
+  },
+  "result": {
+    "matches": [
+      {
+        "address": "0x8016e5a",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "Narrow FM"
+      },
+      {
+        "address": "0x8016eae",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "Ch squelch"
+      },
+      {
+        "address": "0x8016f1d",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "All channels"
+      },
+      {
+        "address": "0x8016ffa",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "Channels"
+      },
+      {
+        "address": "0x80170c4",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "Save as channel"
+      },
+      {
+        "address": "0x801715e",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "Squelch  "
+      },
+      {
+        "address": "0x801755c",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "CHANNELS"
+      },
+      {
+        "address": "0x801765f",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "FM watch"
+      },
+      {
+        "address": "0x8017954",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "Scanning FM"
+      },
+      {
+        "address": "0x80179ee",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "FM broadcast"
+      },
+      {
+        "address": "0x8017ddc",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "Wide FM"
+      },
+      {
+        "address": "0x8017e3f",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "*: frequency (region)"
+      },
+      {
+        "address": "0x80181a3",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "Type frequency"
+      },
+      {
+        "address": "0x801838b",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "Squelch"
+      }
+    ],
+    "total": 14
+  },
+  "summary": "14 strings match \"Squelch|frequency|Narrow FM|Wide FM|FM watch|Scanning FM|FM broadcast|Type frequency|Channels|CHANNELS|Save as channel\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 14,
+    "total": 14
+  },
+  "locations": [],
+  "links": []
+}

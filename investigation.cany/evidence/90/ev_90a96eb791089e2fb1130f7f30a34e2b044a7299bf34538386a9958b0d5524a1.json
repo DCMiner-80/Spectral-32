@@ -1,0 +1,54 @@
+{
+  "id": "ev_90a96eb791089e2fb1130f7f30a34e2b044a7299bf34538386a9958b0d5524a1",
+  "subject": {
+    "kind": "text",
+    "sha256": "c4a6595fef8b50a622f1e47c34342aeafd280cdff614e13e889123880cf71545",
+    "name": "epi.rs"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 100,
+    "offset": 670,
+    "path": "C:\\Users\\Dcimi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\eframe-0.31.1\\src\\epi.rs"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 33494,
+    "lines": 100,
+    "more": true,
+    "offset": 670,
+    "path": "C:\\Users\\Dcimi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\eframe-0.31.1\\src\\epi.rs",
+    "replaced_sequences": 0,
+    "text": "        // Safety: the lifetime is correct.\n        unsafe { Ok(DisplayHandle::borrow_raw(self.raw_display_handle.clone()?)) }\n    }\n}\n\nimpl Frame {\n    /// Create a new empty [Frame] for testing [App]s in kittest.\n    #[doc(hidden)]\n    pub fn _new_kittest() -> Self {\n        Self {\n            #[cfg(feature = \"glow\")]\n            gl: None,\n            #[cfg(all(feature = \"glow\", not(target_arch = \"wasm32\")))]\n            glow_register_native_texture: None,\n            info: IntegrationInfo::mock(),\n            #[cfg(not(target_arch = \"wasm32\"))]\n            raw_display_handle: Err(HandleError::NotSupported),\n            #[cfg(not(target_arch = \"wasm32\"))]\n            raw_window_handle: Err(HandleError::NotSupported),\n            storage: None,\n            #[cfg(feature = \"wgpu\")]\n            wgpu_render_state: None,\n        }\n    }\n\n    /// True if you are in a web environment.\n    ///\n    /// Equivalent to `cfg!(target_arch = \"wasm32\")`\n    #[allow(clippy::unused_self)]\n    pub fn is_web(&self) -> bool {\n        cfg!(target_arch = \"wasm32\")\n    }\n\n    /// Information about the integration.\n    pub fn info(&self) -> &IntegrationInfo {\n        &self.info\n    }\n\n    /// A place where you can store custom data in a way that persists when you restart the app.\n    pub fn storage(&self) -> Option<&dyn Storage> {\n        self.storage.as_deref()\n    }\n\n    /// A place where you can store custom data in a way that persists when you restart the app.\n    pub fn storage_mut(&mut self) -> Option<&mut (dyn Storage + 'static)> {\n        self.storage.as_deref_mut()\n    }\n\n    /// A reference to the underlying [`glow`] (OpenGL) context.\n    ///\n    /// This can be used, for instance, to:\n    /// * Render things to offscreen buffers.\n    /// * Read the pixel buffer from the previous frame (`glow::Context::read_pixels`).\n    /// * Render things behind the egui windows.\n    ///\n    /// Note that all egui painting is deferred to after the call to [`App::update`]\n    /// ([`egui`] only collects [`egui::Shape`]s and then eframe paints them all in one go later on).\n    ///\n    /// To get a [`glow`] context you need to compile with the `glow` feature flag,\n    /// and run eframe using [`Renderer::Glow`].\n    #[cfg(feature = \"glow\")]\n    pub fn gl(&self) -> Option<&std::sync::Arc<glow::Context>> {\n        self.gl.as_ref()\n    }\n\n    /// Register your own [`glow::Texture`],\n    /// and then you can use the returned [`egui::TextureId`] to render your texture with [`egui`].\n    ///\n    /// This function will take the ownership of your [`glow::Texture`], so please do not delete your [`glow::Texture`] after registering.\n    #[cfg(all(feature = \"glow\", not(target_arch = \"wasm32\")))]\n    pub fn register_native_glow_texture(&mut self, native: glow::Texture) -> egui::TextureId {\n        self.glow_register_native_texture.as_mut().unwrap()(native)\n    }\n\n    /// The underlying WGPU render state.\n    ///\n    /// Only available when compiling with the `wgpu` feature and using [`Renderer::Wgpu`].\n    ///\n    /// Can be used to manage GPU resources for custom rendering with WGPU using [`egui::PaintCallback`]s.\n    #[cfg(feature = \"wgpu\")]\n    pub fn wgpu_render_state(&self) -> Option<&egui_wgpu::RenderState> {\n        self.wgpu_render_state.as_ref()\n    }\n}\n\n/// Information about the web environment (if applicable).\n#[derive(Clone, Debug)]\n#[cfg(target_arch = \"wasm32\")]\npub struct WebInfo {\n    /// The browser user agent.\n    pub user_agent: String,\n\n    /// Information about the URL.\n    pub location: Location,\n}\n\n/// Information about the URL.\n///\n/// Everything has been percent decoded (`%20` -> ` ` etc).\n#[cfg(target_arch = \"wasm32\")]\n",
+    "total_lines": 908
+  },
+  "summary": "epi.rs: lines 671–770 of 908 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 100,
+    "total": 908,
+    "next_offset": 770
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Dcimi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\eframe-0.31.1\\src\\epi.rs"
+    }
+  ],
+  "links": []
+}

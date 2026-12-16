@@ -1,0 +1,46 @@
+{
+  "id": "ev_4db0679b822633ebdc7c476653dd39dc7c4a255dbd6c1baf1f03f2b284e8da74",
+  "subject": {
+    "kind": "raw-binary",
+    "sha256": "70d8f96955522fc78226e72eff444682b2d0d9102a1599a7993815beb809cc5f",
+    "name": "wavex-uv32-9.0.bin"
+  },
+  "operation": "native_sections_list",
+  "params": {},
+  "result": {
+    "sections": [
+      {
+        "end": "0x801ef59",
+        "entropy": null,
+        "exec": true,
+        "file_offset": 0,
+        "file_size": 122664,
+        "kind": "code",
+        "name": "code",
+        "read": true,
+        "segment": null,
+        "size": 122664,
+        "start": "0x8001031",
+        "write": true
+      }
+    ],
+    "segments": []
+  },
+  "summary": "0 segments and 1 sections.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [],
+  "links": []
+}

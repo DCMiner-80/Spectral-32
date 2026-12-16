@@ -1,0 +1,49 @@
+{
+  "id": "ev_ebd4ff11be01eb40dbee9195e50825d282bd3dd60312548efc76738a7c05d9fe",
+  "subject": {
+    "kind": "zip",
+    "sha256": "bb1381bde34bde6cbf62a4bedf601acb179d34c736c4b11982e98d636783695b",
+    "name": "wavex-uv32-9.0.zip"
+  },
+  "operation": "core_archive_extract",
+  "params": {
+    "max_bytes": 4294967296,
+    "max_files": 100000,
+    "path": "C:\\Users\\Dcimi\\Downloads\\wavex-uv32-9.0.zip"
+  },
+  "result": {
+    "bytes_written": 3052066,
+    "contradictions": [],
+    "files_written": 59,
+    "output_directory": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-2930a2338c708dbc",
+    "skipped": []
+  },
+  "summary": "Extracted 59 files (3052066 bytes) from wavex-uv32-9.0.zip into C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-2930a2338c708dbc.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "nested_not_extracted",
+      "message": "Archives inside the archive are written as files, not unpacked; run core_archive_extract on them."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 59,
+    "total": 59
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-2930a2338c708dbc",
+      "label": "output folder"
+    }
+  ],
+  "links": []
+}

@@ -1,0 +1,98 @@
+{
+  "id": "ev_87fb742b9e115ca5511189626fbbc34c2a4fe6eaab63f2cbf07dbee332b38ead",
+  "subject": {
+    "kind": "directory",
+    "sha256": "3ed1438aa626181364a1345d0c409a5aec4a7bdeba418047982c66ab622278ad",
+    "name": "craft-anything-extract-2930a2338c708dbc"
+  },
+  "operation": "core_evidence_browse",
+  "params": {
+    "show": {
+      "field_names": true,
+      "kind": "rows",
+      "limit": 5,
+      "list": "entries"
+    },
+    "source": {
+      "evidence_id": "ev_eb260fd899be8e364772c1ebc42779e55f5956661cf6a97986408c6d5d01c223",
+      "kind": "saved"
+    }
+  },
+  "result": {
+    "coverage": {
+      "at_end": false,
+      "examined": 5,
+      "next_offset": 5,
+      "status": "page",
+      "total": 69
+    },
+    "from_evidence": "ev_eb260fd899be8e364772c1ebc42779e55f5956661cf6a97986408c6d5d01c223",
+    "from_tool": "core_archive_show",
+    "shown": {
+      "field_names": [
+        "depth",
+        "kind",
+        "path",
+        "sha256",
+        "size"
+      ],
+      "items": [
+        {
+          "depth": 0,
+          "kind": "directory",
+          "path": "wavex-uv32-9.0",
+          "size": 0
+        },
+        {
+          "depth": 0,
+          "kind": "text",
+          "path": "wavex-uv32-9.0/.gitattributes",
+          "sha256": "effea661bb9ca91781346a199a2f989cfc2b1665689ef1a4e1a125b7bcf260b4",
+          "size": 30
+        },
+        {
+          "depth": 0,
+          "kind": "directory",
+          "path": "wavex-uv32-9.0/.github",
+          "size": 0
+        },
+        {
+          "depth": 0,
+          "kind": "text",
+          "path": "wavex-uv32-9.0/.github/FUNDING.yml",
+          "sha256": "eb56f16a4467c5e5da10f466d9545d4fce740e5799322765d8db53dbcecf9352",
+          "size": 61
+        },
+        {
+          "depth": 0,
+          "kind": "directory",
+          "path": "wavex-uv32-9.0/.github/ISSUE_TEMPLATE",
+          "size": 0
+        }
+      ],
+      "list": "entries",
+      "offset": 0,
+      "total": 69
+    }
+  },
+  "summary": "Part of core_archive_show evidence (page).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "partial",
+    "examined": 5,
+    "total": 69,
+    "next_offset": 5
+  },
+  "locations": [],
+  "links": [
+    "ev_eb260fd899be8e364772c1ebc42779e55f5956661cf6a97986408c6d5d01c223"
+  ]
+}

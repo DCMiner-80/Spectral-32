@@ -1,0 +1,39 @@
+{
+  "id": "ev_a9d0ed2b9e57f00c557fae188da66c5888ac768fb29ca035a0bb381eb1950d8f",
+  "subject": {
+    "kind": "raw-binary",
+    "sha256": "70d8f96955522fc78226e72eff444682b2d0d9102a1599a7993815beb809cc5f",
+    "name": "wavex-uv32-9.0.bin"
+  },
+  "operation": "native_functions_list",
+  "params": {
+    "limit": 500,
+    "offset": 0
+  },
+  "result": {
+    "functions": [],
+    "total": 0
+  },
+  "summary": "0 functions (showing 0).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "static_analysis_only",
+      "message": "functions reached only through computed pointers or at run time may be missing; absence is not proof"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 0,
+    "total": 0
+  },
+  "locations": [],
+  "links": []
+}

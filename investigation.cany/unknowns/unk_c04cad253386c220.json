@@ -1,0 +1,22 @@
+{
+  "id": "unk_c04cad253386c220",
+  "revision": 4,
+  "question": "Can the supplied Cortex-M firmware binary's routines be reliably decompiled by the available native analysis engine?",
+  "severity": "medium",
+  "domain": "binary decompilation",
+  "status": "resolved",
+  "probes": [
+    "If native routine details are needed later, repair/reimport the Ghidra target or use a Thumb-aware decompiler."
+  ],
+  "evidence_for": [
+    "ev_20652363ba42b45801eb687f097cf203908f8f2df5823a536b2f75da1d04391a",
+    "ev_65074e6324ae9bad1b9b12c3c16fa61908032e3ba5f0772fce51cc61cfce2724",
+    "ev_d9f98d344f098101a96870ea8d8a55711d07808dfe3cf59229b0fa84cda71e1e",
+    "ev_52d3c9cc5f434215f4810dd59338ec16aa2f622aed3f647e6c70237c784b40e3",
+    "ev_883b98f92e479a9b82bf16d8ab6135d7edf8126cd11b3e7e9be6d14c59e2c866",
+    "ev_950535b489677f2e28924304c89729abb5c952943d3ee1b5c7cdbeeadf0effd0",
+    "ev_4ad9cf371f174a1842cba156f1220b7126467448a04b897f042b2423bbbe538f"
+  ],
+  "evidence_against": [],
+  "resolution": "For the available analysis setup, the answer is no: this firmware did not yield reliable native routine pseudocode. Deep-mode Ghidra could not open its cached target program, and the fallback treated Cortex-M0 Thumb code as ARM, reporting only an entry stub at 0x08001000 with 24 inline-assembly instructions and no useful calls. It also recovered no xrefs or containing functions for the relevant UI strings. A repaired Ghidra project or Thumb-aware tool would be needed for future routine-level recovery; no unverified instruction interpretation was used to change application behavior."
+}

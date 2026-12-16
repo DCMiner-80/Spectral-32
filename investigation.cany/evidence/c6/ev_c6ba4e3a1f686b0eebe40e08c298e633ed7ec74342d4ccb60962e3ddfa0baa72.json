@@ -1,0 +1,56 @@
+{
+  "id": "ev_c6ba4e3a1f686b0eebe40e08c298e633ed7ec74342d4ccb60962e3ddfa0baa72",
+  "subject": {
+    "kind": "unknown",
+    "sha256": "70d8f96955522fc78226e72eff444682b2d0d9102a1599a7993815beb809cc5f",
+    "name": "wavex-uv32-9.0.bin"
+  },
+  "operation": "core_target_triage",
+  "params": {
+    "path": null
+  },
+  "result": {
+    "description": "A file we don't recognise yet",
+    "kind": "unknown",
+    "next_steps": [
+      {
+        "tool": "native_bytes_show",
+        "why": "look at the raw bytes"
+      },
+      {
+        "tool": "firmware_regions_list",
+        "why": "find compressed parts, archives or file systems packed inside"
+      },
+      {
+        "tool": "core_target_open",
+        "why": "reopen with format=raw-binary if it is machine code"
+      }
+    ],
+    "plain_english": "wavex-uv32-9.0.bin isn't a format we recognise yet.",
+    "recommended_toolsets": [
+      "core",
+      "formats"
+    ],
+    "size": 122664
+  },
+  "summary": "wavex-uv32-9.0.bin isn't a format we recognise yet.",
+  "confidence": "inferred",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "detected_by_content",
+      "message": "the kind is detected from the first bytes and, to break ties, the file name"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [],
+  "links": []
+}

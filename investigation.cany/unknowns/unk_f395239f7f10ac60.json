@@ -1,0 +1,17 @@
+{
+  "id": "unk_f395239f7f10ac60",
+  "revision": 2,
+  "question": "Which application and source files are actually contained in the supplied firmware ZIP, and which binary is the main program?",
+  "severity": "high",
+  "domain": "target identification",
+  "status": "resolved",
+  "probes": [
+    "Inspect the ZIP inventory and identify file types, names, firmware images and executables."
+  ],
+  "evidence_for": [
+    "ev_417e171c88407ed897b8ae4f29aa76a113e39d8034e0f509697a56981e919aa5",
+    "ev_d1f9df20897a2cd7e7986a3ee40ccfcea1f57a429bc24e87622537be97b39cfe"
+  ],
+  "evidence_against": [],
+  "resolution": "The archive contains C firmware source, multiple firmware images, and two browser tools: the installer (index.html) and Bluetooth companion (link.html). The intended executable firmware image is wavex-uv32-9.0.bin; this is not a desktop executable."
+}

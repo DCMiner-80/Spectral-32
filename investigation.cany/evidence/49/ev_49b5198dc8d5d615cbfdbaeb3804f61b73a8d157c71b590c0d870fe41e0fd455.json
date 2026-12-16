@@ -1,0 +1,51 @@
+{
+  "id": "ev_49b5198dc8d5d615cbfdbaeb3804f61b73a8d157c71b590c0d870fe41e0fd455",
+  "subject": {
+    "kind": "raw-binary",
+    "sha256": "70d8f96955522fc78226e72eff444682b2d0d9102a1599a7993815beb809cc5f",
+    "name": "wavex-uv32-9.0.bin"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0x08001010"
+  },
+  "result": {
+    "engine": "ghidra",
+    "engine_entry": "0x0",
+    "entry": "0x8001010",
+    "function": "Reset",
+    "pseudo_code": "\r\n/* WARNING: Control flow encountered bad instruction data */\r\n\r\nvoid Reset(undefined4 *param_1,undefined4 param_2,undefined4 *param_3,undefined4 param_4)\r\n\r\n{\r\n  undefined4 unaff_r4;\r\n  undefined4 unaff_r5;\r\n  undefined4 *unaff_r6;\r\n  undefined4 unaff_r7;\r\n  undefined4 unaff_r9;\r\n  undefined4 unaff_r10;\r\n  undefined4 in_r12;\r\n  undefined4 unaff_lr;\r\n  bool in_NG;\r\n  bool in_ZR;\r\n  bool in_CY;\r\n  \r\n  if (in_CY) {\r\n    param_3 = param_1;\r\n  }\r\n  if (in_ZR) {\r\n    *param_1 = in_r12;\r\n    param_1[-1] = unaff_r4;\r\n    param_1[-2] = param_1;\r\n    *param_1 = in_r12;\r\n    param_1[-1] = unaff_r5;\r\n    param_1[-2] = param_4;\r\n    param_1[-3] = param_1;\r\n    *param_1 = in_r12;\r\n    param_1[-1] = unaff_r5;\r\n    param_1[-2] = param_4;\r\n    param_1[-3] = param_1;\r\n  }\r\n  if (in_NG) {\r\n    *unaff_r6 = 0x18;\r\n    unaff_r6[-1] = register0x00000054;\r\n    unaff_r6[-2] = in_r12;\r\n    unaff_r6[-3] = unaff_r10;\r\n    unaff_r6[-4] = unaff_r9;\r\n    unaff_r6[-5] = unaff_r6;\r\n    unaff_r6[-6] = unaff_r5;\r\n    unaff_r6[-7] = unaff_r4;\r\n    unaff_r6[-8] = param_2;\r\n    *unaff_r6 = unaff_lr;\r\n    unaff_r6[-1] = unaff_r10;\r\n    unaff_r6[-2] = unaff_r9;\r\n    unaff_r6[-3] = unaff_r7;\r\n    unaff_r6[-4] = param_3;\r\n    unaff_r6[-5] = param_1;\r\n  }\r\n                    /* WARNING: Bad instruction - Truncating control flow here */\r\n  halt_baddata();\r\n}\r\n\r\n",
+    "signature": "void Reset(undefined4 *param_1,undefined4 param_2,undefined4 *param_3,undefined4 param_4);"
+  },
+  "summary": "Pseudo-C for Reset from the Deep engine (55 lines).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "ghidra",
+    "engine_version": "12.2",
+    "host": "windows-x86_64",
+    "language_id": "ARM:LE:32:v7"
+  },
+  "limitations": [
+    {
+      "code": "deep_engine",
+      "message": "the pseudo-C comes from the external Deep engine (Ghidra), not the original source"
+    },
+    {
+      "code": "engine_rebased",
+      "message": "Ghidra loaded this program at 0x0, not where the built-in engine reads it (0x8001010); entry is the built-in address, engine_entry Ghidra's, and the addresses in Ghidra's names inside the pseudo-C (FUN_…, DAT_…) are Ghidra's"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x8001010"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

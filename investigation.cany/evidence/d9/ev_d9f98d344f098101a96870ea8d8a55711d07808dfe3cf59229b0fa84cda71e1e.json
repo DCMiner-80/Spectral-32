@@ -1,0 +1,72 @@
+{
+  "id": "ev_d9f98d344f098101a96870ea8d8a55711d07808dfe3cf59229b0fa84cda71e1e",
+  "subject": {
+    "kind": "raw-binary",
+    "sha256": "70d8f96955522fc78226e72eff444682b2d0d9102a1599a7993815beb809cc5f",
+    "name": "wavex-uv32-9.0.bin"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0x08001000"
+  },
+  "result": {
+    "calls": [],
+    "deep_engine_unavailable": {
+      "engine": "ghidra",
+      "message": "The person stopped Ghidra's analysis for this project; a new request starts it again.",
+      "reason": "stopped",
+      "requested": true
+    },
+    "engine": "clean-room lifter (Deep mode fallback: Ghidra was stopped)",
+    "entry": "0x8001000",
+    "function": "entry",
+    "gotos": 0,
+    "inline_asm": 24,
+    "pseudo_code": "int64_t entry(int64_t r0, int64_t r1, int64_t r3)\n{\n    __asm(\"andhs r2, r0, r0\");\n    __asm(\"stmdaeq r0, {r0, r4, ip}\");\n    __asm(\"stmdaeq r0, {r0, r3, r5, ip}\");\n    __asm(\"stmdaeq r0, {r0, r3, r5, ip}\");\n    __asm(\"stmdami r6, {r1, r4, r5, r6, sb, r10, ip, sp, pc}\");\n    __asm(\"stmdami r6, {r0, r2, r7, sb, r10, lr}\");\n    __asm(\"andhs r4, r0, 0x18000\");\n    __asm(\"andle r4, r1, 0x80000008\");\n    __asm(\"ldrb ip, [fp, r4]!\");\n    __asm(\"srsda sp!, 0x0\");\n    __asm(\"strdeq lr, pc, [r0], -lr\");\n    __asm(\"andhs r2, r0, r0\");\n    __asm(\"andhs r0, r0, r0\");\n    __asm(\"andhs r0, r0, r0, lsl 27\");\n    __asm(\"stmdavs r1, {r3, fp, lr}\");\n    __asm(\"andle r0, r1, r10, lsl 14\");\n    r2 -= 0;\n    *(uint32_t*)(r8 - 0x689) = r0;\n    __asm(\"stmdbmi r5, {r7, fp, sp, lr}\");\n    __asm(\"sbcslt r6, r2, 0xa0000\");\n    __asm(\"ldrpl r4, [r8], 0xb04\");\n    __asm(\"mcrrne p8, 0, r6, r0, c8\");\n    __asm(\"ldrbmi r6, [r0, -r8]!\");\n    __asm(\"andmi r4, r0, ip, lsl r4\");\n    __asm(\"mulhs r0, r4, r6\");\n    __asm(\"andhs r0, r0, r0\");\n}\n",
+    "signature": "int64_t entry(int64_t r0, int64_t r1, int64_t r3)",
+    "strings": [],
+    "structured": true
+  },
+  "summary": "Pseudo-C for entry (29 lines). Deep mode was on but Ghidra wasn't used (Ghidra was stopped), so this is the built-in decompiler's answer.",
+  "confidence": "inferred",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "register_level",
+      "message": "variables are machine registers and stack slots; types are not recovered"
+    },
+    {
+      "code": "calling_convention_assumed",
+      "message": "call arguments follow the usual arm convention and may be wrong for unusual functions"
+    },
+    {
+      "code": "conditions_from_flags",
+      "message": "branch conditions are rebuilt from the last compare and may be approximate"
+    },
+    {
+      "code": "inline_asm",
+      "message": "24 instructions have no C rule and are shown as __asm(...)"
+    },
+    {
+      "code": "deep_engine_unavailable",
+      "message": "The person stopped Ghidra's analysis for this project; a new request starts it again. So this came from the built-in decompiler, which is less exact."
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x8001000"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ev_002069720def3bdcbc5a53f734c2cc3feb0b879f42bcd89562ce1c2fb93bb756",
+  "subject": {
+    "kind": "text",
+    "sha256": "c4a6595fef8b50a622f1e47c34342aeafd280cdff614e13e889123880cf71545",
+    "name": "epi.rs"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 100,
+    "offset": 370,
+    "path": "C:\\Users\\Dcimi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\eframe-0.31.1\\src\\epi.rs"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 33494,
+    "lines": 100,
+    "more": true,
+    "offset": 370,
+    "path": "C:\\Users\\Dcimi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\eframe-0.31.1\\src\\epi.rs",
+    "replaced_sequences": 0,
+    "text": "    pub wgpu_options: egui_wgpu::WgpuConfiguration,\n\n    /// Controls whether or not the native window position and size will be\n    /// persisted (only if the \"persistence\" feature is enabled).\n    pub persist_window: bool,\n\n    /// The folder where `eframe` will store the app state. If not set, eframe will use a default\n    /// data storage path for each target system.\n    pub persistence_path: Option<std::path::PathBuf>,\n\n    /// Controls whether to apply dithering to minimize banding artifacts.\n    ///\n    /// Dithering assumes an sRGB output and thus will apply noise to any input value that lies between\n    /// two 8bit values after applying the sRGB OETF function, i.e. if it's not a whole 8bit value in \"gamma space\".\n    /// This means that only inputs from texture interpolation and vertex colors should be affected in practice.\n    ///\n    /// Defaults to true.\n    pub dithering: bool,\n\n    /// Android application for `winit`'s event loop.\n    ///\n    /// This value is required on Android to correctly create the event loop. See\n    /// [`EventLoopBuilder::build`] and [`with_android_app`] for details.\n    ///\n    /// [`EventLoopBuilder::build`]: winit::event_loop::EventLoopBuilder::build\n    /// [`with_android_app`]: winit::platform::android::EventLoopBuilderExtAndroid::with_android_app\n    #[cfg(target_os = \"android\")]\n    pub android_app: Option<winit::platform::android::activity::AndroidApp>,\n}\n\n#[cfg(not(target_arch = \"wasm32\"))]\nimpl Clone for NativeOptions {\n    fn clone(&self) -> Self {\n        Self {\n            viewport: self.viewport.clone(),\n\n            #[cfg(any(feature = \"glow\", feature = \"wgpu\"))]\n            event_loop_builder: None, // Skip any builder callbacks if cloning\n\n            #[cfg(any(feature = \"glow\", feature = \"wgpu\"))]\n            window_builder: None, // Skip any builder callbacks if cloning\n\n            #[cfg(feature = \"wgpu\")]\n            wgpu_options: self.wgpu_options.clone(),\n\n            persistence_path: self.persistence_path.clone(),\n\n            #[cfg(target_os = \"android\")]\n            android_app: self.android_app.clone(),\n\n            ..*self\n        }\n    }\n}\n\n#[cfg(not(target_arch = \"wasm32\"))]\nimpl Default for NativeOptions {\n    fn default() -> Self {\n        Self {\n            viewport: Default::default(),\n\n            vsync: true,\n            multisampling: 0,\n            depth_buffer: 0,\n            stencil_buffer: 0,\n            hardware_acceleration: HardwareAcceleration::Preferred,\n\n            #[cfg(any(feature = \"glow\", feature = \"wgpu\"))]\n            renderer: Renderer::default(),\n\n            run_and_return: true,\n\n            #[cfg(any(feature = \"glow\", feature = \"wgpu\"))]\n            event_loop_builder: None,\n\n            #[cfg(any(feature = \"glow\", feature = \"wgpu\"))]\n            window_builder: None,\n\n            #[cfg(feature = \"glow\")]\n            shader_version: None,\n\n            centered: false,\n\n            #[cfg(feature = \"wgpu\")]\n            wgpu_options: egui_wgpu::WgpuConfiguration::default(),\n\n            persist_window: true,\n\n            persistence_path: None,\n\n            dithering: true,\n\n            #[cfg(target_os = \"android\")]\n            android_app: None,\n        }\n    }\n}\n\n// ----------------------------------------------------------------------------\n\n",
+    "total_lines": 908
+  },
+  "summary": "epi.rs: lines 371–470 of 908 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 100,
+    "total": 908,
+    "next_offset": 470
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Dcimi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\eframe-0.31.1\\src\\epi.rs"
+    }
+  ],
+  "links": []
+}

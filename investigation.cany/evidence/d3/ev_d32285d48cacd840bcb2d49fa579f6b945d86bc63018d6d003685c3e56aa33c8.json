@@ -1,0 +1,91 @@
+{
+  "id": "ev_d32285d48cacd840bcb2d49fa579f6b945d86bc63018d6d003685c3e56aa33c8",
+  "subject": {
+    "kind": "raw-binary",
+    "sha256": "70d8f96955522fc78226e72eff444682b2d0d9102a1599a7993815beb809cc5f",
+    "name": "wavex-uv32-9.0.bin"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 200,
+    "mode": "literal",
+    "offset": 0,
+    "pattern": "CHANNEL"
+  },
+  "result": {
+    "matches": [
+      {
+        "address": "0x8016f1d",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "All channels"
+      },
+      {
+        "address": "0x8016ffa",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "Channels"
+      },
+      {
+        "address": "0x80170c4",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "Save as channel"
+      },
+      {
+        "address": "0x80172bc",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "back: channel menu"
+      },
+      {
+        "address": "0x801755c",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "CHANNELS"
+      },
+      {
+        "address": "0x80176fd",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "code",
+        "text": "Find channel"
+      }
+    ],
+    "total": 6
+  },
+  "summary": "6 strings match \"CHANNEL\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 6,
+    "total": 6
+  },
+  "locations": [],
+  "links": []
+}

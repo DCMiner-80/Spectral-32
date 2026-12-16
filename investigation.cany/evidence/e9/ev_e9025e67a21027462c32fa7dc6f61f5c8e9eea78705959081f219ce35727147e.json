@@ -1,0 +1,265 @@
+{
+  "id": "ev_e9025e67a21027462c32fa7dc6f61f5c8e9eea78705959081f219ce35727147e",
+  "subject": {
+    "kind": "directory",
+    "sha256": "af3d8894edb6fc942ee7ccd5673bf77d2aa0cf2a734c140125206f4400d8b1a8",
+    "name": "src"
+  },
+  "operation": "core_archive_show",
+  "params": {
+    "if_tampered": true,
+    "limit": 200,
+    "max_depth": 1,
+    "max_entries": 200000,
+    "max_total_bytes": 4294967296,
+    "offset": 0,
+    "path": "C:\\Users\\Dcimi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\eframe-0.31.1\\src"
+  },
+  "result": {
+    "by_kind": {
+      "directory": 2,
+      "text": 27
+    },
+    "containers": [],
+    "content_id": "inv_af3d8894edb6fc942ee7ccd5673bf77d2aa0cf2a734c140125206f4400d8b1a8",
+    "contradictions": [],
+    "entries": [
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "epi.rs",
+        "sha256": "c4a6595fef8b50a622f1e47c34342aeafd280cdff614e13e889123880cf71545",
+        "size": 33494
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "icon_data.rs",
+        "sha256": "73f4e8c114c45e5da3906446a3018caad6bdf2fbc2a02b823f6df135eaf1f8e9",
+        "size": 1738
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "lib.rs",
+        "sha256": "883a2a7ce5e529cbfb8b2000529b509eb0d92787b2a43f9ebecfab6ef3ae3741",
+        "size": 14697
+      },
+      {
+        "depth": 0,
+        "kind": "directory",
+        "path": "native",
+        "size": 0
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "native/app_icon.rs",
+        "sha256": "908c01af800ee3d5e085ecb2ea0dac3a990a64806a8940c18cf6ee4a54272603",
+        "size": 9795
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "native/epi_integration.rs",
+        "sha256": "aaf0af5887c33ed9b19ea989f42a199dd7ac3c32de907ba90c3e56d6b798856d",
+        "size": 13106
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "native/event_loop_context.rs",
+        "sha256": "14e4240b49fb911d87e02d59c01ea205186840f4fdfcdfc18def90f5ce1e42d4",
+        "size": 1793
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "native/file_storage.rs",
+        "sha256": "6449595b4dff381d1f8d5cbd8f48f7e15c5df72bb8105a69b238e9d50d010b5c",
+        "size": 8766
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "native/glow_integration.rs",
+        "sha256": "ed17ed50b192e3bd1036efe634b4a195a751f1f79b90ec9251d1f85240e3804b",
+        "size": 57382
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "native/mod.rs",
+        "sha256": "270082e9ac8ccea36d062a76a7f73c812ca47ef65cc01f43790e7fc8d6593198",
+        "size": 313
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "native/run.rs",
+        "sha256": "36f1280880c2c280e26f5c2c5feaec14e85854c06efac8123c05f55d7aa7ce65",
+        "size": 14279
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "native/wgpu_integration.rs",
+        "sha256": "c1678aa145aff7ef6fbc6391ff1d5f3c40560b6ea3d4b66fa3527294cc483036",
+        "size": 39179
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "native/winit_integration.rs",
+        "sha256": "7636441980b124ee96488c2c61547953eecf0917cd526672f2d7068026917166",
+        "size": 5202
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "stopwatch.rs",
+        "sha256": "5939ac911df9e19bca3d4354ec3195a3557c20fe17a5073cda28c90c9a9b4304",
+        "size": 1117
+      },
+      {
+        "depth": 0,
+        "kind": "directory",
+        "path": "web",
+        "size": 0
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "web/app_runner.rs",
+        "sha256": "4be076520b6ba7c50be2ee90437a84eaf3fd88e29fd1561023e22a3c6c0aa35b",
+        "size": 13315
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "web/backend.rs",
+        "sha256": "5518d887977a9ed0411a51aa8663dacc623e8db3b4d17d8ad0885c3de4f3c98b",
+        "size": 5193
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "web/events.rs",
+        "sha256": "b7c7ed4968ff17c80ba0de25a64d2f12eca4da1ee8b1bbbc55892ea4bf6ee873",
+        "size": 40253
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "web/input.rs",
+        "sha256": "e790673ac5c17c6a5cf7d197f12708adca5861dc963d5f02c85bfa0c27485ea4",
+        "size": 6273
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "web/mod.rs",
+        "sha256": "fbce359e6566114dacf75b5b68f82a2d0afd15b3e8cf89e339667f4cbb46232b",
+        "size": 11939
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "web/panic_handler.rs",
+        "sha256": "757c56a43c2cfd9fcc0231bc7452b2296e65266e6e0031efad08c92212c6429a",
+        "size": 2539
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "web/screen_reader.rs",
+        "sha256": "898d6110b4ddb1a72cbd13404257ee1788f577ffa2a3872ebb37ca660ad93946",
+        "size": 644
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "web/storage.rs",
+        "sha256": "2e962bfbf50dd6d7434182a8401a6d84588541fd7f6448b5cca29764e90bc073",
+        "size": 1307
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "web/text_agent.rs",
+        "sha256": "0275b3742fc03f7da5147bbd91bfe1109efa274b0e3bc970430f8d8a3c25e0a2",
+        "size": 7134
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "web/web_logger.rs",
+        "sha256": "60371f86eeb340eabb5e3561ee40e4bbb4c4bf62cb9cedd984e85709e098f3d7",
+        "size": 4427
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "web/web_painter.rs",
+        "sha256": "9cabebd692dd3c8f39c27a451c6a32285b7f0819da3305fd96c99a7c1926c76b",
+        "size": 1291
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "web/web_painter_glow.rs",
+        "sha256": "ceee9caa397397d52e43d354199beeb253edf70dbc317ab59f8afbabfc56d189",
+        "size": 6299
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "web/web_painter_wgpu.rs",
+        "sha256": "fcd3a51ab2bd31f52f021c22ce54374e2bca1bbfd317b52f2da815e76b590a8d",
+        "size": 12125
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "web/web_runner.rs",
+        "sha256": "72a1e60bab65f36d942c684b63a69594799d38af50967d3bc9c91cce627735c5",
+        "size": 10740
+      }
+    ],
+    "entries_total": 29,
+    "files": 27,
+    "hashed_bytes": 324340,
+    "path": "C:\\Users\\Dcimi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\eframe-0.31.1\\src",
+    "root": "src",
+    "root_kind": "directory",
+    "truncated": false,
+    "unopened_nested": 0
+  },
+  "summary": "src (directory) holds 27 files in 29 entries; 0 nested container(s).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "no_disk_images",
+      "message": "Disk images (DMG), installers (PKG/MSI) and compressed tarballs are listed as single files, not opened."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 29,
+    "total": 29
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Dcimi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\eframe-0.31.1\\src"
+    }
+  ],
+  "links": []
+}

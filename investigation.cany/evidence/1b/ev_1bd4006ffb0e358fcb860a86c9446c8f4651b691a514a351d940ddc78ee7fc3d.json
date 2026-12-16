@@ -1,0 +1,54 @@
+{
+  "id": "ev_1bd4006ffb0e358fcb860a86c9446c8f4651b691a514a351d940ddc78ee7fc3d",
+  "subject": {
+    "kind": "text",
+    "sha256": "883a2a7ce5e529cbfb8b2000529b509eb0d92787b2a43f9ebecfab6ef3ae3741",
+    "name": "lib.rs"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 80,
+    "offset": 50,
+    "path": "C:\\Users\\Dcimi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\eframe-0.31.1\\src\\lib.rs"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 14697,
+    "lines": 80,
+    "more": true,
+    "offset": 50,
+    "path": "C:\\Users\\Dcimi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\eframe-0.31.1\\src\\lib.rs",
+    "replaced_sequences": 0,
+    "text": "//!    }\n//! }\n//! ```\n//!\n//! ## Usage, web:\n//! ``` no_run\n//! # #[cfg(target_arch = \"wasm32\")]\n//! use wasm_bindgen::prelude::*;\n//!\n//! /// Your handle to the web app from JavaScript.\n//! # #[cfg(target_arch = \"wasm32\")]\n//! #[derive(Clone)]\n//! #[wasm_bindgen]\n//! pub struct WebHandle {\n//!     runner: eframe::WebRunner,\n//! }\n//!\n//! # #[cfg(target_arch = \"wasm32\")]\n//! #[wasm_bindgen]\n//! impl WebHandle {\n//!     /// Installs a panic hook, then returns.\n//!     #[allow(clippy::new_without_default)]\n//!     #[wasm_bindgen(constructor)]\n//!     pub fn new() -> Self {\n//!         // Redirect [`log`] message to `console.log` and friends:\n//!         eframe::WebLogger::init(log::LevelFilter::Debug).ok();\n//!\n//!         Self {\n//!             runner: eframe::WebRunner::new(),\n//!         }\n//!     }\n//!\n//!     /// Call this once from JavaScript to start your app.\n//!     #[wasm_bindgen]\n//!     pub async fn start(&self, canvas: web_sys::HtmlCanvasElement) -> Result<(), wasm_bindgen::JsValue> {\n//!         self.runner\n//!             .start(\n//!                 canvas,\n//!                 eframe::WebOptions::default(),\n//!                 Box::new(|cc| Ok(Box::new(MyEguiApp::new(cc))),)\n//!             )\n//!             .await\n//!     }\n//!\n//!     // The following are optional:\n//!\n//!     /// Shut down eframe and clean up resources.\n//!     #[wasm_bindgen]\n//!     pub fn destroy(&self) {\n//!         self.runner.destroy();\n//!     }\n//!\n//!     /// Example on how to call into your app from JavaScript.\n//!     #[wasm_bindgen]\n//!     pub fn example(&self) {\n//!         if let Some(app) = self.runner.app_mut::<MyEguiApp>() {\n//!             app.example();\n//!         }\n//!     }\n//!\n//!     /// The JavaScript can check whether or not your app has crashed:\n//!     #[wasm_bindgen]\n//!     pub fn has_panicked(&self) -> bool {\n//!         self.runner.has_panicked()\n//!     }\n//!\n//!     #[wasm_bindgen]\n//!     pub fn panic_message(&self) -> Option<String> {\n//!         self.runner.panic_summary().map(|s| s.message())\n//!     }\n//!\n//!     #[wasm_bindgen]\n//!     pub fn panic_callstack(&self) -> Option<String> {\n//!         self.runner.panic_summary().map(|s| s.callstack())\n//!     }\n//! }\n//! ```\n//!\n//! ## Feature flags\n#![doc = document_features::document_features!()]\n",
+    "total_lines": 458
+  },
+  "summary": "lib.rs: lines 51–130 of 458 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 80,
+    "total": 458,
+    "next_offset": 130
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Dcimi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\eframe-0.31.1\\src\\lib.rs"
+    }
+  ],
+  "links": []
+}

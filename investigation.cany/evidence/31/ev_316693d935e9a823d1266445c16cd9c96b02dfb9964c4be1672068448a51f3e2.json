@@ -1,0 +1,54 @@
+{
+  "id": "ev_316693d935e9a823d1266445c16cd9c96b02dfb9964c4be1672068448a51f3e2",
+  "subject": {
+    "kind": "script",
+    "sha256": "1eb3834006ab081aa04220aca41b09626e73de183f560dc75e2bb16428b41f2f",
+    "name": "index.html"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 60,
+    "offset": 340,
+    "path": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\index.html"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 224121,
+    "lines": 60,
+    "more": true,
+    "offset": 340,
+    "path": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\index.html",
+    "replaced_sequences": 0,
+    "text": "    if (c) { if (!c.num) c.num = chans.length + 1; chans.push(c); }\n  }\n  if (!chans.length) throw new Error(\"No channels found in that file.\" + (warn.length ? \" \" + warn.slice(0, 3).join(\"; \") : \"\"));\n  const mine = chans.length;\n  let n = Math.max(...chans.map(c => c.num));\n  for (const f of [16240000, 16242500, 16245000, 16247500, 16250000, 16252500]) {\n    const k = Math.floor((f % 100000) / 100);\n    chans.push({ num: ++n, name: \"WX \" + Math.floor(f / 100000) + \".\" + String(k).padStart(3, \"0\"), f, shift: 0, tone: 0, flags: 1, dcs: 0, mp: 0 });\n  }\n  for (const [name, f] of [[\"ISS VOICE\", 14580000], [\"ISS APRS\", 14582500], [\"ISS RPT DN\", 43780000], [\"SO-50 DN\", 43679500]])\n    chans.push({ num: ++n, name, f, shift: 0, tone: 0, flags: 3, dcs: 0, mp: 0 });\n  if (chans.length > CH_MAX) throw new Error(\"Too many channels for the flasher: \" + chans.length + \". It fits \" + (CH_MAX - 10) + \" of your own (plus 10 built in). Flash without a list, then send the full list (up to 990) from wavexradio.com/channels with Send to radio.\");\n  const out = new Uint8Array(8 + chans.length * CH_BYTES), dv = new DataView(out.buffer);\n  out.set([0x43, 0x48, 0x54, 0x42]);      // \"CHTB\"\n  dv.setUint32(4, chans.length, true);\n  chans.forEach((c, i) => {\n    const o = 8 + i * CH_BYTES;\n    dv.setUint32(o, c.f, true); dv.setInt32(o + 4, c.shift, true); dv.setUint16(o + 8, c.num & 0xFFFF, true); dv.setUint16(o + 10, c.dcs, true);\n    out[o + 12] = c.tone; out[o + 13] = c.flags; out[o + 27] = c.mp || 0;\n    for (let j = 0; j < c.name.length; j++) out[o + 14 + j] = c.name.charCodeAt(j);\n  });\n  return { bytes: out, count: chans.length, mine, warn };\n}\n\n\nfunction programImage() {\n  let img;\n  try { img = unb64(PROGRAM.b64); } catch (e) { throw new Error(\"IMAGE_BAD\"); }\n  if (img.length !== PROGRAM.len || img.length > PKG * MAX_BLOCKS || crc16(img) !== PROGRAM.crc) throw new Error(\"IMAGE_BAD\");\n  const dv = new DataView(img.buffer);\n  const sp = dv.getUint32(0, true), entry = dv.getUint32(4, true);\n  if ((sp & 0x2FFE0000) !== 0x20000000 || (entry & 1) !== 1 || entry < 0x08001000 || entry >= 0x08001000 + img.length) throw new Error(\"IMAGE_BAD\");\n  return applyPatches(img);\n}\n\nclass Link {\n  constructor(port) { this.port = port; this.buf = []; this.waiters = []; this.err = null; this.closed = false; this.lineErrors = 0; }\n  async open(baud) {\n    await this.port.open({ baudRate: baud, dataBits: 8, stopBits: 1, parity: \"none\", flowControl: \"none\", bufferSize: 65536 });\n    try { await this.port.setSignals({ dataTerminalReady: true, requestToSend: true }); } catch (e) { /* not all adapters allow it */ }\n    this.reader = this.port.readable.getReader();\n    this.writer = this.port.writable.getWriter();\n    this.pump = this._pump();\n  }\n  async _pump() {\n    for (;;) {\n      try {\n        for (;;) {\n          const { value, done } = await this.reader.read();\n          if (done) { this._wake(); return; }\n          if (value && value.length) { for (const b of value) this.buf.push(b); this._wake(); }\n        }\n      } catch (e) {\n        if (this.closed) break;\n        // A glitch on the line (the radio being switched off, say) ends this stream but not the\n        // port: the browser then offers a fresh stream, and reading simply carries on with it.\n        const glitch = /^(BreakError|FramingError|ParityError|BufferOverrunError)$/.test((e && e.name) || \"\");\n        if (!glitch || !this.port.readable || ++this.lineErrors > 2000) { this.err = e; break; }\n        if (this.lineErrors <= 5) log(\"line glitch (\" + e.name + \"); carrying on\");\n        try { this.reader.releaseLock(); } catch (e2) { /* already released */ }\n",
+    "total_lines": 864
+  },
+  "summary": "index.html: lines 341–400 of 864 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 60,
+    "total": 864,
+    "next_offset": 400
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\index.html"
+    }
+  ],
+  "links": []
+}

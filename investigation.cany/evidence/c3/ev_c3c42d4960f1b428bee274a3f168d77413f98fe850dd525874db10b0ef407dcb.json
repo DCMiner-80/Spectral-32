@@ -1,0 +1,105 @@
+{
+  "id": "ev_c3c42d4960f1b428bee274a3f168d77413f98fe850dd525874db10b0ef407dcb",
+  "subject": {
+    "kind": "text",
+    "sha256": "c4a6595fef8b50a622f1e47c34342aeafd280cdff614e13e889123880cf71545",
+    "name": "epi.rs"
+  },
+  "operation": "native_bytes_find",
+  "params": {
+    "encoding": "utf8",
+    "limit": 100,
+    "offset": 0,
+    "path": "C:\\Users\\Dcimi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\eframe-0.31.1\\src\\epi.rs",
+    "pattern": null,
+    "text": "event_loop_builder"
+  },
+  "result": {
+    "file_size": 33494,
+    "limit": 100,
+    "match_cap_reached": false,
+    "matches": [
+      {
+        "bytes": "6576656e745f6c6f6f705f6275696c646572",
+        "file_offset": 13908,
+        "file_offset_hex": "0x3654",
+        "length": 18,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "6576656e745f6c6f6f705f6275696c646572",
+        "file_offset": 13994,
+        "file_offset_hex": "0x36aa",
+        "length": 18,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "6576656e745f6c6f6f705f6275696c646572",
+        "file_offset": 16798,
+        "file_offset_hex": "0x419e",
+        "length": 18,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "6576656e745f6c6f6f705f6275696c646572",
+        "file_offset": 17837,
+        "file_offset_hex": "0x45ad",
+        "length": 18,
+        "matched": "utf8"
+      }
+    ],
+    "native_container": null,
+    "offset": 0,
+    "path": "C:\\Users\\Dcimi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\eframe-0.31.1\\src\\epi.rs",
+    "searched_for": [
+      {
+        "kind": "utf8",
+        "length": 18
+      }
+    ],
+    "total_matches": 4
+  },
+  "summary": "4 match(es) for utf8 in epi.rs; showing 4 from #0.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "file_bytes_only",
+      "message": "The file's bytes are searched as stored: compressed, encrypted or packed regions and data built at run time are not seen, so no match is not proof of absence."
+    },
+    {
+      "code": "no_addresses",
+      "message": "This file is not a readable ELF, PE or Mach-O program, so matches carry file offsets only."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 4,
+    "total": 4
+  },
+  "locations": [
+    {
+      "kind": "file_offset",
+      "value": "0x3654"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0x36aa"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0x419e"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0x45ad"
+    }
+  ],
+  "links": []
+}

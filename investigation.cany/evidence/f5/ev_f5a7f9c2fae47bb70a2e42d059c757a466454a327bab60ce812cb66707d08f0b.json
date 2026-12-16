@@ -1,0 +1,54 @@
+{
+  "id": "ev_f5a7f9c2fae47bb70a2e42d059c757a466454a327bab60ce812cb66707d08f0b",
+  "subject": {
+    "kind": "text",
+    "sha256": "c4a6595fef8b50a622f1e47c34342aeafd280cdff614e13e889123880cf71545",
+    "name": "epi.rs"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 40,
+    "offset": 0,
+    "path": "C:\\Users\\Dcimi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\eframe-0.31.1\\src\\epi.rs"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 33494,
+    "lines": 40,
+    "more": true,
+    "offset": 0,
+    "path": "C:\\Users\\Dcimi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\eframe-0.31.1\\src\\epi.rs",
+    "replaced_sequences": 0,
+    "text": "//! Platform-agnostic interface for writing apps using [`egui`] (epi = egui programming interface).\n//!\n//! `epi` provides interfaces for window management and serialization.\n//!\n//! Start by looking at the [`App`] trait, and implement [`App::update`].\n\n#![warn(missing_docs)] // Let's keep `epi` well-documented.\n\n#[cfg(target_arch = \"wasm32\")]\nuse std::any::Any;\n\n#[cfg(not(target_arch = \"wasm32\"))]\n#[cfg(any(feature = \"glow\", feature = \"wgpu\"))]\npub use crate::native::winit_integration::UserEvent;\n\n#[cfg(not(target_arch = \"wasm32\"))]\nuse raw_window_handle::{\n    DisplayHandle, HandleError, HasDisplayHandle, HasWindowHandle, RawDisplayHandle,\n    RawWindowHandle, WindowHandle,\n};\n#[cfg(not(target_arch = \"wasm32\"))]\nuse static_assertions::assert_not_impl_any;\n\n#[cfg(not(target_arch = \"wasm32\"))]\n#[cfg(any(feature = \"glow\", feature = \"wgpu\"))]\npub use winit::{event_loop::EventLoopBuilder, window::WindowAttributes};\n\n/// Hook into the building of an event loop before it is run\n///\n/// You can configure any platform specific details required on top of the default configuration\n/// done by `EFrame`.\n#[cfg(not(target_arch = \"wasm32\"))]\n#[cfg(any(feature = \"glow\", feature = \"wgpu\"))]\npub type EventLoopBuilderHook = Box<dyn FnOnce(&mut EventLoopBuilder<UserEvent>)>;\n\n/// Hook into the building of a the native window.\n///\n/// You can configure any platform specific details required on top of the default configuration\n/// done by `eframe`.\n#[cfg(not(target_arch = \"wasm32\"))]\n",
+    "total_lines": 908
+  },
+  "summary": "epi.rs: lines 1–40 of 908 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 40,
+    "total": 908,
+    "next_offset": 40
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Dcimi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\eframe-0.31.1\\src\\epi.rs"
+    }
+  ],
+  "links": []
+}

@@ -1,0 +1,60 @@
+{
+  "id": "ev_77b2c2fb167e4e81bff0b9d29da2d0fa3d0aa066ec7cbb03d8ac81c2a42eecab",
+  "subject": {
+    "kind": "raw-binary",
+    "sha256": "70d8f96955522fc78226e72eff444682b2d0d9102a1599a7993815beb809cc5f",
+    "name": "wavex-uv32-9.0.bin"
+  },
+  "operation": "native_address_show",
+  "params": {
+    "address": "0x8016edf"
+  },
+  "result": {
+    "address": "0x8016edf",
+    "bookmarks": {
+      "reason": "not bookmarked",
+      "remediation": "Bookmark it with native_bookmark_add.",
+      "state": "unavailable"
+    },
+    "comment": {
+      "reason": "no comment here",
+      "remediation": "Add one with native_comment_write.",
+      "state": "unavailable"
+    },
+    "function": {
+      "reason": "not inside any discovered function",
+      "remediation": "Run native_functions_list or native_functions_search to find nearby functions.",
+      "state": "unavailable"
+    },
+    "inline_comment": {
+      "reason": "no inline comment here",
+      "remediation": "Add one with native_inline_comment_write.",
+      "state": "unavailable"
+    },
+    "name": {
+      "reason": "no name at this address",
+      "remediation": "Give it one with native_name_set.",
+      "state": "unavailable"
+    }
+  },
+  "summary": "Context for 0x8016edf.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x8016edf"
+    }
+  ],
+  "links": []
+}

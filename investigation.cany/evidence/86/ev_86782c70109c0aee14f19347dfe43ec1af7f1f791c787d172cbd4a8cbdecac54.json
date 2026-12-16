@@ -1,0 +1,5958 @@
+{
+  "id": "ev_86782c70109c0aee14f19347dfe43ec1af7f1f791c787d172cbd4a8cbdecac54",
+  "subject": {
+    "kind": "script",
+    "sha256": "d8aefd4104920d1f17cfd92f928005a791ca54a227de2d672b665e3c9846a216",
+    "name": "link.html"
+  },
+  "operation": "js_app_map",
+  "params": {
+    "include_node_modules": false,
+    "input_path": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\link.html",
+    "limit": 200,
+    "max_nodes": 25000,
+    "offset": 0,
+    "source_paths": []
+  },
+  "result": {
+    "api_operations": [],
+    "app_kind": "web",
+    "bundlers": [],
+    "edges": [
+      {
+        "from": "event:link.html#inline-0#$(anydev):click",
+        "kind": "handled-by",
+        "to": "fn:link.html#inline-0#$(anydev).onclick@821"
+      },
+      {
+        "from": "event:link.html#inline-0#$(bell):click",
+        "kind": "handled-by",
+        "to": "fn:link.html#inline-0#toggleBell@606"
+      },
+      {
+        "from": "event:link.html#inline-0#$(chq):input",
+        "kind": "handled-by",
+        "to": "fn:link.html#inline-0#drawChans@658"
+      },
+      {
+        "from": "event:link.html#inline-0#$(chreload):click",
+        "kind": "handled-by",
+        "to": "fn:link.html#inline-0#$(chreload).onclick@835"
+      },
+      {
+        "from": "event:link.html#inline-0#$(clear):click",
+        "kind": "handled-by",
+        "to": "fn:link.html#inline-0#clearMsgs@618"
+      },
+      {
+        "from": "event:link.html#inline-0#$(connect):click",
+        "kind": "handled-by",
+        "to": "fn:link.html#inline-0#$(connect).onclick@816"
+      },
+      {
+        "from": "event:link.html#inline-0#$(disconnect):click",
+        "kind": "handled-by",
+        "to": "fn:link.html#inline-0#disconnect@211"
+      },
+      {
+        "from": "event:link.html#inline-0#$(fin):keydown",
+        "kind": "handled-by",
+        "to": "fn:link.html#inline-0#$(fin).onkeydown@825"
+      },
+      {
+        "from": "event:link.html#inline-0#$(go):click",
+        "kind": "handled-by",
+        "to": "fn:link.html#inline-0#tune@505"
+      },
+      {
+        "from": "event:link.html#inline-0#$(help):click",
+        "kind": "handled-by",
+        "to": "fn:link.html#inline-0#$(help).onclick@820"
+      },
+      {
+        "from": "event:link.html#inline-0#$(helpbtn):click",
+        "kind": "handled-by",
+        "to": "fn:link.html#inline-0#$(helpbtn).onclick@818"
+      },
+      {
+        "from": "event:link.html#inline-0#$(helpclose):click",
+        "kind": "handled-by",
+        "to": "fn:link.html#inline-0#$(helpclose).onclick@819"
+      },
+      {
+        "from": "event:link.html#inline-0#$(msgin):input",
+        "kind": "handled-by",
+        "to": "fn:link.html#inline-0#count@591"
+      },
+      {
+        "from": "event:link.html#inline-0#$(msgin):keydown",
+        "kind": "handled-by",
+        "to": "fn:link.html#inline-0#$(msgin).onkeydown@829"
+      },
+      {
+        "from": "event:link.html#inline-0#$(raw):keydown",
+        "kind": "handled-by",
+        "to": "fn:link.html#inline-0#$(raw).onkeydown@837"
+      },
+      {
+        "from": "event:link.html#inline-0#$(scan1):click",
+        "kind": "handled-by",
+        "to": "fn:link.html#inline-0#$(scan1).onclick@822"
+      },
+      {
+        "from": "event:link.html#inline-0#$(scan2):click",
+        "kind": "handled-by",
+        "to": "fn:link.html#inline-0#$(scan2).onclick@823"
+      },
+      {
+        "from": "event:link.html#inline-0#$(send):click",
+        "kind": "handled-by",
+        "to": "fn:link.html#inline-0#sendMsg@564"
+      },
+      {
+        "from": "event:link.html#inline-0#$(sendraw):click",
+        "kind": "handled-by",
+        "to": "fn:link.html#inline-0#$(sendraw).onclick@836"
+      },
+      {
+        "from": "event:link.html#inline-0#$(star):click",
+        "kind": "handled-by",
+        "to": "fn:link.html#inline-0#starNow@524"
+      },
+      {
+        "from": "event:link.html#inline-0#$(updgo):click",
+        "kind": "handled-by",
+        "to": "fn:link.html#inline-0#updStart@730"
+      },
+      {
+        "from": "event:link.html#inline-0#$(updinput):change",
+        "kind": "handled-by",
+        "to": "fn:link.html#inline-0#$(updinput).onchange@833"
+      },
+      {
+        "from": "event:link.html#inline-0#b:click",
+        "kind": "handled-by",
+        "to": "fn:link.html#inline-0#b.addEventListener(click)@838"
+      },
+      {
+        "from": "event:link.html#inline-0#b:click",
+        "kind": "handled-by",
+        "to": "fn:link.html#inline-0#b.onclick@517"
+      },
+      {
+        "from": "event:link.html#inline-0#c:characteristicvaluechanged",
+        "kind": "handled-by",
+        "to": "fn:link.html#inline-0#c.addEventListener(characteristicvaluechanged)@148"
+      },
+      {
+        "from": "event:link.html#inline-0#d:gattserverdisconnected",
+        "kind": "handled-by",
+        "to": "fn:link.html#inline-0#lost@191"
+      },
+      {
+        "from": "event:link.html#inline-0#document:click",
+        "kind": "handled-by",
+        "to": "fn:link.html#inline-0#document.addEventListener(click)@839"
+      },
+      {
+        "from": "event:link.html#inline-0#document:keydown",
+        "kind": "handled-by",
+        "to": "fn:link.html#inline-0#document.addEventListener(keydown)@633"
+      },
+      {
+        "from": "event:link.html#inline-0#document:visibilitychange",
+        "kind": "handled-by",
+        "to": "fn:link.html#inline-0#document.addEventListener(visibilitychange)@845"
+      },
+      {
+        "from": "event:link.html#inline-0#navigator.bluetooth:advertisementreceived",
+        "kind": "handled-by",
+        "to": "fn:link.html#inline-0#onAd@789"
+      },
+      {
+        "from": "event:link.html#inline-0#r:click",
+        "kind": "handled-by",
+        "to": "fn:link.html#inline-0#r.onclick@674"
+      },
+      {
+        "from": "event:link.html#inline-0#window:resize",
+        "kind": "handled-by",
+        "to": "fn:link.html#inline-0#resize@490"
+      },
+      {
+        "from": "fn:link.html#inline-0#$(anydev).onclick@821",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "fn:link.html#inline-0#$(anydev).onclick@821",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#connect@92"
+      },
+      {
+        "from": "fn:link.html#inline-0#$(chreload).onclick@835",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#loadChannels@646"
+      },
+      {
+        "from": "fn:link.html#inline-0#$(chreload).onclick@835",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#toast@56"
+      },
+      {
+        "from": "fn:link.html#inline-0#$(connect).onclick@816",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#connect@92"
+      },
+      {
+        "from": "fn:link.html#inline-0#$(fin).onkeydown@825",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#tune@505"
+      },
+      {
+        "from": "fn:link.html#inline-0#$(help).onclick@820",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "fn:link.html#inline-0#$(helpbtn).onclick@818",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "fn:link.html#inline-0#$(helpclose).onclick@819",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "fn:link.html#inline-0#$(msgin).onkeydown@829",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#sendMsg@564"
+      },
+      {
+        "from": "fn:link.html#inline-0#$(raw).onkeydown@837",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "fn:link.html#inline-0#$(scan1).onclick@822",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#scan@783"
+      },
+      {
+        "from": "fn:link.html#inline-0#$(scan2).onclick@823",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#scan@783"
+      },
+      {
+        "from": "fn:link.html#inline-0#$(sendraw).onclick@836",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "fn:link.html#inline-0#$(sendraw).onclick@836",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#send@238"
+      },
+      {
+        "from": "fn:link.html#inline-0#$(updinput).onchange@833",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#updPick@705"
+      },
+      {
+        "from": "fn:link.html#inline-0#ack@327",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#drawMsgs@540"
+      },
+      {
+        "from": "fn:link.html#inline-0#ack@327",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#refresh@82"
+      },
+      {
+        "from": "fn:link.html#inline-0#ack@327",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#saveMsgs@532"
+      },
+      {
+        "from": "fn:link.html#inline-0#ack@327",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#toast@56"
+      },
+      {
+        "from": "fn:link.html#inline-0#ack@327",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#updUI@696"
+      },
+      {
+        "from": "fn:link.html#inline-0#b.addEventListener(click)@838",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#press@624"
+      },
+      {
+        "from": "fn:link.html#inline-0#b.onclick@517",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "fn:link.html#inline-0#b.onclick@517",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#cmd@250"
+      },
+      {
+        "from": "fn:link.html#inline-0#b.onclick@517",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#drawFavs@510"
+      },
+      {
+        "from": "fn:link.html#inline-0#b.onclick@517",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#drawStatus@360"
+      },
+      {
+        "from": "fn:link.html#inline-0#b.onclick@517",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#loadChannels@646"
+      },
+      {
+        "from": "fn:link.html#inline-0#b.onclick@517",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#open@125"
+      },
+      {
+        "from": "fn:link.html#inline-0#b.onclick@517",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#refresh@82"
+      },
+      {
+        "from": "fn:link.html#inline-0#b.onclick@517",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#resize@490"
+      },
+      {
+        "from": "fn:link.html#inline-0#b.onclick@517",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#store.set@14"
+      },
+      {
+        "from": "fn:link.html#inline-0#b.onclick@517",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#toast@56"
+      },
+      {
+        "from": "fn:link.html#inline-0#b.onclick@517",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#useDevice@108"
+      },
+      {
+        "from": "fn:link.html#inline-0#c.addEventListener(characteristicvaluechanged)@148",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#bytesOf@11"
+      },
+      {
+        "from": "fn:link.html#inline-0#c.addEventListener(characteristicvaluechanged)@148",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#take@256"
+      },
+      {
+        "from": "fn:link.html#inline-0#chDone@652",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#drawChans@658"
+      },
+      {
+        "from": "fn:link.html#inline-0#chDone@652",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#drawStatus@360"
+      },
+      {
+        "from": "fn:link.html#inline-0#chanLine@653",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#chDone@652"
+      },
+      {
+        "from": "fn:link.html#inline-0#chanLine@653",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#drawChans@658"
+      },
+      {
+        "from": "fn:link.html#inline-0#chanLine@653",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#send@238"
+      },
+      {
+        "from": "fn:link.html#inline-0#clearMsgs@618",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "fn:link.html#inline-0#clearMsgs@618",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#drawMsgs@540"
+      },
+      {
+        "from": "fn:link.html#inline-0#clearMsgs@618",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#saveMsgs@532"
+      },
+      {
+        "from": "fn:link.html#inline-0#cmd@250",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#send@238"
+      },
+      {
+        "from": "fn:link.html#inline-0#cmd@250",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#toast@56"
+      },
+      {
+        "from": "fn:link.html#inline-0#connect@92",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#log@45"
+      },
+      {
+        "from": "fn:link.html#inline-0#connect@92",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#open@125"
+      },
+      {
+        "from": "fn:link.html#inline-0#connect@92",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#refresh@82"
+      },
+      {
+        "from": "fn:link.html#inline-0#connect@92",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#setConn@77"
+      },
+      {
+        "from": "fn:link.html#inline-0#connect@92",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#store.get@13"
+      },
+      {
+        "from": "fn:link.html#inline-0#connect@92",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#toast@56"
+      },
+      {
+        "from": "fn:link.html#inline-0#connect@92",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#useDevice@108"
+      },
+      {
+        "from": "fn:link.html#inline-0#count@591",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "fn:link.html#inline-0#count@591",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#refresh@82"
+      },
+      {
+        "from": "fn:link.html#inline-0#disconnect@211",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#refresh@82"
+      },
+      {
+        "from": "fn:link.html#inline-0#disconnect@211",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#setConn@77"
+      },
+      {
+        "from": "fn:link.html#inline-0#document.addEventListener(keydown)@633",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "fn:link.html#inline-0#document.addEventListener(keydown)@633",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#press@624"
+      },
+      {
+        "from": "fn:link.html#inline-0#drawChans@658",
+        "kind": "listens",
+        "to": "event:link.html#inline-0#r:click"
+      },
+      {
+        "from": "fn:link.html#inline-0#drawChans@658",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "fn:link.html#inline-0#drawChans@658",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#mhz@60"
+      },
+      {
+        "from": "fn:link.html#inline-0#drawFavs@510",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "fn:link.html#inline-0#drawGauge@444",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "fn:link.html#inline-0#drawGauge@444",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#P@421"
+      },
+      {
+        "from": "fn:link.html#inline-0#drawGauge@444",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#ang@404"
+      },
+      {
+        "from": "fn:link.html#inline-0#drawGauge@444",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#geo@409"
+      },
+      {
+        "from": "fn:link.html#inline-0#drawGauge@444",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#makeFace@415"
+      },
+      {
+        "from": "fn:link.html#inline-0#drawMsgs@540",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "fn:link.html#inline-0#drawMsgs@540",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#fmtWhen@533"
+      },
+      {
+        "from": "fn:link.html#inline-0#drawSpark@471",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "fn:link.html#inline-0#drawSpark@471",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#dBm@74"
+      },
+      {
+        "from": "fn:link.html#inline-0#drawStatus@360",
+        "kind": "mentions",
+        "to": "endpoint:https://www.google.com/maps?q="
+      },
+      {
+        "from": "fn:link.html#inline-0#drawStatus@360",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "fn:link.html#inline-0#drawStatus@360",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#dBm@74"
+      },
+      {
+        "from": "fn:link.html#inline-0#drawStatus@360",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#mhz@60"
+      },
+      {
+        "from": "fn:link.html#inline-0#drawStatus@360",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#sText@68"
+      },
+      {
+        "from": "fn:link.html#inline-0#frame@494",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "fn:link.html#inline-0#frame@494",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#drawGauge@444"
+      },
+      {
+        "from": "fn:link.html#inline-0#frame@494",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#sText@68"
+      },
+      {
+        "from": "fn:link.html#inline-0#handle@277",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "fn:link.html#inline-0#handle@277",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#ack@327"
+      },
+      {
+        "from": "fn:link.html#inline-0#handle@277",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#chanLine@653"
+      },
+      {
+        "from": "fn:link.html#inline-0#handle@277",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#locked@181"
+      },
+      {
+        "from": "fn:link.html#inline-0#handle@277",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#log@45"
+      },
+      {
+        "from": "fn:link.html#inline-0#handle@277",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#msgDone@585"
+      },
+      {
+        "from": "fn:link.html#inline-0#handle@277",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#msgIn@575"
+      },
+      {
+        "from": "fn:link.html#inline-0#handle@277",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#otaDone@766"
+      },
+      {
+        "from": "fn:link.html#inline-0#handle@277",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#otaRefuse@29"
+      },
+      {
+        "from": "fn:link.html#inline-0#handle@277",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#otaServe@745"
+      },
+      {
+        "from": "fn:link.html#inline-0#handle@277",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#otaVerSeen@773"
+      },
+      {
+        "from": "fn:link.html#inline-0#handle@277",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#otaWrongFile@25"
+      },
+      {
+        "from": "fn:link.html#inline-0#handle@277",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#refresh@82"
+      },
+      {
+        "from": "fn:link.html#inline-0#handle@277",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#resync@271"
+      },
+      {
+        "from": "fn:link.html#inline-0#handle@277",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#status@342"
+      },
+      {
+        "from": "fn:link.html#inline-0#handle@277",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#updUI@696"
+      },
+      {
+        "from": "fn:link.html#inline-0#loadChannels@646",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#drawChans@658"
+      },
+      {
+        "from": "fn:link.html#inline-0#loadChannels@646",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#send@238"
+      },
+      {
+        "from": "fn:link.html#inline-0#locked@181",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#cmd@250"
+      },
+      {
+        "from": "fn:link.html#inline-0#locked@181",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#log@45"
+      },
+      {
+        "from": "fn:link.html#inline-0#locked@181",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#send@238"
+      },
+      {
+        "from": "fn:link.html#inline-0#locked@181",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#short@114"
+      },
+      {
+        "from": "fn:link.html#inline-0#locked@181",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#store.set@14"
+      },
+      {
+        "from": "fn:link.html#inline-0#log@45",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "fn:link.html#inline-0#lost@191",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#drawStatus@360"
+      },
+      {
+        "from": "fn:link.html#inline-0#lost@191",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#log@45"
+      },
+      {
+        "from": "fn:link.html#inline-0#lost@191",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#refresh@82"
+      },
+      {
+        "from": "fn:link.html#inline-0#lost@191",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#setConn@77"
+      },
+      {
+        "from": "fn:link.html#inline-0#lost@191",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#toast@56"
+      },
+      {
+        "from": "fn:link.html#inline-0#lost@191",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#updUI@696"
+      },
+      {
+        "from": "fn:link.html#inline-0#makeFace@415",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#P@421"
+      },
+      {
+        "from": "fn:link.html#inline-0#makeFace@415",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#ang@404"
+      },
+      {
+        "from": "fn:link.html#inline-0#makeFace@415",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#geo@409"
+      },
+      {
+        "from": "fn:link.html#inline-0#msgDone@585",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#drawMsgs@540"
+      },
+      {
+        "from": "fn:link.html#inline-0#msgDone@585",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#saveMsgs@532"
+      },
+      {
+        "from": "fn:link.html#inline-0#msgIn@575",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "fn:link.html#inline-0#msgIn@575",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#chime@593"
+      },
+      {
+        "from": "fn:link.html#inline-0#msgIn@575",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#drawMsgs@540"
+      },
+      {
+        "from": "fn:link.html#inline-0#msgIn@575",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#saveMsgs@532"
+      },
+      {
+        "from": "fn:link.html#inline-0#open@125",
+        "kind": "listens",
+        "to": "event:link.html#inline-0#c:characteristicvaluechanged"
+      },
+      {
+        "from": "fn:link.html#inline-0#open@125",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "fn:link.html#inline-0#open@125",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#log@45"
+      },
+      {
+        "from": "fn:link.html#inline-0#open@125",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#probe@163"
+      },
+      {
+        "from": "fn:link.html#inline-0#open@125",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#propsOf@115"
+      },
+      {
+        "from": "fn:link.html#inline-0#open@125",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#refresh@82"
+      },
+      {
+        "from": "fn:link.html#inline-0#open@125",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#setConn@77"
+      },
+      {
+        "from": "fn:link.html#inline-0#open@125",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#short@114"
+      },
+      {
+        "from": "fn:link.html#inline-0#open@125",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#store.set@14"
+      },
+      {
+        "from": "fn:link.html#inline-0#open@125",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#updUI@696"
+      },
+      {
+        "from": "fn:link.html#inline-0#otaDone@766",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "fn:link.html#inline-0#otaDone@766",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#log@45"
+      },
+      {
+        "from": "fn:link.html#inline-0#otaDone@766",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#store.set@14"
+      },
+      {
+        "from": "fn:link.html#inline-0#otaDone@766",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#updUI@696"
+      },
+      {
+        "from": "fn:link.html#inline-0#otaRefuse@29",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#updUI@696"
+      },
+      {
+        "from": "fn:link.html#inline-0#otaServe@745",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "fn:link.html#inline-0#otaServe@745",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#crc32@681"
+      },
+      {
+        "from": "fn:link.html#inline-0#otaServe@745",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#log@45"
+      },
+      {
+        "from": "fn:link.html#inline-0#otaServe@745",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#sleep@744"
+      },
+      {
+        "from": "fn:link.html#inline-0#otaServe@745",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#updUI@696"
+      },
+      {
+        "from": "fn:link.html#inline-0#otaStarted@24",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#store.get@13"
+      },
+      {
+        "from": "fn:link.html#inline-0#otaVerSeen@773",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#toast@56"
+      },
+      {
+        "from": "fn:link.html#inline-0#otaVerSeen@773",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#updUI@696"
+      },
+      {
+        "from": "fn:link.html#inline-0#otaWrongFile@25",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#otaStarted@24"
+      },
+      {
+        "from": "fn:link.html#inline-0#press@624",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#send@238"
+      },
+      {
+        "from": "fn:link.html#inline-0#press@624",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#toast@56"
+      },
+      {
+        "from": "fn:link.html#inline-0#probe@163",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "fn:link.html#inline-0#probe@163",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#log@45"
+      },
+      {
+        "from": "fn:link.html#inline-0#probe@163",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#send@238"
+      },
+      {
+        "from": "fn:link.html#inline-0#probe@163",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#short@114"
+      },
+      {
+        "from": "fn:link.html#inline-0#probe@163",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#toast@56"
+      },
+      {
+        "from": "fn:link.html#inline-0#r.onclick@674",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#cmd@250"
+      },
+      {
+        "from": "fn:link.html#inline-0#rank@117",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#store.get@13"
+      },
+      {
+        "from": "fn:link.html#inline-0#refresh@82",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "fn:link.html#inline-0#refresh@82",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#updUI@696"
+      },
+      {
+        "from": "fn:link.html#inline-0#remembered@215",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#refresh@82"
+      },
+      {
+        "from": "fn:link.html#inline-0#remembered@215",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#setConn@77"
+      },
+      {
+        "from": "fn:link.html#inline-0#remembered@215",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#store.get@13"
+      },
+      {
+        "from": "fn:link.html#inline-0#remembered@215",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#tryAgain@204"
+      },
+      {
+        "from": "fn:link.html#inline-0#remembered@215",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#useDevice@108"
+      },
+      {
+        "from": "fn:link.html#inline-0#resize@490",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "fn:link.html#inline-0#resize@490",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#drawGauge@444"
+      },
+      {
+        "from": "fn:link.html#inline-0#resize@490",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#drawSpark@471"
+      },
+      {
+        "from": "fn:link.html#inline-0#resize@490",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#sizeCanvas@410"
+      },
+      {
+        "from": "fn:link.html#inline-0#resync@271",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#log@45"
+      },
+      {
+        "from": "fn:link.html#inline-0#resync@271",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#probe@163"
+      },
+      {
+        "from": "fn:link.html#inline-0#saveMsgs@532",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#store.set@14"
+      },
+      {
+        "from": "fn:link.html#inline-0#scan@783",
+        "kind": "listens",
+        "to": "event:link.html#inline-0#b:click"
+      },
+      {
+        "from": "fn:link.html#inline-0#scan@783",
+        "kind": "listens",
+        "to": "event:link.html#inline-0#navigator.bluetooth:advertisementreceived"
+      },
+      {
+        "from": "fn:link.html#inline-0#scan@783",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "fn:link.html#inline-0#send@238",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#log@45"
+      },
+      {
+        "from": "fn:link.html#inline-0#sendMsg@564",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "fn:link.html#inline-0#sendMsg@564",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#cmd@250"
+      },
+      {
+        "from": "fn:link.html#inline-0#sendMsg@564",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#count@591"
+      },
+      {
+        "from": "fn:link.html#inline-0#sendMsg@564",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#drawMsgs@540"
+      },
+      {
+        "from": "fn:link.html#inline-0#sendMsg@564",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#saveMsgs@532"
+      },
+      {
+        "from": "fn:link.html#inline-0#sendMsg@564",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#toast@56"
+      },
+      {
+        "from": "fn:link.html#inline-0#setConn@77",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "fn:link.html#inline-0#starNow@524",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#drawFavs@510"
+      },
+      {
+        "from": "fn:link.html#inline-0#starNow@524",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#drawStatus@360"
+      },
+      {
+        "from": "fn:link.html#inline-0#starNow@524",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#mhz@60"
+      },
+      {
+        "from": "fn:link.html#inline-0#starNow@524",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#store.set@14"
+      },
+      {
+        "from": "fn:link.html#inline-0#starNow@524",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#toast@56"
+      },
+      {
+        "from": "fn:link.html#inline-0#status@342",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#drawSpark@471"
+      },
+      {
+        "from": "fn:link.html#inline-0#status@342",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#drawStatus@360"
+      },
+      {
+        "from": "fn:link.html#inline-0#store.get@13",
+        "kind": "uses",
+        "to": "storage:localStorage.getItem uv32.{k}"
+      },
+      {
+        "from": "fn:link.html#inline-0#store.set@14",
+        "kind": "uses",
+        "to": "storage:localStorage.setItem uv32.{k}"
+      },
+      {
+        "from": "fn:link.html#inline-0#take@256",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#handle@277"
+      },
+      {
+        "from": "fn:link.html#inline-0#take@256",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#hexOf@116"
+      },
+      {
+        "from": "fn:link.html#inline-0#take@256",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#log@45"
+      },
+      {
+        "from": "fn:link.html#inline-0#take@256",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#setConn@77"
+      },
+      {
+        "from": "fn:link.html#inline-0#take@256",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#short@114"
+      },
+      {
+        "from": "fn:link.html#inline-0#toast@56",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "fn:link.html#inline-0#toggleBell@606",
+        "kind": "uses",
+        "to": "effect:Notification.requestPermission"
+      },
+      {
+        "from": "fn:link.html#inline-0#toggleBell@606",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "fn:link.html#inline-0#toggleBell@606",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#store.set@14"
+      },
+      {
+        "from": "fn:link.html#inline-0#toggleBell@606",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#toast@56"
+      },
+      {
+        "from": "fn:link.html#inline-0#tryAgain@204",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#open@125"
+      },
+      {
+        "from": "fn:link.html#inline-0#tryAgain@204",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#refresh@82"
+      },
+      {
+        "from": "fn:link.html#inline-0#tryAgain@204",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#setConn@77"
+      },
+      {
+        "from": "fn:link.html#inline-0#tune@505",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "fn:link.html#inline-0#tune@505",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#cmd@250"
+      },
+      {
+        "from": "fn:link.html#inline-0#tune@505",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#parseFreq@61"
+      },
+      {
+        "from": "fn:link.html#inline-0#tune@505",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#toast@56"
+      },
+      {
+        "from": "fn:link.html#inline-0#updPick@705",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "fn:link.html#inline-0#updPick@705",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#crc16x@686"
+      },
+      {
+        "from": "fn:link.html#inline-0#updPick@705",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#crc32@681"
+      },
+      {
+        "from": "fn:link.html#inline-0#updPick@705",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#otaRefuse@29"
+      },
+      {
+        "from": "fn:link.html#inline-0#updPick@705",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#otaServe@745"
+      },
+      {
+        "from": "fn:link.html#inline-0#updPick@705",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#otaWrongFile@25"
+      },
+      {
+        "from": "fn:link.html#inline-0#updPick@705",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#updUI@696"
+      },
+      {
+        "from": "fn:link.html#inline-0#updPick@705",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#verIn@691"
+      },
+      {
+        "from": "fn:link.html#inline-0#updStart@730",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#cmd@250"
+      },
+      {
+        "from": "fn:link.html#inline-0#updStart@730",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#log@45"
+      },
+      {
+        "from": "fn:link.html#inline-0#updStart@730",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#store.set@14"
+      },
+      {
+        "from": "fn:link.html#inline-0#updStart@730",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#updUI@696"
+      },
+      {
+        "from": "fn:link.html#inline-0#updUI@696",
+        "kind": "calls",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "fn:link.html#inline-0#useDevice@108",
+        "kind": "listens",
+        "to": "event:link.html#inline-0#d:gattserverdisconnected"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "listens",
+        "to": "event:link.html#inline-0#$(anydev):click"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "listens",
+        "to": "event:link.html#inline-0#$(bell):click"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "listens",
+        "to": "event:link.html#inline-0#$(chq):input"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "listens",
+        "to": "event:link.html#inline-0#$(chreload):click"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "listens",
+        "to": "event:link.html#inline-0#$(clear):click"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "listens",
+        "to": "event:link.html#inline-0#$(connect):click"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "listens",
+        "to": "event:link.html#inline-0#$(disconnect):click"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "listens",
+        "to": "event:link.html#inline-0#$(fin):keydown"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "listens",
+        "to": "event:link.html#inline-0#$(go):click"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "listens",
+        "to": "event:link.html#inline-0#$(help):click"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "listens",
+        "to": "event:link.html#inline-0#$(helpbtn):click"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "listens",
+        "to": "event:link.html#inline-0#$(helpclose):click"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "listens",
+        "to": "event:link.html#inline-0#$(msgin):input"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "listens",
+        "to": "event:link.html#inline-0#$(msgin):keydown"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "listens",
+        "to": "event:link.html#inline-0#$(raw):keydown"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "listens",
+        "to": "event:link.html#inline-0#$(scan1):click"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "listens",
+        "to": "event:link.html#inline-0#$(scan2):click"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "listens",
+        "to": "event:link.html#inline-0#$(send):click"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "listens",
+        "to": "event:link.html#inline-0#$(sendraw):click"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "listens",
+        "to": "event:link.html#inline-0#$(star):click"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "listens",
+        "to": "event:link.html#inline-0#$(updgo):click"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "listens",
+        "to": "event:link.html#inline-0#$(updinput):change"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "listens",
+        "to": "event:link.html#inline-0#b:click"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "listens",
+        "to": "event:link.html#inline-0#document:click"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "listens",
+        "to": "event:link.html#inline-0#document:keydown"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "listens",
+        "to": "event:link.html#inline-0#document:visibilitychange"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "listens",
+        "to": "event:link.html#inline-0#window:resize"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#$(anydev).onclick@821"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#$(chreload).onclick@835"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#$(connect).onclick@816"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#$(fin).onkeydown@825"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#$(help).onclick@820"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#$(helpbtn).onclick@818"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#$(helpclose).onclick@819"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#$(msgin).onkeydown@829"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#$(raw).onkeydown@837"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#$(scan1).onclick@822"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#$(scan2).onclick@823"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#$(sendraw).onclick@836"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#$(updinput).onchange@833"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#$@9"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#P@421"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#P@455"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#ack@327"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#ang@404"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#b.addEventListener(click)@838"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#b.onclick@517"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#b.onclick@806"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#b.onclick@840"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#b.onclick@847"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#bytesOf@11"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#c.addEventListener(characteristicvaluechanged)@148"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#chDone@652"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#chanLine@653"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#chime@593"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#clearMsgs@618"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#cmd@250"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#connect@92"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#count@591"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#crc16x@686"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#crc32@681"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#dBm@74"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#disconnect@211"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#document.addEventListener(click)@839"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#document.addEventListener(keydown)@633"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#document.addEventListener(visibilitychange)@845"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#drawChans@658"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#drawFavs@510"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#drawGauge@444"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#drawMsgs@540"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#drawSpark@471"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#drawStatus@360"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#fmtWhen@533"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#frame@494"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#geo@409"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#handle@277"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#hexOf@116"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#loadChannels@646"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#locked@181"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#log@45"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#lost@191"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#makeFace@415"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#mhz@60"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#msgDone@585"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#msgIn@575"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#onAd@789"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#open@125"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#otaDone@766"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#otaRefuse@29"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#otaServe@745"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#otaStarted@24"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#otaVerSeen@773"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#otaWrongFile@25"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#parseFreq@61"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#press@624"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#probe@163"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#propsOf@115"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#r.onclick@674"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#rank@117"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#refresh@82"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#remembered@215"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#resize@490"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#resync@271"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#sText@68"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#saveMsgs@532"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#scan@783"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#send@238"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#sendMsg@564"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#setConn@77"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#short@114"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#sizeCanvas@410"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#sleep@744"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#starNow@524"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#status@342"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#store.get@13"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#store.set@14"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#take@256"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#toast@56"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#toggleBell@606"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#tryAgain@204"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#tune@505"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#updPick@705"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#updStart@730"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#updUI@696"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#useDevice@108"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#verIn@691"
+      },
+      {
+        "from": "module:link.html#inline-0",
+        "kind": "defines",
+        "to": "fn:link.html#inline-0#y@475"
+      }
+    ],
+    "effects": [
+      {
+        "api": "Notification.requestPermission",
+        "arg": null,
+        "function": "toggleBell",
+        "line": 610,
+        "module": "link.html#inline-0",
+        "role": "page"
+      }
+    ],
+    "endpoints": [
+      {
+        "api": "literal",
+        "function": "drawStatus",
+        "line": 388,
+        "literal": true,
+        "method": null,
+        "module": "link.html#inline-0",
+        "role": "page",
+        "url": "https://www.google.com/maps?q="
+      }
+    ],
+    "entry_points": {
+      "pages": [
+        "link.html"
+      ],
+      "preloads": [],
+      "renderers": [],
+      "workers": []
+    },
+    "exposed": [],
+    "graph_id": "ag_1fbe35c246f394787b5deb0552d42d33bb1aec02f42d297c3eb49e542fe7bcd1",
+    "input_format": "file",
+    "ipc": [],
+    "label": "link.html",
+    "limitations": [],
+    "modules": [
+      {
+        "bundle_modules": [],
+        "bundlers": [],
+        "bytes": 48810,
+        "chunk_ids": [],
+        "exports": {
+          "cjs": [],
+          "esm": []
+        },
+        "fingerprint": "d9f33151098e9a070ca5d688957f677b92ad99141aeecf2929b1fadc52684df3",
+        "functions": [
+          "$",
+          "bytesOf",
+          "store.get",
+          "store.set",
+          "otaStarted",
+          "otaWrongFile",
+          "otaRefuse",
+          "log",
+          "toast",
+          "mhz",
+          "parseFreq",
+          "sText",
+          "dBm",
+          "setConn",
+          "refresh",
+          "connect",
+          "useDevice",
+          "short",
+          "propsOf",
+          "hexOf",
+          "rank",
+          "open",
+          "c.addEventListener(characteristicvaluechanged)",
+          "probe",
+          "locked",
+          "lost",
+          "tryAgain",
+          "disconnect",
+          "remembered",
+          "send",
+          "cmd",
+          "take",
+          "resync",
+          "handle",
+          "ack",
+          "status",
+          "drawStatus",
+          "ang",
+          "geo",
+          "sizeCanvas",
+          "makeFace",
+          "P",
+          "drawGauge",
+          "P",
+          "drawSpark",
+          "y",
+          "resize",
+          "frame",
+          "tune",
+          "drawFavs",
+          "b.onclick",
+          "starNow",
+          "saveMsgs",
+          "fmtWhen",
+          "drawMsgs",
+          "sendMsg",
+          "msgIn",
+          "msgDone",
+          "count",
+          "chime",
+          "toggleBell",
+          "clearMsgs",
+          "press",
+          "document.addEventListener(keydown)",
+          "loadChannels",
+          "chDone",
+          "chanLine",
+          "drawChans",
+          "r.onclick",
+          "crc32",
+          "crc16x",
+          "verIn",
+          "updUI",
+          "updPick",
+          "updStart",
+          "sleep",
+          "otaServe",
+          "otaDone",
+          "otaVerSeen",
+          "scan",
+          "onAd",
+          "b.onclick",
+          "$(connect).onclick",
+          "$(helpbtn).onclick",
+          "$(helpclose).onclick",
+          "$(help).onclick",
+          "$(anydev).onclick",
+          "$(scan1).onclick",
+          "$(scan2).onclick",
+          "$(fin).onkeydown",
+          "$(msgin).onkeydown",
+          "$(updinput).onchange",
+          "$(chreload).onclick",
+          "$(sendraw).onclick",
+          "$(raw).onkeydown",
+          "b.addEventListener(click)",
+          "document.addEventListener(click)",
+          "b.onclick",
+          "document.addEventListener(visibilitychange)",
+          "b.onclick"
+        ],
+        "imports": [],
+        "kind": "script",
+        "parse_mode": "parsed",
+        "path": "link.html#inline-0",
+        "role": "page",
+        "sha256": "dc542751594f827805b8cfaca488ab99cd966f9c62057f00ea846b6570acd7b4",
+        "strings": [
+          "use strict",
+          "6e400001-b5a3-f393-e0a9-e50e24dcca9e",
+          "49535343-fe7d-4ae5-8fa9-9fafd205e455",
+          "3",
+          "6",
+          "9",
+          "#",
+          "2",
+          "5",
+          "8",
+          "0",
+          "1",
+          "4",
+          "7",
+          "*",
+          "Home",
+          "Settings",
+          "Signal hunter",
+          "Spectrum",
+          "Apps",
+          "GPS",
+          "Range test",
+          "Flappy Bird",
+          "Waypoints",
+          "Snake",
+          "Messages",
+          "Tetris",
+          "DTMF",
+          "Pac-Man",
+          "Satellites",
+          "APRS",
+          "S-meter",
+          "uv32.",
+          "idle",
+          "ota",
+          "That is not the file this update started with (",
+          "firmware ",
+          ", ",
+          " bytes). The radio can only finish with that one: choose it again.",
+          "msgs",
+          "favs",
+          "2 m calling",
+          "70 cm calling",
+          "GMRS 1",
+          "NOAA WX1",
+          "notify",
+          "st",
+          "showst",
+          "log",
+          "div",
+          "  ",
+          "toast",
+          "show ",
+          ",",
+          ".",
+          "S0",
+          "S",
+          "S9+",
+          "S9",
+          "conn",
+          "pill conn ",
+          "conntext",
+          "live",
+          "ok",
+          "connect",
+          "hide",
+          "disconnect",
+          "send",
+          "msgin",
+          "go",
+          "sendraw",
+          "function",
+          "updgo",
+          "This browser has no Bluetooth: open this file in Chrome or Edge",
+          "bad",
+          "name",
+          "NotFoundError",
+          "!! ",
+          "err",
+          "Radio not in the list? Use the ? button to see every device.",
+          "Not connected",
+          "gattserverdisconnected",
+          "read",
+          "write",
+          "writeWithoutResponse",
+          "indicate",
+          " ",
+          "tx",
+          "6e400002",
+          "0000ffe1",
+          "0000fff2",
+          "0000ae01",
+          "49535343-8841",
+          "0000ffe9",
+          "0000fff1",
+          "0000ffb1",
+          "0000ffc1",
+          "0000ffd1",
+          "0000ae03",
+          "0000fff3",
+          "0000ffe2",
+          "0000fec",
+          "wait",
+          "Reconnecting to ",
+          "Connecting to ",
+          "radio",
+          "…",
+          "service ",
+          ": ",
+          "  char ",
+          "sys",
+          "device",
+          " has no serial channel",
+          "That device is not the radio",
+          "characteristicvaluechanged",
+          "  could not listen on ",
+          "Connected · ",
+          "UV-32",
+          "-- connected to ",
+          "(no name)",
+          ": listening on ",
+          " ways to send",
+          "chname",
+          "Talking to the radio…",
+          "running",
+          "-- update in progress: waiting for the radio to ask for the next page",
+          "Link back: carrying on…",
+          "-- sending on ",
+          "; matching speed with the radio",
+          "Matching speed with the radio…",
+          "?",
+          "!! no answer after 30 s (the radio needs firmware 6.1 to match speeds)",
+          "Still no answer. The radio needs firmware 6.1, which finds the Bluetooth speed by itself.",
+          "-- the radio answers; sending on ",
+          "N",
+          "Link lost: reconnecting, the update carries on where it stopped…",
+          "done",
+          "The radio is restarting with the new firmware…",
+          "Disconnected",
+          "-- disconnected",
+          "Disconnected · radio off or out of range",
+          "-- link lost, reconnecting",
+          "Radio disconnected",
+          "Radio not reachable · still trying",
+          "Looking for ",
+          "the radio",
+          "T",
+          "sending",
+          "failed",
+          "The radio did not take the message. Try again in a moment.",
+          "Radio not answering",
+          "\n",
+          "!! send: ",
+          "› ",
+          "out",
+          "Not connected to the radio",
+          "‹ raw ",
+          "  \"",
+          "·",
+          "\"",
+          "-- junk from the radio: matching speed again",
+          "S;",
+          "#UV32",
+          "c;",
+          "starting",
+          "D",
+          "E",
+          "!! the radio found the whole program did not check out twice; stopped",
+          "The radio's check failed twice, so the update stopped. The radio is waiting in its updater: choose the firmware file again, ",
+          "or turn the radio off and load the firmware with the cable flasher.",
+          "!! the radio found the whole program did not check out; sending it again",
+          "Check failed: sending again from the start…",
+          "-- the radio is waiting in its updater: carrying on",
+          "The radio is waiting for the rest of an update: choose the same firmware file and it carries on.",
+          "‹ ",
+          ";",
+          "#st",
+          "in",
+          "#UV32 fw",
+          "fw",
+          "Radio firmware ",
+          "R",
+          "K",
+          "X",
+          "OK",
+          "ERR",
+          "sent",
+          "The radio couldn't send here (no transmit on this frequency, or it is busy)",
+          "U",
+          "The radio is ready: sending…",
+          "The radio said no: battery too low, or it is still matching speed. Try again in a moment.",
+          "F",
+          "G",
+          "The radio couldn't go there",
+          "FM radio",
+          "rxtag",
+          "tag",
+          "Standby",
+          "Offline",
+          "freq",
+          "VFO",
+          "modetag",
+          "C",
+          "CH ",
+          "V",
+          "—",
+          "tag ",
+          "blue",
+          "Transmitting",
+          "Receiving",
+          "Broadcast FM",
+          "rx",
+          "scantag",
+          "dualtag",
+          "sqltag",
+          "SQL —",
+          "SQL ",
+          "SQL open",
+          "sunits",
+          "dbm",
+          "FM broadcast",
+          " dBm",
+          "battfill",
+          "%",
+          "var(--red)",
+          "var(--orange)",
+          "var(--green)",
+          "battext",
+          "gpstext",
+          "gpspill",
+          "https://www.google.com/maps?q=",
+          "pill opt fix",
+          "Open the radio's position in Google Maps",
+          "GPS no fix",
+          "href",
+          "pill opt",
+          "scrname",
+          "needs firmware 6.0",
+          "Screen ",
+          "msgsub",
+          "Texts work on radio frequencies, not FM broadcast",
+          "Texts on ",
+          " MHz",
+          " · ",
+          "star",
+          "on",
+          ".chip",
+          "active",
+          ".ch",
+          "canvas",
+          "2d",
+          "round",
+          "rgba(255,255,255,.88)",
+          "#ff453a",
+          "+20",
+          "+40",
+          "+60",
+          "rgba(255,255,255,.8)",
+          "#ff6961",
+          "#e5e5ea",
+          "600 13px -apple-system, \"Segoe UI\", system-ui, sans-serif",
+          "center",
+          "middle",
+          "#636366",
+          "600 10px -apple-system, \"Segoe UI\", system-ui, sans-serif",
+          "S UNITS",
+          "gauge",
+          "|",
+          "#ffd60a",
+          "rgba(255,159,10,.55)",
+          "#ff9f0a",
+          "#2c2c2e",
+          "#4a4a4e",
+          "#30d158",
+          "spark",
+          "rgba(255,69,58,.16)",
+          "rgba(48,209,88,.14)",
+          "rgba(10,132,255,.45)",
+          "rgba(10,132,255,0)",
+          "#0a84ff",
+          "sparknow",
+          "now ",
+          "peaktxt",
+          "peak ",
+          "fin",
+          "Type a frequency between 18 and 999 MHz, e.g. 462.5625",
+          "button",
+          "chip",
+          "Tune to ",
+          "<span></span><em></em><span class=\"x\" title=\"Remove\">✕</span>",
+          "x",
+          "Connect to the radio first",
+          "numeric",
+          "2-digit",
+          "Today ",
+          "Yesterday ",
+          "short",
+          "chat",
+          "<div class=\"empty\"><big>💬</big>Texts sent and heard on the radio's frequency show up here, both sides, like iMessage.</div>",
+          "when"
+        ]
+      },
+      {
+        "bundle_modules": [],
+        "bundlers": [],
+        "bytes": 76736,
+        "chunk_ids": [],
+        "exports": {
+          "cjs": [],
+          "esm": []
+        },
+        "functions": [],
+        "imports": [],
+        "kind": "html",
+        "path": "link.html",
+        "role": "page",
+        "sha256": "d8aefd4104920d1f17cfd92f928005a791ca54a227de2d672b665e3c9846a216",
+        "strings": []
+      }
+    ],
+    "modules_total": 2,
+    "native_modules": [],
+    "nodes": [
+      {
+        "id": "module:link.html#inline-0",
+        "kind": "module",
+        "label": "link.html#inline-0",
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "module:link.html",
+        "kind": "html",
+        "label": "link.html",
+        "module": "link.html",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "document.getElementById"
+          ],
+          "end": 807,
+          "end_line": 9,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "id"
+          ],
+          "parent": null,
+          "start": 774,
+          "strings": []
+        },
+        "id": "fn:link.html#inline-0#$@9",
+        "kind": "function",
+        "label": "$",
+        "line": 9,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "String.fromCharCode.apply",
+            "new Uint8Array"
+          ],
+          "end": 950,
+          "end_line": 11,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "dv"
+          ],
+          "parent": null,
+          "start": 856,
+          "strings": []
+        },
+        "id": "fn:link.html#inline-0#bytesOf@11",
+        "kind": "function",
+        "label": "bytesOf",
+        "line": 11,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "localStorage.getItem",
+            "JSON.parse"
+          ],
+          "end": 1127,
+          "end_line": 13,
+          "exported": false,
+          "kind": "expression",
+          "params": [
+            "k",
+            "d"
+          ],
+          "parent": null,
+          "start": 1001,
+          "strings": [
+            "uv32."
+          ]
+        },
+        "id": "fn:link.html#inline-0#store.get@13",
+        "kind": "function",
+        "label": "store.get",
+        "line": 13,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "localStorage.setItem",
+            "JSON.stringify"
+          ],
+          "end": 1219,
+          "end_line": 14,
+          "exported": false,
+          "kind": "expression",
+          "params": [
+            "k",
+            "v"
+          ],
+          "parent": null,
+          "start": 1134,
+          "strings": [
+            "uv32."
+          ]
+        },
+        "id": "fn:link.html#inline-0#store.set@14",
+        "kind": "function",
+        "label": "store.set",
+        "line": 14,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "store.get"
+          ],
+          "end": 2121,
+          "end_line": 24,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 2009,
+          "strings": [
+            "ota"
+          ]
+        },
+        "id": "fn:link.html#inline-0#otaStarted@24",
+        "kind": "function",
+        "label": "otaStarted",
+        "line": 24,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "otaStarted"
+          ],
+          "end": 2343,
+          "end_line": 28,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 2122,
+          "strings": []
+        },
+        "id": "fn:link.html#inline-0#otaWrongFile@25",
+        "kind": "function",
+        "label": "otaWrongFile",
+        "line": 25,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "updUI",
+            "o.len.toLocaleString"
+          ],
+          "end": 2605,
+          "end_line": 33,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "o"
+          ],
+          "parent": null,
+          "start": 2344,
+          "strings": [
+            "idle",
+            "That is not the file this update started with (",
+            "firmware ",
+            ", ",
+            " bytes). The radio can only finish with that one: choose it again."
+          ]
+        },
+        "id": "fn:link.html#inline-0#otaRefuse@29",
+        "kind": "function",
+        "label": "otaRefuse",
+        "line": 29,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$",
+            "document.createElement",
+            "new Date",
+            "l.appendChild",
+            "l.removeChild"
+          ],
+          "end": 3848,
+          "end_line": 54,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "s",
+            "cls"
+          ],
+          "parent": null,
+          "start": 3409,
+          "strings": [
+            "st",
+            "showst",
+            "log",
+            "div",
+            "  "
+          ]
+        },
+        "id": "fn:link.html#inline-0#log@45",
+        "kind": "function",
+        "label": "log",
+        "line": 45,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$",
+            "clearTimeout",
+            "setTimeout"
+          ],
+          "end": 4053,
+          "end_line": 59,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "msg",
+            "kind"
+          ],
+          "parent": null,
+          "start": 3861,
+          "strings": [
+            "toast",
+            "show "
+          ]
+        },
+        "id": "fn:link.html#inline-0#toast@56",
+        "kind": "function",
+        "label": "toast",
+        "line": 56,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [],
+          "end": 4093,
+          "end_line": 60,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "hz"
+          ],
+          "parent": null,
+          "start": 4066,
+          "strings": []
+        },
+        "id": "fn:link.html#inline-0#mhz@60",
+        "kind": "function",
+        "label": "mhz",
+        "line": 60,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "String().trim().replace().replace",
+            "String().trim().replace",
+            "String().trim",
+            "String",
+            "parseFloat",
+            "Math.round"
+          ],
+          "end": 4459,
+          "end_line": 67,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "s"
+          ],
+          "parent": null,
+          "start": 4095,
+          "strings": [
+            ",",
+            "."
+          ]
+        },
+        "id": "fn:link.html#inline-0#parseFreq@61",
+        "kind": "function",
+        "label": "parseFreq",
+        "line": 61,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "Math.floor",
+            "Math.round"
+          ],
+          "end": 4742,
+          "end_line": 73,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "v"
+          ],
+          "parent": null,
+          "start": 4460,
+          "strings": [
+            "S0",
+            "S",
+            "S9+",
+            "S9"
+          ]
+        },
+        "id": "fn:link.html#inline-0#sText@68",
+        "kind": "function",
+        "label": "sText",
+        "line": 68,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "Math.round"
+          ],
+          "end": 4783,
+          "end_line": 74,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "v"
+          ],
+          "parent": null,
+          "start": 4755,
+          "strings": []
+        },
+        "id": "fn:link.html#inline-0#dBm@74",
+        "kind": "function",
+        "label": "dBm",
+        "line": 74,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$",
+            "document.body.classList.toggle"
+          ],
+          "end": 5035,
+          "end_line": 81,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "kind",
+            "text"
+          ],
+          "parent": null,
+          "start": 4865,
+          "strings": [
+            "conn",
+            "pill conn ",
+            "conntext",
+            "live",
+            "ok"
+          ]
+        },
+        "id": "fn:link.html#inline-0#setConn@77",
+        "kind": "function",
+        "label": "setConn",
+        "line": 77,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$(connect).classList.toggle",
+            "$",
+            "$(disconnect).classList.toggle",
+            "$(msgin).value.trim",
+            "updUI"
+          ],
+          "end": 5374,
+          "end_line": 90,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 5036,
+          "strings": [
+            "connect",
+            "hide",
+            "disconnect",
+            "send",
+            "msgin",
+            "go",
+            "sendraw",
+            "function",
+            "updgo"
+          ]
+        },
+        "id": "fn:link.html#inline-0#refresh@82",
+        "kind": "function",
+        "label": "refresh",
+        "line": 82,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "toast",
+            "store.get",
+            "navigator.bluetooth.requestDevice",
+            "useDevice",
+            "open",
+            "log",
+            "setConn",
+            "refresh"
+          ],
+          "end": 6144,
+          "end_line": 106,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "all"
+          ],
+          "parent": null,
+          "start": 5376,
+          "strings": [
+            "This browser has no Bluetooth: open this file in Chrome or Edge",
+            "bad",
+            "name",
+            "NotFoundError",
+            "!! ",
+            "err",
+            "Radio not in the list? Use the ? button to see every device.",
+            "Not connected"
+          ]
+        },
+        "id": "fn:link.html#inline-0#connect@92",
+        "kind": "function",
+        "label": "connect",
+        "line": 92,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "dev.gatt.disconnect",
+            "d.addEventListener"
+          ],
+          "end": 6373,
+          "end_line": 112,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "d"
+          ],
+          "parent": null,
+          "start": 6146,
+          "strings": [
+            "gattserverdisconnected"
+          ]
+        },
+        "id": "fn:link.html#inline-0#useDevice@108",
+        "kind": "function",
+        "label": "useDevice",
+        "line": 108,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "u.slice"
+          ],
+          "end": 6481,
+          "end_line": 114,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "u"
+          ],
+          "parent": null,
+          "start": 6389,
+          "strings": []
+        },
+        "id": "fn:link.html#inline-0#short@114",
+        "kind": "function",
+        "label": "short",
+        "line": 114,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [],
+          "end": 6595,
+          "end_line": 115,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "p"
+          ],
+          "parent": null,
+          "start": 6499,
+          "strings": [
+            "read",
+            "write",
+            "writeWithoutResponse",
+            "notify",
+            "indicate",
+            ","
+          ]
+        },
+        "id": "fn:link.html#inline-0#propsOf@115",
+        "kind": "function",
+        "label": "propsOf",
+        "line": 115,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "Array.from().slice().map().join",
+            "Array.from().slice().map",
+            "Array.from().slice",
+            "Array.from",
+            "new Uint8Array"
+          ],
+          "end": 6749,
+          "end_line": 116,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "dv"
+          ],
+          "parent": null,
+          "start": 6611,
+          "strings": [
+            " "
+          ]
+        },
+        "id": "fn:link.html#inline-0#hexOf@116",
+        "kind": "function",
+        "label": "hexOf",
+        "line": 116,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "store.get",
+            "pref.findIndex",
+            "u.startsWith"
+          ],
+          "end": 7244,
+          "end_line": 123,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "c"
+          ],
+          "parent": null,
+          "start": 6751,
+          "strings": [
+            "tx",
+            "6e400002",
+            "0000ffe1",
+            "0000fff2",
+            "0000ae01",
+            "49535343-8841",
+            "0000ffe9",
+            "0000fff1",
+            "0000ffb1",
+            "0000ffc1",
+            "0000ffd1",
+            "0000ae03",
+            "0000fff3",
+            "0000ffe2",
+            "0000fec"
+          ]
+        },
+        "id": "fn:link.html#inline-0#rank@117",
+        "kind": "function",
+        "label": "rank",
+        "line": 117,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "setConn",
+            "clearTimeout",
+            "dev.gatt.connect",
+            "gatt.getPrimaryServices",
+            "s.getCharacteristics",
+            "log",
+            "short",
+            "propsOf",
+            "notifs.push",
+            "writes.push",
+            "dev.gatt.disconnect",
+            "writes.sort",
+            "c.addEventListener",
+            "c.startNotifications",
+            "Date.now",
+            "clearInterval",
+            "store.set",
+            "$",
+            "refresh",
+            "updUI",
+            "probe"
+          ],
+          "end": 9485,
+          "end_line": 161,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 7246,
+          "strings": [
+            "wait",
+            "Reconnecting to ",
+            "Connecting to ",
+            "radio",
+            "…",
+            "service ",
+            ": ",
+            "err",
+            "  char ",
+            "  ",
+            "sys",
+            "!! ",
+            "device",
+            " has no serial channel",
+            "bad",
+            "That device is not the radio",
+            "characteristicvaluechanged",
+            "  could not listen on ",
+            "name",
+            "ok",
+            "Connected · ",
+            "UV-32",
+            "-- connected to ",
+            "(no name)",
+            ": listening on ",
+            ", ",
+            " ways to send",
+            "chname",
+            "Talking to the radio…",
+            "running",
+            "-- update in progress: waiting for the radio to ask for the next page",
+            "Link back: carrying on…"
+          ]
+        },
+        "id": "fn:link.html#inline-0#open@125",
+        "kind": "function",
+        "label": "open",
+        "line": 125,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "take",
+            "bytesOf"
+          ],
+          "end": 8709,
+          "end_line": 148,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "ev"
+          ],
+          "parent": "open",
+          "start": 8651,
+          "strings": []
+        },
+        "id": "fn:link.html#inline-0#c.addEventListener(characteristicvaluechanged)@148",
+        "kind": "function",
+        "label": "c.addEventListener(characteristicvaluechanged)",
+        "line": 148,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "clearTimeout",
+            "writes.filter",
+            "log",
+            "short",
+            "Date.now",
+            "$",
+            "send",
+            "toast",
+            "setTimeout"
+          ],
+          "end": 10464,
+          "end_line": 179,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 9487,
+          "strings": [
+            "running",
+            "-- sending on ",
+            "; matching speed with the radio",
+            "sys",
+            "chname",
+            "Matching speed with the radio…",
+            "?",
+            "!! no answer after 30 s (the radio needs firmware 6.1 to match speeds)",
+            "err",
+            "Still no answer. The radio needs firmware 6.1, which finds the Bluetooth speed by itself.",
+            "bad"
+          ]
+        },
+        "id": "fn:link.html#inline-0#probe@163",
+        "kind": "function",
+        "label": "probe",
+        "line": 163,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "clearTimeout",
+            "store.set",
+            "log",
+            "short",
+            "cmd",
+            "send",
+            "setTimeout"
+          ],
+          "end": 10847,
+          "end_line": 189,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 10466,
+          "strings": [
+            "tx",
+            "-- the radio answers; sending on ",
+            "sys",
+            "N",
+            "S"
+          ]
+        },
+        "id": "fn:link.html#inline-0#locked@181",
+        "kind": "function",
+        "label": "locked",
+        "line": 181,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "updUI",
+            "clearTimeout",
+            "setConn",
+            "log",
+            "refresh",
+            "drawStatus",
+            "toast",
+            "clearInterval",
+            "setInterval"
+          ],
+          "end": 11708,
+          "end_line": 203,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 10849,
+          "strings": [
+            "running",
+            "Link lost: reconnecting, the update carries on where it stopped…",
+            "done",
+            "The radio is restarting with the new firmware…",
+            "Disconnected",
+            "-- disconnected",
+            "sys",
+            "bad",
+            "Disconnected · radio off or out of range",
+            "-- link lost, reconnecting",
+            "Radio disconnected"
+          ]
+        },
+        "id": "fn:link.html#inline-0#lost@191",
+        "kind": "function",
+        "label": "lost",
+        "line": 191,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "clearInterval",
+            "refresh",
+            "open",
+            "setConn"
+          ],
+          "end": 12004,
+          "end_line": 210,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 11709,
+          "strings": [
+            "bad",
+            "Radio not reachable · still trying"
+          ]
+        },
+        "id": "fn:link.html#inline-0#tryAgain@204",
+        "kind": "function",
+        "label": "tryAgain",
+        "line": 204,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "clearInterval",
+            "dev.gatt.disconnect",
+            "setConn",
+            "refresh"
+          ],
+          "end": 12191,
+          "end_line": 214,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 12005,
+          "strings": [
+            "Not connected"
+          ]
+        },
+        "id": "fn:link.html#inline-0#disconnect@211",
+        "kind": "function",
+        "label": "disconnect",
+        "line": 211,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "store.get",
+            "navigator.bluetooth.getDevices",
+            "list.find",
+            "useDevice",
+            "setConn",
+            "setInterval",
+            "refresh",
+            "tryAgain"
+          ],
+          "end": 12736,
+          "end_line": 225,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 12192,
+          "strings": [
+            "name",
+            "wait",
+            "Looking for ",
+            "the radio",
+            "…"
+          ]
+        },
+        "id": "fn:link.html#inline-0#remembered@215",
+        "kind": "function",
+        "label": "remembered",
+        "line": 215,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "enc.encode",
+            "queue.then().catch",
+            "queue.then",
+            "log"
+          ],
+          "end": 13911,
+          "end_line": 249,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "line",
+            "quiet"
+          ],
+          "parent": null,
+          "start": 13345,
+          "strings": [
+            "running",
+            "\n",
+            "S",
+            "› ",
+            "out"
+          ]
+        },
+        "id": "fn:link.html#inline-0#send@238",
+        "kind": "function",
+        "label": "send",
+        "line": 238,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "send",
+            "toast",
+            "pend.push",
+            "Date.now"
+          ],
+          "end": 14138,
+          "end_line": 254,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "line",
+            "kind",
+            "extra"
+          ],
+          "parent": null,
+          "start": 13912,
+          "strings": [
+            "Not connected to the radio",
+            "bad"
+          ]
+        },
+        "id": "fn:link.html#inline-0#cmd@250",
+        "kind": "function",
+        "label": "cmd",
+        "line": 250,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "Date.now",
+            "setConn",
+            "log",
+            "short",
+            "hexOf",
+            "s.replace",
+            "b.search",
+            "b.slice().trim",
+            "b.slice",
+            "handle"
+          ],
+          "end": 14754,
+          "end_line": 269,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "s",
+            "key",
+            "raw"
+          ],
+          "parent": null,
+          "start": 14140,
+          "strings": [
+            "ok",
+            "Connected · ",
+            "UV-32",
+            "‹ raw ",
+            ": ",
+            "  \"",
+            "·",
+            "\"",
+            "sys"
+          ]
+        },
+        "id": "fn:link.html#inline-0#take@256",
+        "kind": "function",
+        "label": "take",
+        "line": 256,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "log",
+            "probe"
+          ],
+          "end": 15085,
+          "end_line": 276,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 14756,
+          "strings": [
+            "running",
+            "-- junk from the radio: matching speed again",
+            "sys"
+          ]
+        },
+        "id": "fn:link.html#inline-0#resync@271",
+        "kind": "function",
+        "label": "resync",
+        "line": 271,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "Date.now",
+            "noise.filter",
+            "noise.push",
+            "resync",
+            "Math.max",
+            "line.lastIndexOf",
+            "line.slice",
+            "handle",
+            "otaServe",
+            "parseInt",
+            "otaDone",
+            "log",
+            "updUI",
+            "refresh",
+            "otaWrongFile",
+            "otaRefuse",
+            "locked",
+            "line.startsWith",
+            "status",
+            "line.split",
+            "chanLine",
+            "line.slice().replace().trim",
+            "line.slice().replace",
+            "$",
+            "otaVerSeen",
+            "msgIn",
+            "msgDone",
+            "ack"
+          ],
+          "end": 18157,
+          "end_line": 325,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "line"
+          ],
+          "parent": null,
+          "start": 15086,
+          "strings": [
+            "S;",
+            "#UV32",
+            "c;",
+            "running",
+            "starting",
+            "D",
+            "E",
+            "idle",
+            "!! the radio found the whole program did not check out twice; stopped",
+            "err",
+            "The radio's check failed twice, so the update stopped. The radio is waiting in its updater: choose the firmware file again, ",
+            "or turn the radio off and load the firmware with the cable flasher.",
+            "!! the radio found the whole program did not check out; sending it again",
+            "Check failed: sending again from the start…",
+            "-- the radio is waiting in its updater: carrying on",
+            "sys",
+            "The radio is waiting for the rest of an update: choose the same firmware file and it carries on.",
+            "‹ ",
+            "st",
+            ";",
+            "#st",
+            "in",
+            "#UV32 fw",
+            "fw",
+            "Radio firmware ",
+            "#",
+            "R",
+            "K",
+            "X",
+            "OK",
+            "ERR"
+          ]
+        },
+        "id": "fn:link.html#inline-0#handle@277",
+        "kind": "function",
+        "label": "handle",
+        "line": 277,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "Date.now",
+            "pend.shift",
+            "toast",
+            "saveMsgs",
+            "drawMsgs",
+            "updUI",
+            "refresh"
+          ],
+          "end": 18878,
+          "end_line": 339,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "ok"
+          ],
+          "parent": null,
+          "start": 18159,
+          "strings": [
+            "T",
+            "sent",
+            "failed",
+            "The radio couldn't send here (no transmit on this frequency, or it is busy)",
+            "bad",
+            "U",
+            "running",
+            "The radio is ready: sending…",
+            "idle",
+            "The radio said no: battery too low, or it is still matching speed. Try again in a moment.",
+            "F",
+            "G",
+            "The radio couldn't go there"
+          ]
+        },
+        "id": "fn:link.html#inline-0#ack@327",
+        "kind": "function",
+        "label": "ack",
+        "line": 327,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "Date.now",
+            "hist.push",
+            "hist.shift",
+            "drawStatus",
+            "drawSpark"
+          ],
+          "end": 19860,
+          "end_line": 358,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "f"
+          ],
+          "parent": null,
+          "start": 18955,
+          "strings": [
+            "1",
+            "FM radio",
+            "F"
+          ]
+        },
+        "id": "fn:link.html#inline-0#status@342",
+        "kind": "function",
+        "label": "status",
+        "line": 342,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$",
+            "mhz",
+            "chans.find",
+            "$(scantag).classList.toggle",
+            "$(dualtag).classList.toggle",
+            "sText",
+            "dBm",
+            "Math.max",
+            "Math.min",
+            "s.gps.split(,).map",
+            "s.gps.split",
+            "la.toFixed",
+            "lo.toFixed",
+            "$(gpspill).removeAttribute",
+            "$(star).classList.toggle",
+            "favs.some",
+            "document.querySelectorAll",
+            "el.classList.toggle"
+          ],
+          "end": 22313,
+          "end_line": 400,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 19862,
+          "strings": [
+            "rxtag",
+            "tag",
+            "Standby",
+            "Offline",
+            "F",
+            "freq",
+            "chname",
+            "VFO",
+            "modetag",
+            "FM radio",
+            "C",
+            "CH ",
+            "V",
+            "—",
+            "tag ",
+            "blue",
+            "Transmitting",
+            "Receiving",
+            "Broadcast FM",
+            "tx",
+            "rx",
+            "scantag",
+            "hide",
+            "dualtag",
+            "sqltag",
+            "SQL —",
+            "SQL ",
+            "SQL open",
+            "sunits",
+            "dbm",
+            "FM broadcast",
+            " dBm",
+            "battfill",
+            "%",
+            "var(--red)",
+            "var(--orange)",
+            "var(--green)",
+            "battext",
+            ",",
+            "gpstext",
+            ", ",
+            "gpspill",
+            "https://www.google.com/maps?q=",
+            "pill opt fix",
+            "Open the radio's position in Google Maps",
+            "GPS no fix",
+            "href",
+            "pill opt",
+            "scrname",
+            "needs firmware 6.0",
+            "Screen ",
+            "msgsub",
+            "Texts work on radio frequencies, not FM broadcast",
+            "Texts on ",
+            " MHz",
+            " · ",
+            "star",
+            "on",
+            ".chip",
+            "active",
+            ".ch"
+          ]
+        },
+        "id": "fn:link.html#inline-0#drawStatus@360",
+        "kind": "function",
+        "label": "drawStatus",
+        "line": 360,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "Math.min"
+          ],
+          "end": 22761,
+          "end_line": 408,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "v"
+          ],
+          "parent": null,
+          "start": 22484,
+          "strings": []
+        },
+        "id": "fn:link.html#inline-0#ang@404",
+        "kind": "function",
+        "label": "ang",
+        "line": 404,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "Math.min"
+          ],
+          "end": 22865,
+          "end_line": 409,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 22762,
+          "strings": []
+        },
+        "id": "fn:link.html#inline-0#geo@409",
+        "kind": "function",
+        "label": "geo",
+        "line": 409,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "c.getBoundingClientRect",
+            "Math.max",
+            "Math.round"
+          ],
+          "end": 23114,
+          "end_line": 414,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "c"
+          ],
+          "parent": null,
+          "start": 22866,
+          "strings": []
+        },
+        "id": "fn:link.html#inline-0#sizeCanvas@410",
+        "kind": "function",
+        "label": "sizeCanvas",
+        "line": 410,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "document.createElement",
+            "Math.round",
+            "c.getContext",
+            "x.scale",
+            "geo",
+            "x.beginPath",
+            "x.arc",
+            "ang",
+            "x.stroke",
+            "P",
+            "x.moveTo",
+            "x.lineTo",
+            "x.fillText"
+          ],
+          "end": 24576,
+          "end_line": 443,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 23115,
+          "strings": [
+            "canvas",
+            "2d",
+            "round",
+            "rgba(255,255,255,.88)",
+            "#ff453a",
+            "1",
+            "3",
+            "5",
+            "7",
+            "9",
+            "+20",
+            "+40",
+            "+60",
+            "rgba(255,255,255,.8)",
+            "#ff6961",
+            "#e5e5ea",
+            "600 13px -apple-system, \"Segoe UI\", system-ui, sans-serif",
+            "center",
+            "middle",
+            "#636366",
+            "600 10px -apple-system, \"Segoe UI\", system-ui, sans-serif",
+            "S UNITS"
+          ]
+        },
+        "id": "fn:link.html#inline-0#makeFace@415",
+        "kind": "function",
+        "label": "makeFace",
+        "line": 415,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "Math.cos",
+            "Math.sin"
+          ],
+          "end": 23425,
+          "end_line": 421,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "a",
+            "r"
+          ],
+          "parent": "makeFace",
+          "start": 23371,
+          "strings": []
+        },
+        "id": "fn:link.html#inline-0#P@421",
+        "kind": "function",
+        "label": "P",
+        "line": 421,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$",
+            "c.getContext",
+            "needle.toFixed",
+            "Math.round",
+            "makeFace",
+            "x.setTransform",
+            "x.clearRect",
+            "x.drawImage",
+            "x.scale",
+            "geo",
+            "ang",
+            "P",
+            "x.beginPath",
+            "x.moveTo",
+            "x.lineTo",
+            "x.stroke",
+            "x.arc",
+            "x.fill"
+          ],
+          "end": 25970,
+          "end_line": 470,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "force"
+          ],
+          "parent": null,
+          "start": 24577,
+          "strings": [
+            "gauge",
+            "2d",
+            "|",
+            "#ffd60a",
+            "round",
+            "rgba(255,159,10,.55)",
+            "#ff9f0a",
+            "#2c2c2e",
+            "#4a4a4e",
+            "#30d158"
+          ]
+        },
+        "id": "fn:link.html#inline-0#drawGauge@444",
+        "kind": "function",
+        "label": "drawGauge",
+        "line": 444,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "Math.cos",
+            "Math.sin"
+          ],
+          "end": 25086,
+          "end_line": 455,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "a",
+            "r"
+          ],
+          "parent": "drawGauge",
+          "start": 25032,
+          "strings": []
+        },
+        "id": "fn:link.html#inline-0#P@455",
+        "kind": "function",
+        "label": "P",
+        "line": 455,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$",
+            "c.getContext",
+            "x.setTransform",
+            "x.clearRect",
+            "x.scale",
+            "x.fillRect",
+            "x.createLinearGradient",
+            "g.addColorStop",
+            "x.beginPath",
+            "x.moveTo",
+            "hist.forEach",
+            "x.lineTo",
+            "x.closePath",
+            "x.fill",
+            "x.stroke",
+            "dBm"
+          ],
+          "end": 27214,
+          "end_line": 489,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 25971,
+          "strings": [
+            "spark",
+            "2d",
+            "rgba(255,69,58,.16)",
+            "rgba(48,209,88,.14)",
+            "rgba(10,132,255,.45)",
+            "rgba(10,132,255,0)",
+            "#0a84ff",
+            "sparknow",
+            "now ",
+            " dBm"
+          ]
+        },
+        "id": "fn:link.html#inline-0#drawSpark@471",
+        "kind": "function",
+        "label": "drawSpark",
+        "line": 471,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "Math.min",
+            "Math.max"
+          ],
+          "end": 26273,
+          "end_line": 475,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "v"
+          ],
+          "parent": "drawSpark",
+          "start": 26209,
+          "strings": []
+        },
+        "id": "fn:link.html#inline-0#y@475",
+        "kind": "function",
+        "label": "y",
+        "line": 475,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "sizeCanvas",
+            "$",
+            "drawGauge",
+            "drawSpark"
+          ],
+          "end": 27446,
+          "end_line": 493,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 27215,
+          "strings": [
+            "gauge",
+            "spark"
+          ]
+        },
+        "id": "fn:link.html#inline-0#resize@490",
+        "kind": "function",
+        "label": "resize",
+        "line": 490,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "performance.now",
+            "Math.max",
+            "$",
+            "sText",
+            "drawGauge",
+            "requestAnimationFrame"
+          ],
+          "end": 27772,
+          "end_line": 502,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 27447,
+          "strings": [
+            "peaktxt",
+            "peak "
+          ]
+        },
+        "id": "fn:link.html#inline-0#frame@494",
+        "kind": "function",
+        "label": "frame",
+        "line": 494,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "parseFreq",
+            "$",
+            "toast",
+            "cmd",
+            "$(fin).blur"
+          ],
+          "end": 28086,
+          "end_line": 509,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 27864,
+          "strings": [
+            "fin",
+            "Type a frequency between 18 and 999 MHz, e.g. 462.5625",
+            "bad",
+            "F"
+          ]
+        },
+        "id": "fn:link.html#inline-0#tune@505",
+        "kind": "function",
+        "label": "tune",
+        "line": 505,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$",
+            "favs.forEach"
+          ],
+          "end": 28737,
+          "end_line": 523,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 28087,
+          "strings": [
+            "favs"
+          ]
+        },
+        "id": "fn:link.html#inline-0#drawFavs@510",
+        "kind": "function",
+        "label": "drawFavs",
+        "line": 510,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "e.target.classList.contains",
+            "favs.splice",
+            "store.set",
+            "drawFavs",
+            "drawStatus",
+            "cmd"
+          ],
+          "end": 28704,
+          "end_line": 520,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": "favs.forEach callback@512",
+          "start": 28538,
+          "strings": [
+            "x",
+            "favs",
+            "F"
+          ]
+        },
+        "id": "fn:link.html#inline-0#b.onclick@517",
+        "kind": "function",
+        "label": "b.onclick",
+        "line": 517,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "toast",
+            "favs.findIndex",
+            "favs.splice",
+            "favs.push",
+            "mhz",
+            "store.set",
+            "drawFavs",
+            "drawStatus"
+          ],
+          "end": 29075,
+          "end_line": 529,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 28738,
+          "strings": [
+            "F",
+            "Connect to the radio first",
+            "VFO",
+            "favs"
+          ]
+        },
+        "id": "fn:link.html#inline-0#starNow@524",
+        "kind": "function",
+        "label": "starNow",
+        "line": 524,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "store.set",
+            "msgs.slice().map",
+            "msgs.slice"
+          ],
+          "end": 29281,
+          "end_line": 532,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 29154,
+          "strings": [
+            "msgs"
+          ]
+        },
+        "id": "fn:link.html#inline-0#saveMsgs@532",
+        "kind": "function",
+        "label": "saveMsgs",
+        "line": 532,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "new Date",
+            "d.toLocaleTimeString",
+            "d.toDateString",
+            "now.toDateString",
+            "y.setDate",
+            "now.getDate",
+            "y.toDateString",
+            "d.toLocaleDateString"
+          ],
+          "end": 29724,
+          "end_line": 539,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "t"
+          ],
+          "parent": null,
+          "start": 29282,
+          "strings": [
+            "numeric",
+            "2-digit",
+            "Today ",
+            "Yesterday ",
+            "short",
+            " "
+          ]
+        },
+        "id": "fn:link.html#inline-0#fmtWhen@533",
+        "kind": "function",
+        "label": "fmtWhen",
+        "line": 533,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$",
+            "document.createElement",
+            "fmtWhen",
+            "c.appendChild",
+            "new Date",
+            "row.appendChild"
+          ],
+          "end": 30935,
+          "end_line": 563,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 29725,
+          "strings": [
+            "chat",
+            "<div class=\"empty\"><big>💬</big>Texts sent and heard on the radio's frequency show up here, both sides, like iMessage.</div>",
+            "div",
+            "when",
+            "row ",
+            "failed",
+            " failed",
+            "bubble",
+            "out",
+            "cap",
+            " bad",
+            "Sending…",
+            "Sent",
+            "Delivered",
+            "! Not Delivered"
+          ]
+        },
+        "id": "fn:link.html#inline-0#drawMsgs@540",
+        "kind": "function",
+        "label": "drawMsgs",
+        "line": 540,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$(msgin).value.trim().replace",
+            "$(msgin).value.trim",
+            "$",
+            "toast",
+            "Date.now",
+            "msgs.push",
+            "cmd",
+            "count",
+            "saveMsgs",
+            "drawMsgs"
+          ],
+          "end": 31561,
+          "end_line": 574,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 30936,
+          "strings": [
+            "msgin",
+            "?",
+            "Connect to the radio first",
+            "bad",
+            "running",
+            "starting",
+            "The radio is updating",
+            "F",
+            "Switch the radio off FM broadcast first",
+            "out",
+            "sending",
+            "T",
+            "failed"
+          ]
+        },
+        "id": "fn:link.html#inline-0#sendMsg@564",
+        "kind": "function",
+        "label": "sendMsg",
+        "line": 564,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "msgs.push",
+            "Date.now",
+            "saveMsgs",
+            "drawMsgs",
+            "chime",
+            "getComputedStyle",
+            "$",
+            "document.querySelector(#tabbar [data-pane=msgs]).classList.add",
+            "document.querySelector",
+            "new Notification"
+          ],
+          "end": 32128,
+          "end_line": 584,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "text"
+          ],
+          "parent": null,
+          "start": 31562,
+          "strings": [
+            "in",
+            "msgs",
+            "tabbar",
+            "none",
+            "#tabbar [data-pane=msgs]",
+            "dot",
+            "(",
+            ") UV-32 Link",
+            "Notification",
+            "granted",
+            "UV-32 message"
+          ]
+        },
+        "id": "fn:link.html#inline-0#msgIn@575",
+        "kind": "function",
+        "label": "msgIn",
+        "line": 575,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "saveMsgs",
+            "drawMsgs"
+          ],
+          "end": 32417,
+          "end_line": 590,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "ok"
+          ],
+          "parent": null,
+          "start": 32129,
+          "strings": [
+            "delivered",
+            "failed"
+          ]
+        },
+        "id": "fn:link.html#inline-0#msgDone@585",
+        "kind": "function",
+        "label": "msgDone",
+        "line": 585,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$",
+            "refresh"
+          ],
+          "end": 32518,
+          "end_line": 591,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 32418,
+          "strings": [
+            "msgin",
+            "cnt",
+            "/50"
+          ]
+        },
+        "id": "fn:link.html#inline-0#count@591",
+        "kind": "function",
+        "label": "count",
+        "line": 591,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [],
+          "end": 33143,
+          "end_line": 605,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 32527,
+          "strings": []
+        },
+        "id": "fn:link.html#inline-0#chime@593",
+        "kind": "function",
+        "label": "chime",
+        "line": 593,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "toast",
+            "Notification.requestPermission",
+            "store.set",
+            "$(bell).classList.toggle",
+            "$"
+          ],
+          "end": 33743,
+          "end_line": 616,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 33144,
+          "strings": [
+            "Notification",
+            "Desktop alerts are not available here; the chime still plays",
+            "bad",
+            "granted",
+            "Desktop alerts on for new messages",
+            "The browser blocked desktop alerts; the chime still plays",
+            "Desktop alerts off",
+            "notify",
+            "bell",
+            "on"
+          ]
+        },
+        "id": "fn:link.html#inline-0#toggleBell@606",
+        "kind": "function",
+        "label": "toggleBell",
+        "line": 606,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "Date.now",
+            "$",
+            "setTimeout",
+            "saveMsgs",
+            "drawMsgs"
+          ],
+          "end": 34044,
+          "end_line": 621,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 33762,
+          "strings": [
+            "clear",
+            "Clear all?",
+            "Clear"
+          ]
+        },
+        "id": "fn:link.html#inline-0#clearMsgs@618",
+        "kind": "function",
+        "label": "clearMsgs",
+        "line": 618,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "toast",
+            "send",
+            "document.querySelectorAll",
+            "CSS.escape",
+            "el.classList.add",
+            "setTimeout"
+          ],
+          "end": 34505,
+          "end_line": 632,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "k"
+          ],
+          "parent": null,
+          "start": 34126,
+          "strings": [
+            "Connect to the radio first",
+            "running",
+            "The radio is updating",
+            "K",
+            "[data-key=\"",
+            "\"]",
+            "hit"
+          ]
+        },
+        "id": "fn:link.html#inline-0#press@624",
+        "kind": "function",
+        "label": "press",
+        "line": 624,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$(help).classList.contains",
+            "$",
+            "e.preventDefault",
+            "press"
+          ],
+          "end": 35102,
+          "end_line": 643,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": null,
+          "start": 34543,
+          "strings": [
+            "INPUT",
+            "TEXTAREA",
+            "help",
+            "hide",
+            "BUTTON",
+            "Enter",
+            " ",
+            "up",
+            "down",
+            "ok",
+            "back",
+            "[",
+            "p1",
+            "]",
+            "p2",
+            "*",
+            "#"
+          ]
+        },
+        "id": "fn:link.html#inline-0#document.addEventListener(keydown)@633",
+        "kind": "function",
+        "label": "document.addEventListener(keydown)",
+        "line": 633,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "drawChans",
+            "send",
+            "clearTimeout",
+            "setTimeout"
+          ],
+          "end": 35374,
+          "end_line": 651,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 35183,
+          "strings": [
+            "C0"
+          ]
+        },
+        "id": "fn:link.html#inline-0#loadChannels@646",
+        "kind": "function",
+        "label": "loadChannels",
+        "line": 646,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "clearTimeout",
+            "drawChans",
+            "drawStatus"
+          ],
+          "end": 35461,
+          "end_line": 652,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 35375,
+          "strings": []
+        },
+        "id": "fn:link.html#inline-0#chDone@652",
+        "kind": "function",
+        "label": "chDone",
+        "line": 652,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "send",
+            "clearTimeout",
+            "setTimeout",
+            "drawChans",
+            "chDone",
+            "chans.push"
+          ],
+          "end": 35739,
+          "end_line": 657,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "f"
+          ],
+          "parent": null,
+          "start": 35462,
+          "strings": [
+            "more",
+            "C",
+            "end"
+          ]
+        },
+        "id": "fn:link.html#inline-0#chanLine@653",
+        "kind": "function",
+        "label": "chanLine",
+        "line": 653,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$",
+            "$(chq).value.trim().toLowerCase",
+            "$(chq).value.trim",
+            "chans.filter",
+            "document.createElement",
+            "mhz",
+            "box.appendChild",
+            "box.insertAdjacentHTML"
+          ],
+          "end": 36936,
+          "end_line": 678,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 35740,
+          "strings": [
+            "chlist",
+            "chq",
+            "<div class=\"note\">",
+            "Connect to the radio to see its channels.",
+            "Loading channels…",
+            "No channel list came back. The radio needs firmware 6.0 for this.",
+            "</div>",
+            "div",
+            "ch",
+            " active",
+            "<span class=\"n\"></span><span class=\"nm\"></span>",
+            "<span class=\"ro\">RX</span>",
+            "<span class=\"f\"></span>",
+            "Listen only. ",
+            "Go to channel ",
+            "beforeend",
+            "<div class=\"note\">Loading more…</div>"
+          ]
+        },
+        "id": "fn:link.html#inline-0#drawChans@658",
+        "kind": "function",
+        "label": "drawChans",
+        "line": 658,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "cmd"
+          ],
+          "end": 36808,
+          "end_line": 674,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": "drawChans",
+          "start": 36781,
+          "strings": [
+            "G"
+          ]
+        },
+        "id": "fn:link.html#inline-0#r.onclick@674",
+        "kind": "function",
+        "label": "r.onclick",
+        "line": 674,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [],
+          "end": 37234,
+          "end_line": 685,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "b"
+          ],
+          "parent": null,
+          "start": 37037,
+          "strings": []
+        },
+        "id": "fn:link.html#inline-0#crc32@681",
+        "kind": "function",
+        "label": "crc32",
+        "line": 681,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [],
+          "end": 37507,
+          "end_line": 690,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "b"
+          ],
+          "parent": null,
+          "start": 37235,
+          "strings": []
+        },
+        "id": "fn:link.html#inline-0#crc16x@686",
+        "kind": "function",
+        "label": "crc16x",
+        "line": 686,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "String.fromCharCode.apply",
+            "img.subarray",
+            "Math.min",
+            "t.match"
+          ],
+          "end": 37790,
+          "end_line": 695,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "img"
+          ],
+          "parent": null,
+          "start": 37508,
+          "strings": []
+        },
+        "id": "fn:link.html#inline-0#verIn@691",
+        "kind": "function",
+        "label": "verIn",
+        "line": 691,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$",
+            "ota.img.length.toLocaleString",
+            "Date.now",
+            "$(updgo).classList.toggle"
+          ],
+          "end": 38546,
+          "end_line": 704,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "msg",
+            "bad"
+          ],
+          "parent": null,
+          "start": 37791,
+          "strings": [
+            "updstate",
+            " bad",
+            "updradio",
+            "firmware ",
+            "connected",
+            "not connected",
+            "updfile",
+            " · ",
+            " bytes",
+            "none chosen",
+            "running",
+            "starting",
+            "updgo",
+            "Updating…",
+            "Click again to start",
+            "Start update",
+            "danger"
+          ]
+        },
+        "id": "fn:link.html#inline-0#updUI@696",
+        "kind": "function",
+        "label": "updUI",
+        "line": 696,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "new Uint8Array",
+            "f.arrayBuffer",
+            "new TextDecoder",
+            "text.match",
+            "new Error",
+            "Uint8Array.from",
+            "atob",
+            "crc16x",
+            "parseInt",
+            "verIn",
+            "crc32",
+            "Math.ceil",
+            "$",
+            "otaWrongFile",
+            "otaRefuse",
+            "Date.now",
+            "otaServe",
+            "updUI"
+          ],
+          "end": 40042,
+          "end_line": 729,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "f"
+          ],
+          "parent": null,
+          "start": 38547,
+          "strings": [
+            "There is no radio firmware inside that file.",
+            "The firmware inside that file is damaged.",
+            "That is not UV-32 firmware.",
+            "updfill",
+            "0%",
+            "running",
+            "The radio already has ",
+            " (you can still send it again).",
+            "Ready: about ",
+            " minutes."
+          ]
+        },
+        "id": "fn:link.html#inline-0#updPick@705",
+        "kind": "function",
+        "label": "updPick",
+        "line": 705,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "updUI",
+            "parseFloat",
+            "Date.now",
+            "setTimeout",
+            "store.set",
+            "clearTimeout",
+            "cmd",
+            "ota.crc.toString().toUpperCase().padStart",
+            "ota.crc.toString().toUpperCase",
+            "ota.crc.toString",
+            "log"
+          ],
+          "end": 41277,
+          "end_line": 743,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 40043,
+          "strings": [
+            "Connect to the radio first (and wait until it answers).",
+            "The radio battery is at ",
+            "%: charge it above 30% first.",
+            "The radio has firmware ",
+            ": put 6.3 on it once with the cable, then updates can go over Bluetooth.",
+            "starting",
+            "ota",
+            "U",
+            ",",
+            "0",
+            "-- update: ",
+            " bytes, ",
+            " pages, crc ",
+            "sys",
+            "Asking the radio to get ready…"
+          ]
+        },
+        "id": "fn:link.html#inline-0#updStart@730",
+        "kind": "function",
+        "label": "updStart",
+        "line": 730,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "new Promise"
+          ],
+          "end": 41333,
+          "end_line": 744,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "ms"
+          ],
+          "parent": null,
+          "start": 41292,
+          "strings": []
+        },
+        "id": "fn:link.html#inline-0#sleep@744",
+        "kind": "function",
+        "label": "sleep",
+        "line": 744,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "new Uint8Array",
+            "f.fill",
+            "f.set",
+            "ota.img.subarray",
+            "crc32",
+            "f.subarray",
+            "log",
+            "Math.round",
+            "Date.now",
+            "Math.max",
+            "$",
+            "updUI",
+            "Math.floor",
+            "String().padStart",
+            "String",
+            "f.slice",
+            "txc.writeValueWithoutResponse",
+            "txc.writeValue",
+            "sleep"
+          ],
+          "end": 42614,
+          "end_line": 765,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "pg"
+          ],
+          "parent": null,
+          "start": 41335,
+          "strings": [
+            "-- page ",
+            " again",
+            "sys",
+            "updfill",
+            "%",
+            "Page ",
+            " of ",
+            " · about ",
+            ":",
+            "0",
+            " left",
+            ". Keep the radio on.",
+            "!! update: ",
+            "err"
+          ]
+        },
+        "id": "fn:link.html#inline-0#otaServe@745",
+        "kind": "function",
+        "label": "otaServe",
+        "line": 745,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "store.set",
+            "$",
+            "Math.round",
+            "Date.now",
+            "log",
+            "updUI",
+            "Math.floor",
+            "String().padStart",
+            "String"
+          ],
+          "end": 43017,
+          "end_line": 772,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 42615,
+          "strings": [
+            "done",
+            "ota",
+            "updfill",
+            "100%",
+            "-- update finished in ",
+            " s; the radio restarts",
+            "sys",
+            "Done in ",
+            ":",
+            "0",
+            ". The radio restarts with the new firmware; reconnecting…"
+          ]
+        },
+        "id": "fn:link.html#inline-0#otaDone@766",
+        "kind": "function",
+        "label": "otaDone",
+        "line": 766,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "updUI",
+            "toast"
+          ],
+          "end": 43460,
+          "end_line": 779,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 43018,
+          "strings": [
+            "done",
+            "idle",
+            "The radio is now on firmware ",
+            ". ✓",
+            "The radio came back with firmware ",
+            ".",
+            "Firmware ",
+            " is on the radio"
+          ]
+        },
+        "id": "fn:link.html#inline-0#otaVerSeen@773",
+        "kind": "function",
+        "label": "otaVerSeen",
+        "line": 773,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$",
+            "new Map",
+            "navigator.bluetooth.requestLEScan",
+            "navigator.bluetooth.addEventListener",
+            "new Promise",
+            "sc.stop",
+            "navigator.bluetooth.removeEventListener",
+            "rows.map().join",
+            "rows.map",
+            "$(scantable).querySelectorAll"
+          ],
+          "end": 45868,
+          "end_line": 813,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "n"
+          ],
+          "parent": null,
+          "start": 43584,
+          "strings": [
+            "scanstate",
+            "advertisementreceived",
+            "Scanning… ",
+            "Scan failed: ",
+            "Scan ",
+            ": ",
+            " devices",
+            "scantable",
+            "<table><tr><th></th><th>Name</th><th>Signal</th><th></th></tr>",
+            "</table>",
+            "button"
+          ]
+        },
+        "id": "fn:link.html#inline-0#scan@783",
+        "kind": "function",
+        "label": "scan",
+        "line": 783,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "seen.get",
+            "seen.set",
+            "Math.max"
+          ],
+          "end": 44247,
+          "end_line": 792,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "ev"
+          ],
+          "parent": "scan",
+          "start": 44056,
+          "strings": []
+        },
+        "id": "fn:link.html#inline-0#onAd@789",
+        "kind": "function",
+        "label": "onAd",
+        "line": 789,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "navigator.bluetooth.requestDevice",
+            "$(help).classList.add",
+            "$",
+            "useDevice",
+            "open",
+            "toast",
+            "refresh"
+          ],
+          "end": 45865,
+          "end_line": 812,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": "scan",
+          "start": 45553,
+          "strings": [
+            "help",
+            "hide",
+            "NotFoundError",
+            "bad"
+          ]
+        },
+        "id": "fn:link.html#inline-0#b.onclick@806",
+        "kind": "function",
+        "label": "b.onclick",
+        "line": 806,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "connect"
+          ],
+          "end": 45988,
+          "end_line": 816,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 45968,
+          "strings": []
+        },
+        "id": "fn:link.html#inline-0#$(connect).onclick@816",
+        "kind": "function",
+        "label": "$(connect).onclick",
+        "line": 816,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$(help).classList.remove",
+            "$"
+          ],
+          "end": 46091,
+          "end_line": 818,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 46051,
+          "strings": [
+            "help",
+            "hide"
+          ]
+        },
+        "id": "fn:link.html#inline-0#$(helpbtn).onclick@818",
+        "kind": "function",
+        "label": "$(helpbtn).onclick",
+        "line": 818,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$(help).classList.add",
+            "$"
+          ],
+          "end": 46155,
+          "end_line": 819,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 46118,
+          "strings": [
+            "help",
+            "hide"
+          ]
+        },
+        "id": "fn:link.html#inline-0#$(helpclose).onclick@819",
+        "kind": "function",
+        "label": "$(helpclose).onclick",
+        "line": 819,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$",
+            "$(help).classList.add"
+          ],
+          "end": 46246,
+          "end_line": 820,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": null,
+          "start": 46177,
+          "strings": [
+            "help",
+            "hide"
+          ]
+        },
+        "id": "fn:link.html#inline-0#$(help).onclick@820",
+        "kind": "function",
+        "label": "$(help).onclick",
+        "line": 820,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$(help).classList.add",
+            "$",
+            "connect"
+          ],
+          "end": 46327,
+          "end_line": 821,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 46270,
+          "strings": [
+            "help",
+            "hide"
+          ]
+        },
+        "id": "fn:link.html#inline-0#$(anydev).onclick@821",
+        "kind": "function",
+        "label": "$(anydev).onclick",
+        "line": 821,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "scan"
+          ],
+          "end": 46363,
+          "end_line": 822,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 46350,
+          "strings": []
+        },
+        "id": "fn:link.html#inline-0#$(scan1).onclick@822",
+        "kind": "function",
+        "label": "$(scan1).onclick",
+        "line": 822,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "scan"
+          ],
+          "end": 46399,
+          "end_line": 823,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 46386,
+          "strings": []
+        },
+        "id": "fn:link.html#inline-0#$(scan2).onclick@823",
+        "kind": "function",
+        "label": "$(scan2).onclick",
+        "line": 823,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "tune",
+            "e.target.blur"
+          ],
+          "end": 46526,
+          "end_line": 825,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": null,
+          "start": 46446,
+          "strings": [
+            "Enter",
+            "Escape"
+          ]
+        },
+        "id": "fn:link.html#inline-0#$(fin).onkeydown@825",
+        "kind": "function",
+        "label": "$(fin).onkeydown",
+        "line": 825,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "sendMsg",
+            "e.target.blur"
+          ],
+          "end": 46720,
+          "end_line": 829,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": null,
+          "start": 46637,
+          "strings": [
+            "Enter",
+            "Escape"
+          ]
+        },
+        "id": "fn:link.html#inline-0#$(msgin).onkeydown@829",
+        "kind": "function",
+        "label": "$(msgin).onkeydown",
+        "line": 829,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "updPick"
+          ],
+          "end": 46921,
+          "end_line": 833,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": null,
+          "start": 46841,
+          "strings": []
+        },
+        "id": "fn:link.html#inline-0#$(updinput).onchange@833",
+        "kind": "function",
+        "label": "$(updinput).onchange",
+        "line": 833,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "toast",
+            "loadChannels"
+          ],
+          "end": 47081,
+          "end_line": 835,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 46978,
+          "strings": [
+            "Connect to the radio first"
+          ]
+        },
+        "id": "fn:link.html#inline-0#$(chreload).onclick@835",
+        "kind": "function",
+        "label": "$(chreload).onclick",
+        "line": 835,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$(raw).value.trim",
+            "$",
+            "send"
+          ],
+          "end": 47189,
+          "end_line": 836,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 47106,
+          "strings": [
+            "raw"
+          ]
+        },
+        "id": "fn:link.html#inline-0#$(sendraw).onclick@836",
+        "kind": "function",
+        "label": "$(sendraw).onclick",
+        "line": 836,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$(sendraw).click",
+            "$"
+          ],
+          "end": 47265,
+          "end_line": 837,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": null,
+          "start": 47212,
+          "strings": [
+            "Enter",
+            "sendraw"
+          ]
+        },
+        "id": "fn:link.html#inline-0#$(raw).onkeydown@837",
+        "kind": "function",
+        "label": "$(raw).onkeydown",
+        "line": 837,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "press"
+          ],
+          "end": 47378,
+          "end_line": 838,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 47352,
+          "strings": []
+        },
+        "id": "fn:link.html#inline-0#b.addEventListener(click)@838",
+        "kind": "function",
+        "label": "b.addEventListener(click)",
+        "line": 838,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "e.target.closest",
+            "b.blur"
+          ],
+          "end": 47499,
+          "end_line": 839,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "e"
+          ],
+          "parent": null,
+          "start": 47416,
+          "strings": [
+            "button"
+          ]
+        },
+        "id": "fn:link.html#inline-0#document.addEventListener(click)@839",
+        "kind": "function",
+        "label": "document.addEventListener(click)",
+        "line": 839,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "document.querySelectorAll",
+            "x.classList.toggle",
+            "t.classList.toggle",
+            "loadChannels"
+          ],
+          "end": 47915,
+          "end_line": 844,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 47609,
+          "strings": [
+            "#seg button",
+            "on",
+            ".tab",
+            "tab-",
+            "chans"
+          ]
+        },
+        "id": "fn:link.html#inline-0#b.onclick@840",
+        "kind": "function",
+        "label": "b.onclick",
+        "line": 840,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [],
+          "end": 48041,
+          "end_line": 845,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 47963,
+          "strings": [
+            "UV-32 Link"
+          ]
+        },
+        "id": "fn:link.html#inline-0#document.addEventListener(visibilitychange)@845",
+        "kind": "function",
+        "label": "document.addEventListener(visibilitychange)",
+        "line": 845,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "document.querySelectorAll",
+            "x.classList.toggle",
+            "b.classList.remove",
+            "$",
+            "resize",
+            "loadChannels"
+          ],
+          "end": 48580,
+          "end_line": 853,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 48155,
+          "strings": [
+            "#tabbar button",
+            "on",
+            "msgs",
+            "dot",
+            "chat",
+            "radio",
+            "ctl"
+          ]
+        },
+        "id": "fn:link.html#inline-0#b.onclick@847",
+        "kind": "function",
+        "label": "b.onclick",
+        "line": 847,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "api": "literal",
+          "literal": true
+        },
+        "id": "endpoint:https://www.google.com/maps?q=",
+        "kind": "endpoint",
+        "label": "https://www.google.com/maps?q="
+      },
+      {
+        "id": "storage:localStorage.getItem uv32.{k}",
+        "kind": "storage",
+        "label": "localStorage.getItem uv32.{k}"
+      },
+      {
+        "id": "storage:localStorage.setItem uv32.{k}",
+        "kind": "storage",
+        "label": "localStorage.setItem uv32.{k}"
+      },
+      {
+        "id": "effect:Notification.requestPermission",
+        "kind": "effect",
+        "label": "Notification.requestPermission"
+      },
+      {
+        "id": "event:link.html#inline-0#d:gattserverdisconnected",
+        "kind": "event",
+        "label": "d:gattserverdisconnected",
+        "line": 111,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:link.html#inline-0#c:characteristicvaluechanged",
+        "kind": "event",
+        "label": "c:characteristicvaluechanged",
+        "line": 148,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:link.html#inline-0#b:click",
+        "kind": "event",
+        "label": "b:click",
+        "line": 517,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:link.html#inline-0#document:keydown",
+        "kind": "event",
+        "label": "document:keydown",
+        "line": 633,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:link.html#inline-0#r:click",
+        "kind": "event",
+        "label": "r:click",
+        "line": 674,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:link.html#inline-0#navigator.bluetooth:advertisementreceived",
+        "kind": "event",
+        "label": "navigator.bluetooth:advertisementreceived",
+        "line": 795,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:link.html#inline-0#$(connect):click",
+        "kind": "event",
+        "label": "$(connect):click",
+        "line": 816,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:link.html#inline-0#$(disconnect):click",
+        "kind": "event",
+        "label": "$(disconnect):click",
+        "line": 817,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:link.html#inline-0#$(helpbtn):click",
+        "kind": "event",
+        "label": "$(helpbtn):click",
+        "line": 818,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:link.html#inline-0#$(helpclose):click",
+        "kind": "event",
+        "label": "$(helpclose):click",
+        "line": 819,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:link.html#inline-0#$(help):click",
+        "kind": "event",
+        "label": "$(help):click",
+        "line": 820,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:link.html#inline-0#$(anydev):click",
+        "kind": "event",
+        "label": "$(anydev):click",
+        "line": 821,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:link.html#inline-0#$(scan1):click",
+        "kind": "event",
+        "label": "$(scan1):click",
+        "line": 822,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:link.html#inline-0#$(scan2):click",
+        "kind": "event",
+        "label": "$(scan2):click",
+        "line": 823,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:link.html#inline-0#$(go):click",
+        "kind": "event",
+        "label": "$(go):click",
+        "line": 824,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:link.html#inline-0#$(fin):keydown",
+        "kind": "event",
+        "label": "$(fin):keydown",
+        "line": 825,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:link.html#inline-0#$(star):click",
+        "kind": "event",
+        "label": "$(star):click",
+        "line": 826,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:link.html#inline-0#$(send):click",
+        "kind": "event",
+        "label": "$(send):click",
+        "line": 827,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:link.html#inline-0#$(msgin):input",
+        "kind": "event",
+        "label": "$(msgin):input",
+        "line": 828,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:link.html#inline-0#$(msgin):keydown",
+        "kind": "event",
+        "label": "$(msgin):keydown",
+        "line": 829,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:link.html#inline-0#$(bell):click",
+        "kind": "event",
+        "label": "$(bell):click",
+        "line": 830,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:link.html#inline-0#$(clear):click",
+        "kind": "event",
+        "label": "$(clear):click",
+        "line": 831,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:link.html#inline-0#$(chq):input",
+        "kind": "event",
+        "label": "$(chq):input",
+        "line": 832,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:link.html#inline-0#$(updinput):change",
+        "kind": "event",
+        "label": "$(updinput):change",
+        "line": 833,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:link.html#inline-0#$(updgo):click",
+        "kind": "event",
+        "label": "$(updgo):click",
+        "line": 834,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:link.html#inline-0#$(chreload):click",
+        "kind": "event",
+        "label": "$(chreload):click",
+        "line": 835,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:link.html#inline-0#$(sendraw):click",
+        "kind": "event",
+        "label": "$(sendraw):click",
+        "line": 836,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:link.html#inline-0#$(raw):keydown",
+        "kind": "event",
+        "label": "$(raw):keydown",
+        "line": 837,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:link.html#inline-0#document:click",
+        "kind": "event",
+        "label": "document:click",
+        "line": 839,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:link.html#inline-0#document:visibilitychange",
+        "kind": "event",
+        "label": "document:visibilitychange",
+        "line": 845,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:link.html#inline-0#window:resize",
+        "kind": "event",
+        "label": "window:resize",
+        "line": 854,
+        "module": "link.html#inline-0",
+        "role": "page"
+      }
+    ],
+    "package": null,
+    "routes": [],
+    "source_maps": [],
+    "stats": {
+      "api_operations": 0,
+      "bundle_modules": 0,
+      "edges": 375,
+      "endpoints": 1,
+      "files": 1,
+      "functions": 100,
+      "ipc_channels": 0,
+      "listed": 1,
+      "modules": 2,
+      "nodes": 137,
+      "paired_channels": 0
+    },
+    "storage": [
+      {
+        "api": "localStorage.getItem",
+        "arg": "uv32.{k}",
+        "function": "store.get",
+        "line": 13,
+        "module": "link.html#inline-0",
+        "role": "page"
+      },
+      {
+        "api": "localStorage.setItem",
+        "arg": "uv32.{k}",
+        "function": "store.set",
+        "line": 14,
+        "module": "link.html#inline-0",
+        "role": "page"
+      }
+    ],
+    "summary": "Web app link.html: 2 source files, 0 IPC channel(s) (0 paired), 0 window(s), 0 endpoint(s), 0 route(s).",
+    "vendors": [],
+    "windows": []
+  },
+  "summary": "Web app link.html: 2 source files, 0 IPC channel(s) (0 paired), 0 window(s), 0 endpoint(s), 0 route(s).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "static_only",
+      "message": "Static reading only: code built at run time (eval, computed requires, remote content) is invisible; IPC pairs need literal channel names."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\link.html"
+    }
+  ],
+  "links": []
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ev_2b2dac1746e9ab1a1e96f9e1e442f964e4b75c06a132f15016c60622f8238dda",
+  "subject": {
+    "kind": "script",
+    "sha256": "1eb3834006ab081aa04220aca41b09626e73de183f560dc75e2bb16428b41f2f",
+    "name": "index.html"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 80,
+    "offset": 480,
+    "path": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\index.html"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 224121,
+    "lines": 80,
+    "more": true,
+    "offset": 480,
+    "path": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\index.html",
+    "replaced_sequences": 0,
+    "text": "function packFrame(cmd, arg, data) {\n  const body = Uint8Array.from([cmd, arg, (data.length >> 8) & 0xFF, data.length & 0xFF, ...data]);\n  const crc = crc16(body);\n  return Uint8Array.from([0xAA, ...body, crc >> 8, crc & 0xFF, 0xEF]);\n}\n\n// One answer from the loader: always eight bytes, AA cmd status 00 00 crc crc EF.\nasync function readLoaderFrame(link, timeoutMs) {\n  const deadline = performance.now() + timeoutMs;\n  const seen = [];\n  for (;;) {\n    const left = deadline - performance.now();\n    if (left <= 0) return { kind: seen.length ? \"garbage\" : \"timeout\", raw: Uint8Array.from(seen) };\n    const b = await link.read(1, left);\n    if (!b.length) continue;\n    seen.push(b[0]);\n    if (b[0] === 0xAA) break;\n  }\n  const rest = await link.read(7, Math.max(100, deadline - performance.now()));\n  seen.push(...rest);\n  const raw = Uint8Array.from(seen);\n  if (rest.length < 7) return { kind: \"garbage\", raw };\n  const f = raw.subarray(raw.length - 8);\n  const crcOk = crc16(f.subarray(1, 5)) === ((f[5] << 8) | f[6]);\n  if (f[3] !== 0 || f[4] !== 0 || !crcOk || f[7] !== 0xEF) return { kind: \"garbage\", raw };\n  return { kind: \"frame\", cmd: f[1], status: f[2], raw };\n}\n\n// Send one command and return the loader's status byte for it, or null if it never answered properly.\n// A \"damaged frame\" answer (E1) means the loader did nothing, so the same frame is sent again.\nasync function loaderCommand(link, step, cmd, arg, data, timeoutMs, tries, record) {\n  const frame = packFrame(cmd, arg, data);\n  let status = null;\n  for (let i = 1; i <= tries; i++) {\n    const stray = link.takeAll();\n    await link.write(frame);\n    const r = await readLoaderFrame(link, timeoutMs);\n    const answered = r.kind === \"frame\" && r.cmd === cmd;\n    record.push({ step, attempt: i, sentBytes: frame.length, sentStart: hex(frame.subarray(0, 12)),\n                  strayBefore: hex(stray), answer: hex(r.raw), kind: answered ? \"frame\" : (r.kind === \"frame\" ? \"garbage\" : r.kind) });\n    if (verbose) log(step + \" \" + i + \" -> \" + (r.raw.length ? hex(r.raw.subarray(0, 24)) : \"(no answer)\"));\n    status = answered ? r.status : null;\n    if (answered && r.status !== 0xE1) return status;\n    if (i < tries) await link.drain(250);\n  }\n  return status;\n}\n\nfunction refusal(stage, status) {\n  const e = new Error(\"LOADER_REFUSED\");\n  e.detail = { stage, status };\n  log(\"the loader refused at \\\"\" + stage + \"\\\" with code \" + status.toString(16) + \" (\" + (LOADER_ERRORS[status] || \"unknown\") + \")\");\n  return e;\n}\n\n// Tell the loader it is finished; it restarts the radio. Its answer is often cut short by the\n// restart. `sentAt` is when the frame went out: restart times are measured from there.\nasync function finish(link, record) {\n  const sentAt = performance.now();\n  const st = await loaderCommand(link, \"finish\", 0x45, 0, [], TIMING.loaderEnd, 1, record);\n  return { answered: st === 0x06, sentAt };\n}\n\n// Send \"enter update mode\" over and over and wait for the loader to answer. It answers 06\n// only during the moment after a start (so an answer means the radio has just started), or\n// E5 if it is already sitting in update mode. `status` stays null if maxMs pass without an\n// answer. `t` is milliseconds since `since` (normally the moment \"finished\" was sent).\nasync function catchLoader(link, quietMs, maxMs, since) {\n  const frame = packFrame(0x42, 0, []);\n  const t0 = performance.now();\n  if (since === undefined) since = t0;\n  const seen = { status: null, t: null, bytes: 0, beacon: null, sample: \"\" };\n  if (quietMs) await sleep(quietMs);\n  let tail = [];\n  while (performance.now() - t0 < maxMs) {\n    await link.write(frame);\n    const got = await link.read(4096, TIMING.enterEvery);\n    if (!got.length) continue;\n    if (!seen.sample) seen.sample = hex(got.subarray(0, 24));\n    seen.bytes += got.length;\n",
+    "total_lines": 864
+  },
+  "summary": "index.html: lines 481–560 of 864 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 80,
+    "total": 864,
+    "next_offset": 560
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\index.html"
+    }
+  ],
+  "links": []
+}

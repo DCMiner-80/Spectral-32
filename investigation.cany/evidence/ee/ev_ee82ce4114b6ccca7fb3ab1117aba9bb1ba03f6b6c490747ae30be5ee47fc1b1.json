@@ -1,0 +1,72 @@
+{
+  "id": "ev_ee82ce4114b6ccca7fb3ab1117aba9bb1ba03f6b6c490747ae30be5ee47fc1b1",
+  "subject": {
+    "kind": "text",
+    "sha256": "7882fd4210f4987835c9eddaf1ae00c0391ed11cd5968081965f37490228612f",
+    "name": "ARM.ldefs"
+  },
+  "operation": "native_bytes_find",
+  "params": {
+    "encoding": "utf8",
+    "limit": 100,
+    "offset": 0,
+    "path": "C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra\\ghidra_12.2_PUBLIC\\Ghidra\\Processors\\ARM\\data\\languages\\ARM.ldefs",
+    "pattern": null,
+    "text": "ARM:LE:32:v7"
+  },
+  "result": {
+    "file_size": 19966,
+    "limit": 100,
+    "match_cap_reached": false,
+    "matches": [
+      {
+        "bytes": "41524d3a4c453a33323a7637",
+        "file_offset": 4934,
+        "file_offset_hex": "0x1346",
+        "length": 12,
+        "matched": "utf8"
+      }
+    ],
+    "native_container": null,
+    "offset": 0,
+    "path": "C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra\\ghidra_12.2_PUBLIC\\Ghidra\\Processors\\ARM\\data\\languages\\ARM.ldefs",
+    "searched_for": [
+      {
+        "kind": "utf8",
+        "length": 12
+      }
+    ],
+    "total_matches": 1
+  },
+  "summary": "1 match(es) for utf8 in ARM.ldefs; showing 1 from #0.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "file_bytes_only",
+      "message": "The file's bytes are searched as stored: compressed, encrypted or packed regions and data built at run time are not seen, so no match is not proof of absence."
+    },
+    {
+      "code": "no_addresses",
+      "message": "This file is not a readable ELF, PE or Mach-O program, so matches carry file offsets only."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "file_offset",
+      "value": "0x1346"
+    }
+  ],
+  "links": []
+}

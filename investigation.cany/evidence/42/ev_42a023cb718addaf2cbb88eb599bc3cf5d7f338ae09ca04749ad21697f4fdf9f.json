@@ -1,0 +1,3363 @@
+{
+  "id": "ev_42a023cb718addaf2cbb88eb599bc3cf5d7f338ae09ca04749ad21697f4fdf9f",
+  "subject": {
+    "kind": "script",
+    "sha256": "1eb3834006ab081aa04220aca41b09626e73de183f560dc75e2bb16428b41f2f",
+    "name": "index.html"
+  },
+  "operation": "js_app_map",
+  "params": {
+    "include_node_modules": false,
+    "input_path": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\index.html",
+    "limit": 200,
+    "max_nodes": 25000,
+    "offset": 0,
+    "source_paths": []
+  },
+  "result": {
+    "api_operations": [],
+    "app_kind": "web",
+    "bundlers": [],
+    "edges": [
+      {
+        "from": "event:index.html#inline-0#$(bPreset):change",
+        "kind": "handled-by",
+        "to": "fn:index.html#inline-0#$(bPreset).addEventListener(change)@630"
+      },
+      {
+        "from": "event:index.html#inline-0#$(bWide):change",
+        "kind": "handled-by",
+        "to": "fn:index.html#inline-0#bApply@620"
+      },
+      {
+        "from": "event:index.html#inline-0#$(betaOk):change",
+        "kind": "handled-by",
+        "to": "fn:index.html#inline-0#$(betaOk).addEventListener(change)@609"
+      },
+      {
+        "from": "event:index.html#inline-0#$(btnDone):click",
+        "kind": "handled-by",
+        "to": "fn:index.html#inline-0#$(btnDone).addEventListener(click)@607"
+      },
+      {
+        "from": "event:index.html#inline-0#$(btnSave):click",
+        "kind": "handled-by",
+        "to": "fn:index.html#inline-0#$(btnSave).addEventListener(click)@684"
+      },
+      {
+        "from": "event:index.html#inline-0#$(btnSaveBin):click",
+        "kind": "handled-by",
+        "to": "fn:index.html#inline-0#$(btnSaveBin).addEventListener(click)@649"
+      },
+      {
+        "from": "event:index.html#inline-0#$(btnStart):click",
+        "kind": "handled-by",
+        "to": "fn:index.html#inline-0#$(btnStart).addEventListener(click)@659"
+      },
+      {
+        "from": "event:index.html#inline-0#$(csvFile):change",
+        "kind": "handled-by",
+        "to": "fn:index.html#inline-0#$(csvFile).addEventListener(change)@640"
+      },
+      {
+        "from": "fn:index.html#inline-0#$(bPreset).addEventListener(change)@630",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#$@595"
+      },
+      {
+        "from": "fn:index.html#inline-0#$(bPreset).addEventListener(change)@630",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#bApply@620"
+      },
+      {
+        "from": "fn:index.html#inline-0#$(betaOk).addEventListener(change)@609",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#$@595"
+      },
+      {
+        "from": "fn:index.html#inline-0#$(betaOk).addEventListener(change)@609",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#setStatus@597"
+      },
+      {
+        "from": "fn:index.html#inline-0#$(betaOk).addEventListener(change)@609",
+        "kind": "uses",
+        "to": "storage:sessionStorage.removeItem wx-beta-ok"
+      },
+      {
+        "from": "fn:index.html#inline-0#$(betaOk).addEventListener(change)@609",
+        "kind": "uses",
+        "to": "storage:sessionStorage.setItem wx-beta-ok"
+      },
+      {
+        "from": "fn:index.html#inline-0#$(btnDone).addEventListener(click)@607",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#$@595"
+      },
+      {
+        "from": "fn:index.html#inline-0#$(btnSave).addEventListener(click)@684",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#buildResultFile@560"
+      },
+      {
+        "from": "fn:index.html#inline-0#$(btnSaveBin).addEventListener(click)@649",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#note@613"
+      },
+      {
+        "from": "fn:index.html#inline-0#$(btnSaveBin).addEventListener(click)@649",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#programImage@203"
+      },
+      {
+        "from": "fn:index.html#inline-0#$(btnStart).addEventListener(click)@659",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#$@595"
+      },
+      {
+        "from": "fn:index.html#inline-0#$(btnStart).addEventListener(click)@659",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#explain@585"
+      },
+      {
+        "from": "fn:index.html#inline-0#$(btnStart).addEventListener(click)@659",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#log@310"
+      },
+      {
+        "from": "fn:index.html#inline-0#$(btnStart).addEventListener(click)@659",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#run@493"
+      },
+      {
+        "from": "fn:index.html#inline-0#$(btnStart).addEventListener(click)@659",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#setStatus@597"
+      },
+      {
+        "from": "fn:index.html#inline-0#$(csvFile).addEventListener(change)@640",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#$@595"
+      },
+      {
+        "from": "fn:index.html#inline-0#$(csvFile).addEventListener(change)@640",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#buildChannelTable@174"
+      },
+      {
+        "from": "fn:index.html#inline-0#$(csvFile).addEventListener(change)@640",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#note@613"
+      },
+      {
+        "from": "fn:index.html#inline-0#$(csvFile).addEventListener(change)@640",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#setPatch@99"
+      },
+      {
+        "from": "fn:index.html#inline-0#Link._pump@222",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#log@310"
+      },
+      {
+        "from": "fn:index.html#inline-0#Link._pump@222",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#sleep@51"
+      },
+      {
+        "from": "fn:index.html#inline-0#Link.drain@280",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#sleep@51"
+      },
+      {
+        "from": "fn:index.html#inline-0#applyPatches@86",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#findMagic@77"
+      },
+      {
+        "from": "fn:index.html#inline-0#ask@602",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#setStatus@597"
+      },
+      {
+        "from": "fn:index.html#inline-0#bApply@620",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#$@595"
+      },
+      {
+        "from": "fn:index.html#inline-0#bApply@620",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#bCount@619"
+      },
+      {
+        "from": "fn:index.html#inline-0#bApply@620",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#note@613"
+      },
+      {
+        "from": "fn:index.html#inline-0#bApply@620",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#setPatch@99"
+      },
+      {
+        "from": "fn:index.html#inline-0#buildChannelTable@174",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#chirpChan@135"
+      },
+      {
+        "from": "fn:index.html#inline-0#buildChannelTable@174",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#parseCsv@105"
+      },
+      {
+        "from": "fn:index.html#inline-0#catchLoader@385",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#crc16@53"
+      },
+      {
+        "from": "fn:index.html#inline-0#catchLoader@385",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#hex@49"
+      },
+      {
+        "from": "fn:index.html#inline-0#catchLoader@385",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#log@310"
+      },
+      {
+        "from": "fn:index.html#inline-0#catchLoader@385",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#packFrame@318"
+      },
+      {
+        "from": "fn:index.html#inline-0#catchLoader@385",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#sleep@51"
+      },
+      {
+        "from": "fn:index.html#inline-0#chirpChan@135",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#code@144"
+      },
+      {
+        "from": "fn:index.html#inline-0#chirpChan@135",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#toneNo@128"
+      },
+      {
+        "from": "fn:index.html#inline-0#finish@375",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#loaderCommand@348"
+      },
+      {
+        "from": "fn:index.html#inline-0#loaderCommand@348",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#hex@49"
+      },
+      {
+        "from": "fn:index.html#inline-0#loaderCommand@348",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#log@310"
+      },
+      {
+        "from": "fn:index.html#inline-0#loaderCommand@348",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#packFrame@318"
+      },
+      {
+        "from": "fn:index.html#inline-0#loaderCommand@348",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#readLoaderFrame@325"
+      },
+      {
+        "from": "fn:index.html#inline-0#log@310",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#ui.log@307"
+      },
+      {
+        "from": "fn:index.html#inline-0#next@462",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#hex@49"
+      },
+      {
+        "from": "fn:index.html#inline-0#note@613",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#$@595"
+      },
+      {
+        "from": "fn:index.html#inline-0#openLink@419",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#log@310"
+      },
+      {
+        "from": "fn:index.html#inline-0#packFrame@318",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#crc16@53"
+      },
+      {
+        "from": "fn:index.html#inline-0#programImage@203",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#applyPatches@86"
+      },
+      {
+        "from": "fn:index.html#inline-0#programImage@203",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#crc16@53"
+      },
+      {
+        "from": "fn:index.html#inline-0#programImage@203",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#unb64@68"
+      },
+      {
+        "from": "fn:index.html#inline-0#readLoaderFrame@325",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#crc16@53"
+      },
+      {
+        "from": "fn:index.html#inline-0#ready@603",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#$@595"
+      },
+      {
+        "from": "fn:index.html#inline-0#refusal@366",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#log@310"
+      },
+      {
+        "from": "fn:index.html#inline-0#run@493",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#catchLoader@385"
+      },
+      {
+        "from": "fn:index.html#inline-0#run@493",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#describe@483"
+      },
+      {
+        "from": "fn:index.html#inline-0#run@493",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#finish@375"
+      },
+      {
+        "from": "fn:index.html#inline-0#run@493",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#lineReader@460"
+      },
+      {
+        "from": "fn:index.html#inline-0#run@493",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#log@310"
+      },
+      {
+        "from": "fn:index.html#inline-0#run@493",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#next@462"
+      },
+      {
+        "from": "fn:index.html#inline-0#run@493",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#openLink@419"
+      },
+      {
+        "from": "fn:index.html#inline-0#run@493",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#programImage@203"
+      },
+      {
+        "from": "fn:index.html#inline-0#run@493",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#storeImage@430"
+      },
+      {
+        "from": "fn:index.html#inline-0#run@493",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#ui.ask@307"
+      },
+      {
+        "from": "fn:index.html#inline-0#run@493",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#ui.progress@307"
+      },
+      {
+        "from": "fn:index.html#inline-0#run@493",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#ui.ready@307"
+      },
+      {
+        "from": "fn:index.html#inline-0#run@493",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#ui.say@307"
+      },
+      {
+        "from": "fn:index.html#inline-0#say@601",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#setStatus@597"
+      },
+      {
+        "from": "fn:index.html#inline-0#storeImage@430",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#ascii@48"
+      },
+      {
+        "from": "fn:index.html#inline-0#storeImage@430",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#fail@434"
+      },
+      {
+        "from": "fn:index.html#inline-0#storeImage@430",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#loaderCommand@348"
+      },
+      {
+        "from": "fn:index.html#inline-0#storeImage@430",
+        "kind": "calls",
+        "to": "fn:index.html#inline-0#scramble@22"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "listens",
+        "to": "event:index.html#inline-0#$(bPreset):change"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "listens",
+        "to": "event:index.html#inline-0#$(bWide):change"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "listens",
+        "to": "event:index.html#inline-0#$(betaOk):change"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "listens",
+        "to": "event:index.html#inline-0#$(btnDone):click"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "listens",
+        "to": "event:index.html#inline-0#$(btnSave):click"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "listens",
+        "to": "event:index.html#inline-0#$(btnSaveBin):click"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "listens",
+        "to": "event:index.html#inline-0#$(btnStart):click"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "listens",
+        "to": "event:index.html#inline-0#$(csvFile):change"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#$(bPreset).addEventListener(change)@630"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#$(betaOk).addEventListener(change)@609"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#$(btnDone).addEventListener(click)@607"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#$(btnSave).addEventListener(click)@684"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#$(btnSaveBin).addEventListener(click)@649"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#$(btnStart).addEventListener(click)@659"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#$(csvFile).addEventListener(change)@640"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#$@595"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#Link._pump@222"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#Link._wait@246"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#Link._wake@245"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#Link.close@285"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#Link.constructor@214"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#Link.drain@280"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#Link.open@215"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#Link.read@255"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#Link.readUntilIdle@267"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#Link.takeAll@279"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#Link.write@281"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#__setUi@697"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#applyPatches@86"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#ascii@48"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#ask@602"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#ask@697"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#b64@62"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#bApply@620"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#bCount@619"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#buildChannelTable@174"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#buildResultFile@560"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#catchLoader@385"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#chirpChan@135"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#code@144"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#crc16@53"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#describe@483"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#explain@585"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#fail@434"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#fin@249"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#findMagic@77"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#finish@375"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#hex32@50"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#hex@49"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#lineReader@460"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#loaderCommand@348"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#log@310"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#log@599"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#log@697"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#next@462"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#note@613"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#openLink@419"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#packFrame@318"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#parseCsv@105"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#programImage@203"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#progress@600"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#progress@697"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#readLoaderFrame@325"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#ready@603"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#ready@697"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#refusal@366"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#run@493"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#say@601"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#say@697"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#scramble@22"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#setPatch@99"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#setStatus@597"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#sleep@51"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#storeImage@430"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#toneNo@128"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#ui.ask@307"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#ui.log@307"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#ui.progress@307"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#ui.ready@307"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#ui.say@307"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "defines",
+        "to": "fn:index.html#inline-0#unb64@68"
+      },
+      {
+        "from": "module:index.html#inline-0",
+        "kind": "uses",
+        "to": "storage:sessionStorage.getItem wx-beta-ok"
+      }
+    ],
+    "effects": [],
+    "endpoints": [],
+    "entry_points": {
+      "pages": [
+        "index.html"
+      ],
+      "preloads": [],
+      "renderers": [],
+      "workers": []
+    },
+    "exposed": [],
+    "graph_id": "ag_f008904aba2e7997df31c805ab1a498079447090cca0a83e51dc35dfef4ee0c3",
+    "input_format": "file",
+    "ipc": [],
+    "label": "index.html",
+    "limitations": [],
+    "modules": [
+      {
+        "bundle_modules": [],
+        "bundlers": [],
+        "bytes": 200909,
+        "chunk_ids": [],
+        "exports": {
+          "cjs": [
+            "crc16",
+            "run",
+            "storeImage",
+            "scramble",
+            "buildResultFile",
+            "explain",
+            "describe",
+            "result",
+            "TIMING",
+            "PROGRAM",
+            "programImage",
+            "setPatch",
+            "buildChannelTable",
+            "__setUi"
+          ],
+          "cjs_whole": "object",
+          "esm": []
+        },
+        "fingerprint": "e5ab0c30c74581e42b0f0c22adc4b43dcdbe49fe2e5acdede63ff59eff0514ab",
+        "functions": [
+          "scramble",
+          "ascii",
+          "hex",
+          "hex32",
+          "sleep",
+          "crc16",
+          "b64",
+          "unb64",
+          "findMagic",
+          "applyPatches",
+          "setPatch",
+          "parseCsv",
+          "toneNo",
+          "chirpChan",
+          "code",
+          "buildChannelTable",
+          "programImage",
+          "Link.constructor",
+          "Link.open",
+          "Link._pump",
+          "Link._wake",
+          "Link._wait",
+          "fin",
+          "Link.read",
+          "Link.readUntilIdle",
+          "Link.takeAll",
+          "Link.drain",
+          "Link.write",
+          "Link.close",
+          "ui.log",
+          "ui.progress",
+          "ui.say",
+          "ui.ask",
+          "ui.ready",
+          "log",
+          "packFrame",
+          "readLoaderFrame",
+          "loaderCommand",
+          "refusal",
+          "finish",
+          "catchLoader",
+          "openLink",
+          "storeImage",
+          "fail",
+          "lineReader",
+          "next",
+          "describe",
+          "run",
+          "buildResultFile",
+          "explain",
+          "$",
+          "setStatus",
+          "log",
+          "progress",
+          "say",
+          "ask",
+          "ready",
+          "$(btnDone).addEventListener(click)",
+          "$(betaOk).addEventListener(change)",
+          "note",
+          "bCount",
+          "bApply",
+          "$(bPreset).addEventListener(change)",
+          "$(csvFile).addEventListener(change)",
+          "$(btnSaveBin).addEventListener(click)",
+          "$(btnStart).addEventListener(click)",
+          "$(btnSave).addEventListener(click)",
+          "__setUi",
+          "log",
+          "progress",
+          "say",
+          "ask",
+          "ready"
+        ],
+        "imports": [],
+        "kind": "script",
+        "parse_mode": "parsed",
+        "path": "index.html#inline-0",
+        "role": "page",
+        "sha256": "d96aa9078809cbb992da3fb96112f51f4d27aeb487092c519993e0798e35bb8d",
+        "strings": [
+          "use strict",
+          "70d8f96955522fc78226e72eff444682b2d0d9102a1599a7993815beb809cc5f",
+          "0",
+          " ",
+          "0x",
+          "IMAGE_BAD",
+          "RPTB",
+          "\"",
+          ",",
+          "\n",
+          "\r",
+          "?",
+          "row ",
+          " (",
+          ")",
+          ": left out, outside 100-600 MHz",
+          "+",
+          "-",
+          "split",
+          "Tone",
+          "T",
+          "TSQL",
+          "DTCS",
+          "D",
+          "Cross",
+          "->",
+          ": a tone that is not a standard CTCSS tone was left out",
+          ": one DCS code per channel here: D",
+          " both ways",
+          "S",
+          "off",
+          "FM",
+          "No channels found in that file.",
+          "; ",
+          "WX ",
+          ".",
+          "ISS VOICE",
+          "ISS APRS",
+          "ISS RPT DN",
+          "SO-50 DN",
+          "Too many channels for the flasher: ",
+          ". It fits ",
+          " of your own (plus 10 built in). Flash without a list, then send the full list (up to 990) from wavexradio.com/channels with Send to radio.",
+          "none",
+          "line glitch (",
+          "); carrying on",
+          "uv32-fw",
+          "undefined",
+          "  ",
+          "damaged or wrong-sized frame",
+          "block out of order",
+          "storing the block failed",
+          "command not accepted now",
+          "garbage",
+          "timeout",
+          "frame",
+          " -> ",
+          "(no answer)",
+          "LOADER_REFUSED",
+          "the loader refused at \"",
+          "\" with code ",
+          "unknown",
+          "finish",
+          "loader answered \"enter update mode\" with ",
+          " after ",
+          " ms",
+          "no answer from the loader in ",
+          " s",
+          " other bytes heard)",
+          "could not open the port: ",
+          "OPEN_FAILED",
+          "port open at ",
+          " baud",
+          "greeting",
+          "BOOTLOADER",
+          "LOADER_SILENT",
+          "count",
+          "LOADER_STOPPED",
+          "block ",
+          " of ",
+          "block",
+          "WRITE_FAILED",
+          "#",
+          "1",
+          "TRANSMITTING on ",
+          " MHz",
+          "2",
+          "FM broadcast ",
+          " MHz, signal ",
+          ", receiving",
+          ", quiet",
+          ", squelch ",
+          "Looking for the radio…",
+          "Turn the radio off, wait two seconds, then turn it on normally (no buttons). Then just wait.",
+          "NOT_FOUND",
+          "Radio found. Loading the firmware…",
+          "Loaded. Waiting for the radio to get ready…",
+          "radio: ",
+          "STOPPED_EARLY",
+          "SILENT",
+          "NOT_STARTED",
+          "Loaded and running. Click Done, then unplug the cable from the radio to hear it.",
+          "Running: ",
+          ". Click Done, then unplug the cable to hear it.",
+          "Nothing heard from the radio for a while. Check it is still on and the cable is in. Click Done to stop.",
+          "CAPTURED",
+          "port closed",
+          "This copy of the page is damaged, so nothing was sent to the radio. Download the page again.",
+          "The port is busy or unplugged. Close CHIRP and anything else using the cable, then try again.",
+          "The radio didn't answer. Check the cable is pushed in all the way, then click Start and turn the radio off and on when asked.",
+          "Lost the radio while loading. Make sure it is on and the cable is seated, then click Start again.",
+          "The radio's loader refused the program. Open an issue on the GitHub page.",
+          "The radio could not store the program. Click Start again; if it happens twice, open an issue on the GitHub page.",
+          "ok",
+          "Done: WaveX is on your radio. Unplug the cable to hear it.",
+          "bad",
+          "The program started but stopped reporting partway. Look at the radio's screen anyway, then open an issue on the GitHub page with what you see.",
+          "The program was stored, but the radio reported nothing. Look at the radio's screen anyway, then open an issue on the GitHub page with what you see.",
+          "The program was stored, but the radio did not start it. Nothing is harmed. Open an issue on the GitHub page.",
+          "NotFoundError",
+          "No port was picked. Click the button again and choose the CH340 port.",
+          "NetworkError",
+          "The cable connection was lost. Reseat the plug at both ends and click Start again.",
+          "Something went wrong: ",
+          ". Open an issue on the GitHub page.",
+          "log",
+          "prog",
+          "stStart",
+          "status ",
+          "ask",
+          "btnDone",
+          "serial",
+          "unsupported",
+          "btnStart",
+          "click",
+          "betaOk",
+          "wx-beta-ok",
+          "change",
+          "bWide",
+          "WXCF",
+          "stBuild",
+          " apps on the app screen, plus the dock (RADIO, TEXT, GPS, SETUP). ",
+          "Transmit: locked off.",
+          "Transmit: factory range (136-174, 220-260, 400-520 MHz).",
+          "Transmit: ham bands and GMRS.",
+          "good",
+          "bPreset",
+          "preset",
+          "hide",
+          "custom",
+          "option[value=custom]",
+          "lock",
+          "wide",
+          "wideBox",
+          "csvFile",
+          "CHTB",
+          "stCsv",
+          " of your channels from ",
+          " (plus the 10 built-in weather and satellite ones) will be loaded.",
+          " Note: ",
+          "; and ",
+          " more.",
+          " If the radio has a list sent from the website (Send to radio), it keeps using that one instead.",
+          "btnSaveBin",
+          "a",
+          "application/octet-stream",
+          "wavex-uv32-9.0-with-my-choices.bin",
+          "stBin",
+          "Saved wavex-uv32-9.0-with-my-choices.bin to your Downloads folder. In the Bluetooth app: Update, Choose firmware file, pick that file.",
+          "Could not make the file: ",
+          "ackOneWay",
+          "First tick the box near the top of this page: there is no way back to the original firmware.",
+          "Tick the red box first: WaveX is still being worked on and has bugs.",
+          "betaBox",
+          "nudge",
+          "center",
+          "smooth",
+          "value",
+          "Starting…",
+          "error: ",
+          "btnSave",
+          "application/json",
+          "uv32-fw.json"
+        ]
+      },
+      {
+        "bundle_modules": [],
+        "bundlers": [],
+        "bytes": 224121,
+        "chunk_ids": [],
+        "exports": {
+          "cjs": [],
+          "esm": []
+        },
+        "functions": [],
+        "imports": [],
+        "kind": "html",
+        "path": "index.html",
+        "role": "page",
+        "sha256": "1eb3834006ab081aa04220aca41b09626e73de183f560dc75e2bb16428b41f2f",
+        "strings": []
+      }
+    ],
+    "modules_total": 2,
+    "native_modules": [],
+    "nodes": [
+      {
+        "id": "module:index.html#inline-0",
+        "kind": "module",
+        "label": "index.html#inline-0",
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "module:index.html",
+        "kind": "html",
+        "label": "index.html",
+        "module": "index.html",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [],
+          "end": 1578,
+          "end_line": 31,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "block",
+            "k",
+            "n"
+          ],
+          "parent": null,
+          "start": 1243,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#scramble@22",
+        "kind": "function",
+        "label": "scramble",
+        "line": 22,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "Uint8Array.from"
+          ],
+          "end": 165983,
+          "end_line": 48,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "s"
+          ],
+          "parent": null,
+          "start": 165913,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#ascii@48",
+        "kind": "function",
+        "label": "ascii",
+        "line": 48,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "Array.from().join",
+            "Array.from"
+          ],
+          "end": 166081,
+          "end_line": 49,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "bytes"
+          ],
+          "parent": null,
+          "start": 165984,
+          "strings": [
+            " "
+          ]
+        },
+        "id": "fn:index.html#inline-0#hex@49",
+        "kind": "function",
+        "label": "hex",
+        "line": 49,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [],
+          "end": 166158,
+          "end_line": 50,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "v"
+          ],
+          "parent": null,
+          "start": 166082,
+          "strings": [
+            "0x",
+            "0"
+          ]
+        },
+        "id": "fn:index.html#inline-0#hex32@50",
+        "kind": "function",
+        "label": "hex32",
+        "line": 50,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "new Promise"
+          ],
+          "end": 166225,
+          "end_line": 51,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "ms"
+          ],
+          "parent": null,
+          "start": 166159,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#sleep@51",
+        "kind": "function",
+        "label": "sleep",
+        "line": 51,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [],
+          "end": 166440,
+          "end_line": 60,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "bytes"
+          ],
+          "parent": null,
+          "start": 166227,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#crc16@53",
+        "kind": "function",
+        "label": "crc16",
+        "line": 53,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "String.fromCharCode.apply",
+            "bytes.subarray",
+            "btoa"
+          ],
+          "end": 166615,
+          "end_line": 66,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "bytes"
+          ],
+          "parent": null,
+          "start": 166442,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#b64@62",
+        "kind": "function",
+        "label": "b64",
+        "line": 62,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "Uint8Array.from",
+            "atob"
+          ],
+          "end": 166693,
+          "end_line": 68,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "s"
+          ],
+          "parent": null,
+          "start": 166617,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#unb64@68",
+        "kind": "function",
+        "label": "unb64",
+        "line": 68,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "magic.charCodeAt"
+          ],
+          "end": 167700,
+          "end_line": 85,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "img",
+            "magic"
+          ],
+          "parent": null,
+          "start": 167343,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#findMagic@77",
+        "kind": "function",
+        "label": "findMagic",
+        "line": 77,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "findMagic",
+            "new Error",
+            "b.slice",
+            "new DataView",
+            "img.set"
+          ],
+          "end": 168195,
+          "end_line": 98,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "img"
+          ],
+          "parent": null,
+          "start": 167701,
+          "strings": [
+            "IMAGE_BAD",
+            "RPTB"
+          ]
+        },
+        "id": "fn:index.html#inline-0#applyPatches@86",
+        "kind": "function",
+        "label": "applyPatches",
+        "line": 86,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "PATCHES.findIndex",
+            "PATCHES.splice",
+            "PATCHES.push"
+          ],
+          "end": 168367,
+          "end_line": 103,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "magic",
+            "bytes"
+          ],
+          "parent": null,
+          "start": 168196,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#setPatch@99",
+        "kind": "function",
+        "label": "setPatch",
+        "line": 99,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "row.push",
+            "rows.push",
+            "rows.slice().map",
+            "rows.slice"
+          ],
+          "end": 169154,
+          "end_line": 119,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "text"
+          ],
+          "parent": null,
+          "start": 168369,
+          "strings": [
+            "\"",
+            ",",
+            "\n",
+            "\r"
+          ]
+        },
+        "id": "fn:index.html#inline-0#parseCsv@105",
+        "kind": "function",
+        "label": "parseCsv",
+        "line": 105,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "Math.round",
+            "parseFloat",
+            "isFinite",
+            "STD_TONES.forEach"
+          ],
+          "end": 170104,
+          "end_line": 134,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "hz"
+          ],
+          "parent": null,
+          "start": 169777,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#toneNo@128",
+        "kind": "function",
+        "label": "toneNo",
+        "line": 128,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "parseFloat",
+            "String().replace().replace().slice",
+            "String().replace().replace",
+            "String().replace",
+            "String",
+            "isFinite",
+            "warn.push",
+            "Math.round",
+            "toneNo",
+            "code",
+            "cross.split",
+            "txD.toString().padStart",
+            "txD.toString",
+            "String().toLowerCase",
+            "pw.replace",
+            "parseInt"
+          ],
+          "end": 173156,
+          "end_line": 171,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "r",
+            "warn"
+          ],
+          "parent": null,
+          "start": 170105,
+          "strings": [
+            ",",
+            "?",
+            "row ",
+            " (",
+            ")",
+            ": left out, outside 100-600 MHz",
+            "+",
+            "-",
+            "split",
+            "Tone",
+            "T",
+            "TSQL",
+            "DTCS",
+            "D",
+            "Cross",
+            "->",
+            ": a tone that is not a standard CTCSS tone was left out",
+            ": one DCS code per channel here: D",
+            "0",
+            " both ways",
+            "S",
+            "off",
+            "FM"
+          ]
+        },
+        "id": "fn:index.html#inline-0#chirpChan@135",
+        "kind": "function",
+        "label": "chirpChan",
+        "line": 135,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "parseInt",
+            "isFinite"
+          ],
+          "end": 171005,
+          "end_line": 144,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "v"
+          ],
+          "parent": "chirpChan",
+          "start": 170923,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#code@144",
+        "kind": "function",
+        "label": "code",
+        "line": 144,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "parseCsv",
+            "chirpChan",
+            "chans.push",
+            "new Error",
+            "warn.slice().join",
+            "warn.slice",
+            "Math.max",
+            "chans.map",
+            "Math.floor",
+            "String().padStart",
+            "String",
+            "new Uint8Array",
+            "new DataView",
+            "out.set",
+            "dv.setUint32",
+            "chans.forEach"
+          ],
+          "end": 175053,
+          "end_line": 200,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "csvText"
+          ],
+          "parent": null,
+          "start": 173245,
+          "strings": [
+            "No channels found in that file.",
+            " ",
+            "; ",
+            "WX ",
+            ".",
+            "0",
+            "ISS VOICE",
+            "ISS APRS",
+            "ISS RPT DN",
+            "SO-50 DN",
+            "Too many channels for the flasher: ",
+            ". It fits ",
+            " of your own (plus 10 built in). Flash without a list, then send the full list (up to 990) from wavexradio.com/channels with Send to radio."
+          ]
+        },
+        "id": "fn:index.html#inline-0#buildChannelTable@174",
+        "kind": "function",
+        "label": "buildChannelTable",
+        "line": 174,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "unb64",
+            "new Error",
+            "crc16",
+            "new DataView",
+            "dv.getUint32",
+            "applyPatches"
+          ],
+          "end": 175584,
+          "end_line": 211,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 175056,
+          "strings": [
+            "IMAGE_BAD"
+          ]
+        },
+        "id": "fn:index.html#inline-0#programImage@203",
+        "kind": "function",
+        "label": "programImage",
+        "line": 203,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [],
+          "end": 175733,
+          "end_line": 214,
+          "exported": false,
+          "kind": "expression",
+          "params": [
+            "port"
+          ],
+          "parent": null,
+          "start": 175612,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#Link.constructor@214",
+        "kind": "function",
+        "label": "Link.constructor",
+        "line": 214,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "this.port.open",
+            "this.port.setSignals",
+            "this.port.readable.getReader",
+            "this.port.writable.getWriter",
+            "this._pump"
+          ],
+          "end": 176152,
+          "end_line": 221,
+          "exported": false,
+          "kind": "expression",
+          "params": [
+            "baud"
+          ],
+          "parent": null,
+          "start": 175746,
+          "strings": [
+            "none"
+          ]
+        },
+        "id": "fn:index.html#inline-0#Link.open@215",
+        "kind": "function",
+        "label": "Link.open",
+        "line": 215,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "this.reader.read",
+            "this._wake",
+            "this.buf.push",
+            "log",
+            "this.reader.releaseLock",
+            "sleep",
+            "this.port.readable.getReader"
+          ],
+          "end": 177237,
+          "end_line": 244,
+          "exported": false,
+          "kind": "expression",
+          "params": [],
+          "parent": null,
+          "start": 176166,
+          "strings": [
+            "line glitch (",
+            "); carrying on"
+          ]
+        },
+        "id": "fn:index.html#inline-0#Link._pump@222",
+        "kind": "function",
+        "label": "Link._pump",
+        "line": 222,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "f"
+          ],
+          "end": 177318,
+          "end_line": 245,
+          "exported": false,
+          "kind": "expression",
+          "params": [],
+          "parent": null,
+          "start": 177245,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#Link._wake@245",
+        "kind": "function",
+        "label": "Link._wake",
+        "line": 245,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "new Promise"
+          ],
+          "end": 177548,
+          "end_line": 253,
+          "exported": false,
+          "kind": "expression",
+          "params": [
+            "ms"
+          ],
+          "parent": null,
+          "start": 177326,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#Link._wait@246",
+        "kind": "function",
+        "label": "Link._wait",
+        "line": 246,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "clearTimeout",
+            "res"
+          ],
+          "end": 177468,
+          "end_line": 249,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": "<anonymous@247>",
+          "start": 177407,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#fin@249",
+        "kind": "function",
+        "label": "fin",
+        "line": 249,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "performance.now",
+            "this._wait",
+            "Uint8Array.from",
+            "this.buf.splice",
+            "Math.min"
+          ],
+          "end": 177991,
+          "end_line": 265,
+          "exported": false,
+          "kind": "expression",
+          "params": [
+            "n",
+            "timeoutMs"
+          ],
+          "parent": null,
+          "start": 177624,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#Link.read@255",
+        "kind": "function",
+        "label": "Link.read",
+        "line": 255,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "this.read",
+            "Array.from",
+            "out.push",
+            "this.buf.splice",
+            "Math.min",
+            "Uint8Array.from"
+          ],
+          "end": 178526,
+          "end_line": 278,
+          "exported": false,
+          "kind": "expression",
+          "params": [
+            "firstMs",
+            "idleMs",
+            "maxBytes"
+          ],
+          "parent": null,
+          "start": 178107,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#Link.readUntilIdle@267",
+        "kind": "function",
+        "label": "Link.readUntilIdle",
+        "line": 267,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "Uint8Array.from",
+            "this.buf.splice"
+          ],
+          "end": 178586,
+          "end_line": 279,
+          "exported": false,
+          "kind": "expression",
+          "params": [],
+          "parent": null,
+          "start": 178536,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#Link.takeAll@279",
+        "kind": "function",
+        "label": "Link.takeAll",
+        "line": 279,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "sleep",
+            "this.takeAll"
+          ],
+          "end": 178648,
+          "end_line": 280,
+          "exported": false,
+          "kind": "expression",
+          "params": [
+            "ms"
+          ],
+          "parent": null,
+          "start": 178600,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#Link.drain@280",
+        "kind": "function",
+        "label": "Link.drain",
+        "line": 280,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "this.writer.write",
+            "Uint8Array.from"
+          ],
+          "end": 178800,
+          "end_line": 284,
+          "exported": false,
+          "kind": "expression",
+          "params": [
+            "bytes"
+          ],
+          "parent": null,
+          "start": 178662,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#Link.write@281",
+        "kind": "function",
+        "label": "Link.write",
+        "line": 281,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "this.reader.cancel",
+            "this.reader.releaseLock",
+            "this.writer.releaseLock",
+            "this.port.close"
+          ],
+          "end": 179095,
+          "end_line": 292,
+          "exported": false,
+          "kind": "expression",
+          "params": [],
+          "parent": null,
+          "start": 178814,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#Link.close@285",
+        "kind": "function",
+        "label": "Link.close",
+        "line": 285,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [],
+          "end": 179789,
+          "end_line": 307,
+          "exported": false,
+          "kind": "expression",
+          "params": [],
+          "parent": null,
+          "start": 179784,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#ui.log@307",
+        "kind": "function",
+        "label": "ui.log",
+        "line": 307,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [],
+          "end": 179804,
+          "end_line": 307,
+          "exported": false,
+          "kind": "expression",
+          "params": [],
+          "parent": null,
+          "start": 179799,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#ui.progress@307",
+        "kind": "function",
+        "label": "ui.progress",
+        "line": 307,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [],
+          "end": 179814,
+          "end_line": 307,
+          "exported": false,
+          "kind": "expression",
+          "params": [],
+          "parent": null,
+          "start": 179809,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#ui.say@307",
+        "kind": "function",
+        "label": "ui.say",
+        "line": 307,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [],
+          "end": 179824,
+          "end_line": 307,
+          "exported": false,
+          "kind": "expression",
+          "params": [],
+          "parent": null,
+          "start": 179819,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#ui.ask@307",
+        "kind": "function",
+        "label": "ui.ask",
+        "line": 307,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [],
+          "end": 179836,
+          "end_line": 307,
+          "exported": false,
+          "kind": "expression",
+          "params": [],
+          "parent": null,
+          "start": 179831,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#ui.ready@307",
+        "kind": "function",
+        "label": "ui.ready",
+        "line": 307,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "new Date",
+            "result.log.push",
+            "ui.log"
+          ],
+          "end": 179991,
+          "end_line": 314,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "msg"
+          ],
+          "parent": null,
+          "start": 179861,
+          "strings": [
+            "  "
+          ]
+        },
+        "id": "fn:index.html#inline-0#log@310",
+        "kind": "function",
+        "label": "log",
+        "line": 310,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "Uint8Array.from",
+            "crc16"
+          ],
+          "end": 180390,
+          "end_line": 322,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "cmd",
+            "arg",
+            "data"
+          ],
+          "parent": null,
+          "start": 180154,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#packFrame@318",
+        "kind": "function",
+        "label": "packFrame",
+        "line": 318,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "performance.now",
+            "Uint8Array.from",
+            "link.read",
+            "seen.push",
+            "Math.max",
+            "raw.subarray",
+            "crc16",
+            "f.subarray"
+          ],
+          "end": 181333,
+          "end_line": 344,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "link",
+            "timeoutMs"
+          ],
+          "parent": null,
+          "start": 180475,
+          "strings": [
+            "garbage",
+            "timeout",
+            "frame"
+          ]
+        },
+        "id": "fn:index.html#inline-0#readLoaderFrame@325",
+        "kind": "function",
+        "label": "readLoaderFrame",
+        "line": 325,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "packFrame",
+            "link.takeAll",
+            "link.write",
+            "readLoaderFrame",
+            "record.push",
+            "hex",
+            "frame.subarray",
+            "log",
+            "r.raw.subarray",
+            "link.drain"
+          ],
+          "end": 182399,
+          "end_line": 364,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "link",
+            "step",
+            "cmd",
+            "arg",
+            "data",
+            "timeoutMs",
+            "tries",
+            "record"
+          ],
+          "parent": null,
+          "start": 181534,
+          "strings": [
+            "frame",
+            "garbage",
+            " ",
+            " -> ",
+            "(no answer)"
+          ]
+        },
+        "id": "fn:index.html#inline-0#loaderCommand@348",
+        "kind": "function",
+        "label": "loaderCommand",
+        "line": 348,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "new Error",
+            "log",
+            "status.toString"
+          ],
+          "end": 182656,
+          "end_line": 371,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "stage",
+            "status"
+          ],
+          "parent": null,
+          "start": 182401,
+          "strings": [
+            "LOADER_REFUSED",
+            "the loader refused at \"",
+            "\" with code ",
+            " (",
+            "unknown",
+            ")"
+          ]
+        },
+        "id": "fn:index.html#inline-0#refusal@366",
+        "kind": "function",
+        "label": "refusal",
+        "line": 366,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "performance.now",
+            "loaderCommand"
+          ],
+          "end": 183052,
+          "end_line": 379,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "link",
+            "record"
+          ],
+          "parent": null,
+          "start": 182841,
+          "strings": [
+            "finish"
+          ]
+        },
+        "id": "fn:index.html#inline-0#finish@375",
+        "kind": "function",
+        "label": "finish",
+        "line": 375,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "packFrame",
+            "performance.now",
+            "sleep",
+            "link.write",
+            "link.read",
+            "hex",
+            "got.subarray",
+            "tail.push",
+            "crc16",
+            "tail.slice",
+            "Math.round",
+            "log",
+            "seen.status.toString",
+            "link.drain"
+          ],
+          "end": 184833,
+          "end_line": 414,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "link",
+            "quietMs",
+            "maxMs",
+            "since"
+          ],
+          "parent": null,
+          "start": 183417,
+          "strings": [
+            "loader answered \"enter update mode\" with ",
+            " after ",
+            " ms",
+            "no answer from the loader in ",
+            " s",
+            " (",
+            " other bytes heard)"
+          ]
+        },
+        "id": "fn:index.html#inline-0#catchLoader@385",
+        "kind": "function",
+        "label": "catchLoader",
+        "line": 385,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "new Link",
+            "link.open",
+            "log",
+            "String",
+            "new Error"
+          ],
+          "end": 185293,
+          "end_line": 425,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "port"
+          ],
+          "parent": null,
+          "start": 185028,
+          "strings": [
+            "could not open the port: ",
+            "OPEN_FAILED",
+            "port open at ",
+            " baud"
+          ]
+        },
+        "id": "fn:index.html#inline-0#openLink@419",
+        "kind": "function",
+        "label": "openLink",
+        "line": 419,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "Math.ceil",
+            "new Error",
+            "loaderCommand",
+            "ascii",
+            "fail",
+            "new Uint8Array",
+            "block.set",
+            "img.subarray",
+            "Math.min",
+            "scramble",
+            "link.drain",
+            "tick"
+          ],
+          "end": 187155,
+          "end_line": 456,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "link",
+            "img",
+            "tick"
+          ],
+          "parent": null,
+          "start": 185475,
+          "strings": [
+            "IMAGE_BAD",
+            "greeting",
+            "BOOTLOADER",
+            "LOADER_SILENT",
+            "LOADER_REFUSED",
+            "count",
+            "LOADER_STOPPED",
+            "block ",
+            " of ",
+            "block",
+            "WRITE_FAILED"
+          ]
+        },
+        "id": "fn:index.html#inline-0#storeImage@430",
+        "kind": "function",
+        "label": "storeImage",
+        "line": 430,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "result.failures.push",
+            "new Error"
+          ],
+          "end": 185785,
+          "end_line": 434,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "code",
+            "detail"
+          ],
+          "parent": "storeImage",
+          "start": 185655,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#fail@434",
+        "kind": "function",
+        "label": "fail",
+        "line": 434,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [],
+          "end": 188085,
+          "end_line": 481,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "link"
+          ],
+          "parent": null,
+          "start": 187320,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#lineReader@460",
+        "kind": "function",
+        "label": "lineReader",
+        "line": 460,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "link.read",
+            "hex",
+            "got.subarray",
+            "Array.from().join",
+            "Array.from",
+            "text.indexOf",
+            "text.slice",
+            "line.lastIndexOf",
+            "line.slice().trim",
+            "line.slice",
+            "out.push"
+          ],
+          "end": 188082,
+          "end_line": 480,
+          "exported": false,
+          "kind": "expression",
+          "params": [
+            "ms"
+          ],
+          "parent": "lineReader",
+          "start": 187374,
+          "strings": [
+            "\n",
+            "#"
+          ]
+        },
+        "id": "fn:index.html#inline-0#next@462",
+        "kind": "function",
+        "label": "next",
+        "line": 462,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "parseInt"
+          ],
+          "end": 188570,
+          "end_line": 490,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "said"
+          ],
+          "parent": null,
+          "start": 188087,
+          "strings": [
+            "1",
+            "TRANSMITTING on ",
+            " MHz",
+            "2",
+            "FM broadcast ",
+            " MHz, signal ",
+            ", receiving",
+            ", quiet",
+            ", squelch "
+          ]
+        },
+        "id": "fn:index.html#inline-0#describe@483",
+        "kind": "function",
+        "label": "describe",
+        "line": 483,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "programImage",
+            "openLink",
+            "ui.say",
+            "catchLoader",
+            "ui.ask",
+            "new Error",
+            "Math.ceil",
+            "storeImage",
+            "finish",
+            "lineReader",
+            "performance.now",
+            "next",
+            "result.lines.push",
+            "log",
+            "ui.progress",
+            "ui.ready",
+            "result.events.push",
+            "Math.round",
+            "describe",
+            "link.close"
+          ],
+          "end": 191776,
+          "end_line": 558,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "port",
+            "control"
+          ],
+          "parent": null,
+          "start": 188630,
+          "strings": [
+            "Looking for the radio…",
+            "Turn the radio off, wait two seconds, then turn it on normally (no buttons). Then just wait.",
+            "NOT_FOUND",
+            "Radio found. Loading the firmware…",
+            "Loaded. Waiting for the radio to get ready…",
+            "radio: ",
+            "STOPPED_EARLY",
+            "SILENT",
+            "NOT_STARTED",
+            "Loaded and running. Click Done, then unplug the cable from the radio to hear it.",
+            "Running: ",
+            ". Click Done, then unplug the cable to hear it.",
+            "Nothing heard from the radio for a while. Check it is still on and the cable is in. Click Done to stop.",
+            "CAPTURED",
+            "port closed"
+          ]
+        },
+        "id": "fn:index.html#inline-0#run@493",
+        "kind": "function",
+        "label": "run",
+        "line": 493,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "Object.assign",
+            "new Date",
+            "JSON.stringify"
+          ],
+          "end": 191919,
+          "end_line": 564,
+          "exported": false,
+          "kind": "declaration",
+          "params": [],
+          "parent": null,
+          "start": 191778,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#buildResultFile@560",
+        "kind": "function",
+        "label": "buildResultFile",
+        "line": 560,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "String"
+          ],
+          "end": 194020,
+          "end_line": 592,
+          "exported": false,
+          "kind": "declaration",
+          "params": [
+            "e"
+          ],
+          "parent": null,
+          "start": 193524,
+          "strings": [
+            "NotFoundError",
+            "No port was picked. Click the button again and choose the CH340 port.",
+            "NetworkError",
+            "The cable connection was lost. Reseat the plug at both ends and click Start again.",
+            "Something went wrong: ",
+            ". Open an issue on the GitHub page."
+          ]
+        },
+        "id": "fn:index.html#inline-0#explain@585",
+        "kind": "function",
+        "label": "explain",
+        "line": 585,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "document.getElementById"
+          ],
+          "end": 194106,
+          "end_line": 595,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "id"
+          ],
+          "parent": null,
+          "start": 194073,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#$@595",
+        "kind": "function",
+        "label": "$",
+        "line": 595,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [],
+          "end": 194272,
+          "end_line": 597,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "text",
+            "cls"
+          ],
+          "parent": null,
+          "start": 194191,
+          "strings": [
+            "status "
+          ]
+        },
+        "id": "fn:index.html#inline-0#setStatus@597",
+        "kind": "function",
+        "label": "setStatus",
+        "line": 597,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [],
+          "end": 194372,
+          "end_line": 599,
+          "exported": false,
+          "kind": "expression",
+          "params": [
+            "line"
+          ],
+          "parent": null,
+          "start": 194290,
+          "strings": [
+            "\n"
+          ]
+        },
+        "id": "fn:index.html#inline-0#log@599",
+        "kind": "function",
+        "label": "log",
+        "line": 599,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [],
+          "end": 194440,
+          "end_line": 600,
+          "exported": false,
+          "kind": "expression",
+          "params": [
+            "done",
+            "total"
+          ],
+          "parent": null,
+          "start": 194386,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#progress@600",
+        "kind": "function",
+        "label": "progress",
+        "line": 600,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "setStatus"
+          ],
+          "end": 194476,
+          "end_line": 601,
+          "exported": false,
+          "kind": "expression",
+          "params": [
+            "text"
+          ],
+          "parent": null,
+          "start": 194449,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#say@601",
+        "kind": "function",
+        "label": "say",
+        "line": 601,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "setStatus"
+          ],
+          "end": 194519,
+          "end_line": 602,
+          "exported": false,
+          "kind": "expression",
+          "params": [
+            "text"
+          ],
+          "parent": null,
+          "start": 194485,
+          "strings": [
+            "ask"
+          ]
+        },
+        "id": "fn:index.html#inline-0#ask@602",
+        "kind": "function",
+        "label": "ask",
+        "line": 602,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$"
+          ],
+          "end": 194567,
+          "end_line": 603,
+          "exported": false,
+          "kind": "expression",
+          "params": [],
+          "parent": null,
+          "start": 194530,
+          "strings": [
+            "btnDone"
+          ]
+        },
+        "id": "fn:index.html#inline-0#ready@603",
+        "kind": "function",
+        "label": "ready",
+        "line": 603,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$"
+          ],
+          "end": 194809,
+          "end_line": 607,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 194749,
+          "strings": [
+            "btnDone"
+          ]
+        },
+        "id": "fn:index.html#inline-0#$(btnDone).addEventListener(click)@607",
+        "kind": "function",
+        "label": "$(btnDone).addEventListener(click)",
+        "line": 607,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$",
+            "sessionStorage.setItem",
+            "sessionStorage.removeItem",
+            "setStatus"
+          ],
+          "end": 195172,
+          "end_line": 609,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 194944,
+          "strings": [
+            "betaOk",
+            "wx-beta-ok",
+            "1",
+            "stStart"
+          ]
+        },
+        "id": "fn:index.html#inline-0#$(betaOk).addEventListener(change)@609",
+        "kind": "function",
+        "label": "$(betaOk).addEventListener(change)",
+        "line": 609,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$"
+          ],
+          "end": 195372,
+          "end_line": 613,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "id",
+            "text",
+            "cls"
+          ],
+          "parent": null,
+          "start": 195281,
+          "strings": [
+            "status "
+          ]
+        },
+        "id": "fn:index.html#inline-0#note@613",
+        "kind": "function",
+        "label": "note",
+        "line": 613,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [],
+          "end": 195945,
+          "end_line": 619,
+          "exported": false,
+          "kind": "arrow",
+          "params": [
+            "h"
+          ],
+          "parent": null,
+          "start": 195816,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#bCount@619",
+        "kind": "function",
+        "label": "bCount",
+        "line": 619,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$",
+            "new Uint8Array",
+            "new DataView",
+            "b.set",
+            "dv.setUint32",
+            "setPatch",
+            "note",
+            "bCount"
+          ],
+          "end": 196613,
+          "end_line": 629,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 195964,
+          "strings": [
+            "bWide",
+            "WXCF",
+            "stBuild",
+            " apps on the app screen, plus the dock (RADIO, TEXT, GPS, SETUP). ",
+            "Transmit: locked off.",
+            "Transmit: factory range (136-174, 220-260, 400-520 MHz).",
+            "Transmit: ham bands and GMRS.",
+            "bad",
+            "good"
+          ]
+        },
+        "id": "fn:index.html#inline-0#bApply@620",
+        "kind": "function",
+        "label": "bApply",
+        "line": 620,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$",
+            "bApply"
+          ],
+          "end": 196793,
+          "end_line": 630,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 196657,
+          "strings": [
+            "bPreset",
+            "bWide"
+          ]
+        },
+        "id": "fn:index.html#inline-0#$(bPreset).addEventListener(change)@630",
+        "kind": "function",
+        "label": "$(bPreset).addEventListener(change)",
+        "line": 630,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$",
+            "setPatch",
+            "note",
+            "buildChannelTable",
+            "f.text",
+            "t.warn.slice().join",
+            "t.warn.slice",
+            "String"
+          ],
+          "end": 198234,
+          "end_line": 648,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 197516,
+          "strings": [
+            "csvFile",
+            "CHTB",
+            "stCsv",
+            " of your channels from ",
+            " (plus the 10 built-in weather and satellite ones) will be loaded.",
+            " Note: ",
+            "; ",
+            "; and ",
+            " more.",
+            ".",
+            " If the radio has a list sent from the website (Send to radio), it keeps using that one instead.",
+            "good",
+            "bad"
+          ]
+        },
+        "id": "fn:index.html#inline-0#$(csvFile).addEventListener(change)@640",
+        "kind": "function",
+        "label": "$(csvFile).addEventListener(change)",
+        "line": 640,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "programImage",
+            "document.createElement",
+            "URL.createObjectURL",
+            "new Blob",
+            "document.body.appendChild",
+            "a.click",
+            "a.remove",
+            "setTimeout",
+            "note",
+            "String"
+          ],
+          "end": 198972,
+          "end_line": 658,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 198281,
+          "strings": [
+            "a",
+            "application/octet-stream",
+            "wavex-uv32-9.0-with-my-choices.bin",
+            "stBin",
+            "Saved wavex-uv32-9.0-with-my-choices.bin to your Downloads folder. In the Bluetooth app: Update, Choose firmware file, pick that file.",
+            "good",
+            "Could not make the file: ",
+            "bad"
+          ]
+        },
+        "id": "fn:index.html#inline-0#$(btnSaveBin).addEventListener(click)@649",
+        "kind": "function",
+        "label": "$(btnSaveBin).addEventListener(click)",
+        "line": 649,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "$",
+            "setStatus",
+            "bb.classList.remove",
+            "bb.classList.add",
+            "bb.scrollIntoView",
+            "navigator.serial.requestPort",
+            "explain",
+            "prog.removeAttribute",
+            "run",
+            "log",
+            "prog.hasAttribute"
+          ],
+          "end": 200168,
+          "end_line": 682,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 199017,
+          "strings": [
+            "ackOneWay",
+            "First tick the box near the top of this page: there is no way back to the original firmware.",
+            "bad",
+            "betaOk",
+            "Tick the red box first: WaveX is still being worked on and has bugs.",
+            "betaBox",
+            "nudge",
+            "center",
+            "smooth",
+            "btnStart",
+            "value",
+            "Starting…",
+            "error: ",
+            "btnDone",
+            "btnSave"
+          ]
+        },
+        "id": "fn:index.html#inline-0#$(btnStart).addEventListener(click)@659",
+        "kind": "function",
+        "label": "$(btnStart).addEventListener(click)",
+        "line": 659,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "new Blob",
+            "buildResultFile",
+            "document.createElement",
+            "URL.createObjectURL",
+            "document.body.appendChild",
+            "a.click",
+            "a.remove",
+            "setTimeout"
+          ],
+          "end": 200532,
+          "end_line": 691,
+          "exported": false,
+          "kind": "arrow",
+          "params": [],
+          "parent": null,
+          "start": 200213,
+          "strings": [
+            "application/json",
+            "a",
+            "uv32-fw.json"
+          ]
+        },
+        "id": "fn:index.html#inline-0#$(btnSave).addEventListener(click)@684",
+        "kind": "function",
+        "label": "$(btnSave).addEventListener(click)",
+        "line": 684,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [
+            "Object.assign"
+          ],
+          "end": 200903,
+          "end_line": 697,
+          "exported": false,
+          "kind": "expression",
+          "params": [
+            "u"
+          ],
+          "parent": null,
+          "start": 200812,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#__setUi@697",
+        "kind": "function",
+        "label": "__setUi",
+        "line": 697,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [],
+          "end": 200847,
+          "end_line": 697,
+          "exported": false,
+          "kind": "expression",
+          "params": [],
+          "parent": "__setUi",
+          "start": 200842,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#log@697",
+        "kind": "function",
+        "label": "log",
+        "line": 697,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [],
+          "end": 200862,
+          "end_line": 697,
+          "exported": false,
+          "kind": "expression",
+          "params": [],
+          "parent": "__setUi",
+          "start": 200857,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#progress@697",
+        "kind": "function",
+        "label": "progress",
+        "line": 697,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [],
+          "end": 200872,
+          "end_line": 697,
+          "exported": false,
+          "kind": "expression",
+          "params": [],
+          "parent": "__setUi",
+          "start": 200867,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#say@697",
+        "kind": "function",
+        "label": "say",
+        "line": 697,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [],
+          "end": 200882,
+          "end_line": 697,
+          "exported": false,
+          "kind": "expression",
+          "params": [],
+          "parent": "__setUi",
+          "start": 200877,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#ask@697",
+        "kind": "function",
+        "label": "ask",
+        "line": 697,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "attrs": {
+          "calls": [],
+          "end": 200894,
+          "end_line": 697,
+          "exported": false,
+          "kind": "expression",
+          "params": [],
+          "parent": "__setUi",
+          "start": 200889,
+          "strings": []
+        },
+        "id": "fn:index.html#inline-0#ready@697",
+        "kind": "function",
+        "label": "ready",
+        "line": 697,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "storage:sessionStorage.getItem wx-beta-ok",
+        "kind": "storage",
+        "label": "sessionStorage.getItem wx-beta-ok"
+      },
+      {
+        "id": "storage:sessionStorage.setItem wx-beta-ok",
+        "kind": "storage",
+        "label": "sessionStorage.setItem wx-beta-ok"
+      },
+      {
+        "id": "storage:sessionStorage.removeItem wx-beta-ok",
+        "kind": "storage",
+        "label": "sessionStorage.removeItem wx-beta-ok"
+      },
+      {
+        "id": "event:index.html#inline-0#$(btnDone):click",
+        "kind": "event",
+        "label": "$(btnDone):click",
+        "line": 607,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:index.html#inline-0#$(betaOk):change",
+        "kind": "event",
+        "label": "$(betaOk):change",
+        "line": 609,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:index.html#inline-0#$(bPreset):change",
+        "kind": "event",
+        "label": "$(bPreset):change",
+        "line": 630,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:index.html#inline-0#$(bWide):change",
+        "kind": "event",
+        "label": "$(bWide):change",
+        "line": 631,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:index.html#inline-0#$(csvFile):change",
+        "kind": "event",
+        "label": "$(csvFile):change",
+        "line": 640,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:index.html#inline-0#$(btnSaveBin):click",
+        "kind": "event",
+        "label": "$(btnSaveBin):click",
+        "line": 649,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:index.html#inline-0#$(btnStart):click",
+        "kind": "event",
+        "label": "$(btnStart):click",
+        "line": 659,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "id": "event:index.html#inline-0#$(btnSave):click",
+        "kind": "event",
+        "label": "$(btnSave):click",
+        "line": 684,
+        "module": "index.html#inline-0",
+        "role": "page"
+      }
+    ],
+    "package": null,
+    "routes": [],
+    "source_maps": [],
+    "stats": {
+      "api_operations": 0,
+      "bundle_modules": 0,
+      "edges": 161,
+      "endpoints": 0,
+      "files": 1,
+      "functions": 73,
+      "ipc_channels": 0,
+      "listed": 1,
+      "modules": 2,
+      "nodes": 86,
+      "paired_channels": 0
+    },
+    "storage": [
+      {
+        "api": "sessionStorage.getItem",
+        "arg": "wx-beta-ok",
+        "function": null,
+        "line": 608,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "api": "sessionStorage.setItem",
+        "arg": "wx-beta-ok",
+        "function": "$(betaOk).addEventListener(change)",
+        "line": 609,
+        "module": "index.html#inline-0",
+        "role": "page"
+      },
+      {
+        "api": "sessionStorage.removeItem",
+        "arg": "wx-beta-ok",
+        "function": "$(betaOk).addEventListener(change)",
+        "line": 609,
+        "module": "index.html#inline-0",
+        "role": "page"
+      }
+    ],
+    "summary": "Web app index.html: 2 source files, 0 IPC channel(s) (0 paired), 0 window(s), 0 endpoint(s), 0 route(s).",
+    "vendors": [],
+    "windows": []
+  },
+  "summary": "Web app index.html: 2 source files, 0 IPC channel(s) (0 paired), 0 window(s), 0 endpoint(s), 0 route(s).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "static_only",
+      "message": "Static reading only: code built at run time (eval, computed requires, remote content) is invisible; IPC pairs need literal channel names."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\index.html"
+    }
+  ],
+  "links": []
+}

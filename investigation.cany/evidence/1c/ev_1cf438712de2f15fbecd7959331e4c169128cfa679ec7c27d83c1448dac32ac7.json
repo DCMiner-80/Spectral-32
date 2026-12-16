@@ -1,0 +1,54 @@
+{
+  "id": "ev_1cf438712de2f15fbecd7959331e4c169128cfa679ec7c27d83c1448dac32ac7",
+  "subject": {
+    "kind": "script",
+    "sha256": "1eb3834006ab081aa04220aca41b09626e73de183f560dc75e2bb16428b41f2f",
+    "name": "index.html"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 60,
+    "offset": 280,
+    "path": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\index.html"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 224121,
+    "lines": 60,
+    "more": true,
+    "offset": 280,
+    "path": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\index.html",
+    "replaced_sequences": 0,
+    "text": "  return rows.slice(1).map(r => Object.fromEntries(head.map((h, i) => [h, r[i] === undefined ? \"\" : r[i]])));\n}\n\n// One CHIRP row -> a channel record, as the firmware reads it (9.0). Returns null for a row without a usable\n// frequency. Notes about values changed or left out go into warn.\n//   flags: 1 skip, 2 listen only, 4 transmits its DCS code, 8 says what it receives (else Settings > Ch squelch\n//   decides), 16 receives on its DCS code, 32 sends its DCS code inverted (CHIRP polarity R.), 64 listens for it\n//   inverted (CHIRP polarity .R);\n//   dcs: the code (bits 0-8) and the receive CTCSS tone number (bits 9-14);\n//   mp: own power (bits 0-1: 1 low, 2 mid, 3 high) and modulation (bits 2-4: 1 FM, 2 NFM, 3 AM, 4 USB).\nfunction toneNo(hz) {                     // the nearest standard tone within 0.6 Hz, 1-50; 0 = none\n  const v = Math.round(parseFloat(hz) * 10);\n  if (!isFinite(v) || v <= 0) return 0;\n  let best = 0, bd = 7;\n  STD_TONES.forEach((t, i) => { const d = Math.abs(t - v); if (d < bd) { bd = d; best = i + 1; } });\n  return best;\n}\nfunction chirpChan(r, warn) {\n  const mhz = parseFloat(r.Frequency), name = String(r.Name || \"\").replace(/;/g, \",\").replace(/[^\\x20-\\x7e]/g, \"?\").slice(0, 11);\n  const where = (name || \"row \" + (r.Location || \"?\")) + \" (\" + (r.Frequency || \"?\") + \")\";\n  if (!isFinite(mhz) || mhz < 100 || mhz >= 600) { warn.push(where + \": left out, outside 100-600 MHz\"); return null; }\n  const f = Math.round(mhz * 100000), d = r.Duplex || \"\", off = parseFloat(r.Offset) || 0;\n  let shift = d === \"+\" ? Math.round(off * 100000) : d === \"-\" ? -Math.round(off * 100000) : 0;\n  if (d === \"split\" && off > 0) shift = Math.round(off * 100000) - f;          // CHIRP split: Offset is the transmit frequency\n  const mode = r.Tone || \"\", cross = r.CrossMode || \"\";\n  let tx = \"\", rx = \"\", txT = 0, rxT = 0, txD = 0, rxD = 0;\n  const code = v => { const c = parseInt(v, 8); return isFinite(c) && c > 0 && c < 512 ? c : 0; };\n  if (mode === \"Tone\") { tx = \"T\"; txT = toneNo(r.rToneFreq); rx = \"-\"; }\n  else if (mode === \"TSQL\") { tx = rx = \"T\"; txT = rxT = toneNo(r.cToneFreq || r.rToneFreq); }\n  else if (mode === \"DTCS\") { tx = rx = \"D\"; txD = rxD = code(r.DtcsCode); }\n  else if (mode === \"Cross\") {\n    const [a, b] = cross.split(\"->\");\n    if (a === \"Tone\") { tx = \"T\"; txT = toneNo(r.rToneFreq); } else if (a === \"DTCS\") { tx = \"D\"; txD = code(r.DtcsCode); }\n    if (b === \"Tone\") { rx = \"T\"; rxT = toneNo(r.cToneFreq); } else if (b === \"DTCS\") { rx = \"D\"; rxD = code(r.RxDtcsCode || r.DtcsCode); }\n    if (!rx) rx = \"-\";\n  }\n  if ((tx === \"T\" && !txT) || (rx === \"T\" && !rxT)) warn.push(where + \": a tone that is not a standard CTCSS tone was left out\");\n  if (tx === \"D\" && rx === \"D\" && txD !== rxD) { warn.push(where + \": one DCS code per channel here: D\" + txD.toString(8).padStart(3, \"0\") + \" both ways\"); rxD = txD; }\n  let flags = (r.Skip === \"S\" ? 1 : 0) | (d === \"off\" ? 2 : 0), dcs = 0, tone = 0;\n  if (tx === \"D\" && txD && /^R/.test(r.DtcsPolarity || \"\")) flags |= 32;          // sent inverted (the polarity's first letter)\n  if (rx === \"D\" && rxD && /^.R/.test(r.DtcsPolarity || \"\")) flags |= 64;         // 9.0: listened for inverted (its second letter)\n  if (tx === \"T\") tone = txT;\n  if (tx === \"D\" && txD) { flags |= 4; dcs = txD; }\n  if (rx) {                                                                      // the channel says what it receives\n    flags |= 8;\n    if (rx === \"T\") dcs |= rxT << 9;\n    if (rx === \"D\" && rxD) { flags |= 16; dcs = (dcs & ~0x1FF) | rxD; }\n  }\n  const pw = String(r.Power || \"\").toLowerCase(), w = parseFloat(pw.replace(/[^\\d.]/g, \"\"));\n  const pbits = /low/.test(pw) || (w > 0 && w < 2) ? 1 : /mid/.test(pw) || (w >= 2 && w < 4) ? 2 : /high/.test(pw) || w >= 4 ? 3 : 0;\n  const air = (mhz >= 108 && mhz < 137) || (mhz >= 225 && mhz < 400);              // where the radio's Auto picks AM: \"FM\" there stays on Auto\n  const mbits = r.Mode === \"FM\" && air ? 0 : { FM: 1, NFM: 2, AM: 3, USB: 4 }[r.Mode] || 0;\n  return { num: parseInt(r.Location, 10) || 0, name, f, shift, tone, flags, dcs, mp: pbits | mbits << 2 };\n}\n\n// A CHIRP export -> the radio's channel table. Same rules as wavexradio.com/channels.\nfunction buildChannelTable(csvText) {\n  const rows = parseCsv(csvText), chans = [], warn = [];\n  for (const r of rows) {\n    const c = chirpChan(r, warn);\n",
+    "total_lines": 864
+  },
+  "summary": "index.html: lines 281–340 of 864 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 60,
+    "total": 864,
+    "next_offset": 340
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\index.html"
+    }
+  ],
+  "links": []
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ev_4d1e4f12da20da5c75877cc598ce9a74e20eaa78175473b3cfb1ea90af385b42",
+  "subject": {
+    "kind": "script",
+    "sha256": "1eb3834006ab081aa04220aca41b09626e73de183f560dc75e2bb16428b41f2f",
+    "name": "index.html"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 80,
+    "offset": 0,
+    "path": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\index.html"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 224121,
+    "lines": 80,
+    "more": true,
+    "offset": 0,
+    "path": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\index.html",
+    "replaced_sequences": 0,
+    "text": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>WaveX flasher for the Baofeng UV-32</title>\n<style>\n  :root {\n    --bg: #f4f1ea; --panel: #fffdf8; --ink: #1d1b16; --muted: #6b665a;\n    --line: #d9d3c4; --accent: #0b5d4b; --accent-ink: #ffffff;\n    --warn: #8a3b12; --warn-bg: #fbeee4; --ok: #0b5d4b; --mono: ui-monospace, \"Cascadia Mono\", Consolas, monospace;\n  }\n  @media (prefers-color-scheme: dark) {\n    :root { --bg: #15140f; --panel: #1e1c16; --ink: #ece7d8; --muted: #a39d8c;\n            --line: #37332a; --accent: #53c2a6; --accent-ink: #0c1512; --warn: #f0a070; --warn-bg: #2b1d14; --ok: #53c2a6; }\n  }\n  * { box-sizing: border-box; }\n  body { margin: 0; background: var(--bg); color: var(--ink);\n         font: 16px/1.5 \"Segoe UI\", system-ui, sans-serif; }\n  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }\n  h1 { font-size: 28px; margin: 0 0 4px; letter-spacing: -0.01em; }\n  .lede { color: var(--muted); margin: 0 0 24px; }\n  section { background: var(--panel); border: 1px solid var(--line); border-radius: 10px;\n            padding: 18px 20px; margin: 0 0 16px; }\n  h2 { font-size: 18px; margin: 0 0 8px; }\n  ol { margin: 0 0 14px; padding-left: 22px; }\n  li { margin: 2px 0; }\n  button { font: inherit; font-weight: 600; padding: 10px 18px; border-radius: 8px;\n           border: 1px solid var(--accent); background: var(--accent); color: var(--accent-ink);\n           cursor: pointer; }\n  button.secondary { background: transparent; color: var(--accent); }\n  button:disabled { opacity: 0.45; cursor: not-allowed; }\n  button:focus-visible, input:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }\n  .status { margin: 12px 0 0; min-height: 1.5em; font-weight: 600; }\n  .status.ok { color: var(--ok); }\n  .status.bad { color: var(--warn); }\n  .status.ask { color: var(--ink); background: var(--warn-bg); border: 2px solid var(--warn); border-radius: 8px; padding: 10px 12px; font-size: 18px; }\n  progress { width: 100%; height: 10px; margin-top: 10px; }\n  pre { background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 12px;\n        font: 12.5px/1.45 var(--mono); max-height: 320px; overflow: auto; white-space: pre-wrap;\n        word-break: break-all; margin: 10px 0 0; }\n  .note { color: var(--muted); font-size: 14px; margin: 10px 0 0; }\n  .warnbox { border: 1px solid var(--warn); background: var(--warn-bg); color: var(--ink);\n             border-radius: 8px; padding: 12px 14px; margin: 0 0 14px; }\n  .warnbox b { color: var(--warn); }\n  label.agree { display: flex; gap: 10px; align-items: flex-start; margin: 0 0 14px; font-weight: 600; }\n  label.agree input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); }\n  #unsupported { border-color: var(--warn); color: var(--warn); font-weight: 600; }\n  .betabox { border: 2px solid #ff3b30; background: rgba(255,59,48,.10); color: var(--ink); border-radius: 10px; padding: 12px 14px; margin: 0 0 14px; }\n  .betabox b.t { color: #c9261c; font-size: 1.05em; }\n  .betabox label { display: flex; gap: 10px; align-items: flex-start; font-weight: 700; margin-top: 10px; cursor: pointer; }\n  .betabox input { flex: none; width: 20px; height: 20px; margin-top: 2px; accent-color: #ff3b30; }\n  .betabox.nudge { animation: bbn .6s ease 2; }\n  @keyframes bbn { 50% { box-shadow: 0 0 0 6px rgba(255,59,48,.45); } }\n  @media (prefers-color-scheme: dark) { .betabox { background: rgba(255,59,48,.14); } .betabox b.t { color: #ff6b61; } }\n</style>\n</head>\n<body>\n<main>\n  <h1>WaveX firmware 9.0 for the Baofeng UV-32</h1>\n  <p class=\"lede\">Loads the firmware: channels, squelch, scan, FM broadcast radio and apps. Receive is wide open. Transmit is on the ham bands (2 m, 1.25 m, 70 cm) and GMRS only, unless you choose the factory range under &ldquo;Your build&rdquo;. More at <a href=\"https://wavexradio.com\">wavexradio.com</a>.</p>\n\n  <section class=\"warnbox\">\n    <p><b>One way only: there is no way back to the original Baofeng firmware.</b> No factory firmware file for the UV-32 is available to load back, and the radio cannot give a complete copy of its own. Once WaveX is on the radio it stays on WaveX. You can load WaveX again, or a newer version, at any time. If you may ever want the original firmware back, do not load this.</p>\n    <p><label><input type=\"checkbox\" id=\"ackOneWay\"> I understand: after this there is no going back to the original firmware.</label></p>\n  </section>\n\n  <section id=\"unsupported\" hidden>\n    This browser can't talk to serial ports. Open this file in Google Chrome or Microsoft Edge on the PC.\n  </section>\n\n  <section id=\"buildBox\">\n    <h2>Your build</h2>\n    <p>Pick which apps show on the radio's app screen. Hidden apps are only left off the screen; everything else works the same. To tick apps one by one, use <a href=\"https://wavexradio.com/build\" target=\"_blank\" rel=\"noopener\">wavexradio.com/build</a>.</p>\n    <p><label>Preset <select id=\"bPreset\">\n      <option value=\"full\">Full: every app</option>\n      <option value=\"ham\">Ham: no games</option>\n      <option value=\"listen\">Listen-only: no transmit at all (locked)</option>\n      <option value=\"lite\">Lite: the main radio apps only</option>\n      <option value=\"custom\" hidden>Custom (from wavexradio.com)</option>\n",
+    "total_lines": 864
+  },
+  "summary": "index.html: lines 1–80 of 864 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 80,
+    "total": 864,
+    "next_offset": 80
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\index.html"
+    }
+  ],
+  "links": []
+}

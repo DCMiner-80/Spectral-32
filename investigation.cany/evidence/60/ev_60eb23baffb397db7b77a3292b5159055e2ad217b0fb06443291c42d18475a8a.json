@@ -1,0 +1,83 @@
+{
+  "id": "ev_60eb23baffb397db7b77a3292b5159055e2ad217b0fb06443291c42d18475a8a",
+  "subject": {
+    "kind": "text",
+    "sha256": "c6685a9e320715b00124d66eb5e9be088cf1f165678e832a86459f0026d215e9",
+    "name": "macos.rs"
+  },
+  "operation": "native_bytes_find",
+  "params": {
+    "encoding": "utf8",
+    "limit": 100,
+    "offset": 0,
+    "path": "C:\\Users\\Dcimi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\winit-0.30.13\\src\\platform\\macos.rs",
+    "pattern": null,
+    "text": "with_activate_ignoring_other_apps"
+  },
+  "result": {
+    "file_size": 18909,
+    "limit": 100,
+    "match_cap_reached": false,
+    "matches": [
+      {
+        "bytes": "776974685f61637469766174655f69676e6f72696e675f6f746865725f61707073",
+        "file_offset": 15755,
+        "file_offset_hex": "0x3d8b",
+        "length": 33,
+        "matched": "utf8"
+      },
+      {
+        "bytes": "776974685f61637469766174655f69676e6f72696e675f6f746865725f61707073",
+        "file_offset": 16267,
+        "file_offset_hex": "0x3f8b",
+        "length": 33,
+        "matched": "utf8"
+      }
+    ],
+    "native_container": null,
+    "offset": 0,
+    "path": "C:\\Users\\Dcimi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\winit-0.30.13\\src\\platform\\macos.rs",
+    "searched_for": [
+      {
+        "kind": "utf8",
+        "length": 33
+      }
+    ],
+    "total_matches": 2
+  },
+  "summary": "2 match(es) for utf8 in macos.rs; showing 2 from #0.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "file_bytes_only",
+      "message": "The file's bytes are searched as stored: compressed, encrypted or packed regions and data built at run time are not seen, so no match is not proof of absence."
+    },
+    {
+      "code": "no_addresses",
+      "message": "This file is not a readable ELF, PE or Mach-O program, so matches carry file offsets only."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 2,
+    "total": 2
+  },
+  "locations": [
+    {
+      "kind": "file_offset",
+      "value": "0x3d8b"
+    },
+    {
+      "kind": "file_offset",
+      "value": "0x3f8b"
+    }
+  ],
+  "links": []
+}

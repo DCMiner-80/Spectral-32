@@ -1,0 +1,63 @@
+{
+  "id": "ev_a65cd3efa53d6bfa885157bbf624cad50abdb7aa0f13dc1d1f0e82e97c571f75",
+  "subject": {
+    "kind": "directory",
+    "sha256": "3ed1438aa626181364a1345d0c409a5aec4a7bdeba418047982c66ab622278ad",
+    "name": "craft-anything-extract-2930a2338c708dbc"
+  },
+  "operation": "core_evidence_browse",
+  "params": {
+    "show": {
+      "kind": "rows",
+      "limit": 40,
+      "list": "entries",
+      "matching": {
+        "path": [
+          "wavex-uv32-9.0.bin",
+          "firmware/wavex-uv32-9.0.bin"
+        ]
+      }
+    },
+    "source": {
+      "evidence_id": "ev_eb260fd899be8e364772c1ebc42779e55f5956661cf6a97986408c6d5d01c223",
+      "kind": "saved"
+    }
+  },
+  "result": {
+    "coverage": {
+      "at_end": true,
+      "examined": 0,
+      "next_offset": null,
+      "status": "empty",
+      "total": 0
+    },
+    "from_evidence": "ev_eb260fd899be8e364772c1ebc42779e55f5956661cf6a97986408c6d5d01c223",
+    "from_tool": "core_archive_show",
+    "shown": {
+      "items": [],
+      "list": "entries",
+      "list_total": 69,
+      "offset": 0,
+      "total": 0
+    }
+  },
+  "summary": "Part of core_archive_show evidence (empty).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 0,
+    "total": 0
+  },
+  "locations": [],
+  "links": [
+    "ev_eb260fd899be8e364772c1ebc42779e55f5956661cf6a97986408c6d5d01c223"
+  ]
+}

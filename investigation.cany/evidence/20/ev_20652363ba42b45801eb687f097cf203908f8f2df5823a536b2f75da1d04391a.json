@@ -1,0 +1,53 @@
+{
+  "id": "ev_20652363ba42b45801eb687f097cf203908f8f2df5823a536b2f75da1d04391a",
+  "subject": {
+    "kind": "text",
+    "sha256": "b431eeec866ccb6e837fd9fa31a721115601f2fe8c7cbcead0ce0b8b3935b05f",
+    "name": "70d8f96955522fc7-f2dfab6faedc84f0.bridge.log"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 200,
+    "offset": 0,
+    "path": "C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra-cache\\70d8f96955522fc7-f2dfab6faedc84f0.bridge.log"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 5632,
+    "lines": 46,
+    "more": false,
+    "offset": 0,
+    "path": "C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra-cache\\70d8f96955522fc7-f2dfab6faedc84f0.bridge.log",
+    "replaced_sequences": 0,
+    "text": "2026-12-16 10:27:50 INFO  (LoggingInitialization) Using log config file: jar:file:/C:/Users/Dcimi/AppData/Roaming/craft-anything/engines/ghidra/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  \n2026-12-16 10:27:50 INFO  (LoggingInitialization) Using log file: C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra-runtime-24008-1797434868469654300\\ghidra.log  \n2026-12-16 10:27:50 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  \n2026-12-16 10:27:50 INFO  (Preferences) Loading user preferences: C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra-runtime-24008-1797434868469654300\\home\\ghidra\\ghidra_12.2_PUBLIC\\preferences  \n2026-12-16 10:27:51 INFO  (ClassSearcher) Searching for classes...  \n2026-12-16 10:27:52 INFO  (ClassSearcher) Class search complete (1541 ms)  \n2026-12-16 10:27:52 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  \n2026-12-16 10:27:52 INFO  (SecureRandomFactory) Initializing Random Number Generator...  \n2026-12-16 10:27:52 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  \n2026-12-16 10:27:52 INFO  (DefaultTrustManagerFactory) Loaded 60 trusted CA certificates from the OS trust store.  \n2026-12-16 10:27:53 INFO  (DefaultTrustManagerFactory) Loaded 117 trusted CA certificates from the Java default trust store.  \n2026-12-16 10:27:53 INFO  (FileCacheMaintenanceDaemon) Starting cache cleanup: C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra-runtime-24008-1797434868469654300\\tmp\\ghidra\\fscache2  \n2026-12-16 10:27:53 INFO  (FileCacheMaintenanceDaemon) Finished cache cleanup, estimated storage used: 0  \n2026-12-16 10:27:53 INFO  (AnalyzeHeadless) Headless startup complete (3900 ms)  \n2026-12-16 10:27:53 INFO  (ClassSearcher) Class searcher loaded 60 extension points (19 false positives)  \n2026-12-16 10:27:54 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:\n    C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra\\ghidra_12.2_PUBLIC\\Ghidra\\Features\\DecompilerDependent\\ghidra_scripts\n    C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra\\ghidra_12.2_PUBLIC\\Ghidra\\Features\\Base\\ghidra_scripts\n    C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra\\ghidra_12.2_PUBLIC\\Ghidra\\Features\\WildcardAssembler\\ghidra_scripts\n    C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra\\ghidra_12.2_PUBLIC\\Ghidra\\Processors\\DATA\\ghidra_scripts\n    C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra\\ghidra_12.2_PUBLIC\\Ghidra\\Features\\SystemEmulation\\ghidra_scripts\n    C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra\\ghidra_12.2_PUBLIC\\Ghidra\\Debug\\Debugger-rmi-trace\\ghidra_scripts\n    C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra\\ghidra_12.2_PUBLIC\\Ghidra\\Processors\\8051\\ghidra_scripts\n    C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra\\ghidra_12.2_PUBLIC\\Ghidra\\Processors\\JVM\\ghidra_scripts\n    C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra-runtime-24008-1797434868469654300\\scripts\n    C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra\\ghidra_12.2_PUBLIC\\Ghidra\\Features\\BSim\\ghidra_scripts\n    C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra\\ghidra_12.2_PUBLIC\\Ghidra\\Features\\MicrosoftCodeAnalyzer\\ghidra_scripts\n    C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra\\ghidra_12.2_PUBLIC\\Ghidra\\Features\\VersionTracking\\ghidra_scripts\n    C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra\\ghidra_12.2_PUBLIC\\Ghidra\\Features\\Decompiler\\ghidra_scripts\n    C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra\\ghidra_12.2_PUBLIC\\Ghidra\\Features\\Swift\\ghidra_scripts\n    C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra\\ghidra_12.2_PUBLIC\\Ghidra\\Features\\BytePatterns\\ghidra_scripts\n    C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra\\ghidra_12.2_PUBLIC\\Ghidra\\Debug\\Debugger\\ghidra_scripts\n    C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra\\ghidra_12.2_PUBLIC\\Ghidra\\Features\\GnuDemangler\\ghidra_scripts\n    C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra\\ghidra_12.2_PUBLIC\\Ghidra\\Features\\PDB\\ghidra_scripts\n    C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra\\ghidra_12.2_PUBLIC\\Ghidra\\Features\\FileFormats\\ghidra_scripts\n    C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra\\ghidra_12.2_PUBLIC\\Ghidra\\Features\\FunctionID\\ghidra_scripts\n    C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra\\ghidra_12.2_PUBLIC\\Ghidra\\Features\\PyGhidra\\ghidra_scripts\n    C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra\\ghidra_12.2_PUBLIC\\Ghidra\\Processors\\Atmel\\ghidra_scripts\n    C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra\\ghidra_12.2_PUBLIC\\Ghidra\\Processors\\PIC\\ghidra_scripts  \n2026-12-16 10:27:54 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  \n2026-12-16 10:27:54 INFO  (HeadlessAnalyzer) Opening existing project: C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra-cache\\70d8f96955522fc7-f2dfab6faedc84f0\\craft-anything-project  \n2026-12-16 10:27:54 DEBUG (DefaultProjectManager) No tools found; Installing default tools  \n2026-12-16 10:27:54 DEBUG (DefaultProjectManager) \tno recent project directories found  \n2026-12-16 10:27:54 INFO  (HeadlessProject) Opening project: C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra-cache\\70d8f96955522fc7-f2dfab6faedc84f0\\craft-anything-project  \n2026-12-16 10:27:54 ERROR (HeadlessAnalyzer) Abort due to error: Requested project program file(s) not found: target-70d8f9695552  \n\n",
+    "total_lines": 46
+  },
+  "summary": "70d8f96955522fc7-f2dfab6faedc84f0.bridge.log: lines 1–46 of 46 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 46,
+    "total": 46
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Dcimi\\AppData\\Roaming\\craft-anything\\engines\\ghidra-cache\\70d8f96955522fc7-f2dfab6faedc84f0.bridge.log"
+    }
+  ],
+  "links": []
+}

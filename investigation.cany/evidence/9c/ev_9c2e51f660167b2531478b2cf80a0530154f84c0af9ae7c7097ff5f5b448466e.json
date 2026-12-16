@@ -1,0 +1,54 @@
+{
+  "id": "ev_9c2e51f660167b2531478b2cf80a0530154f84c0af9ae7c7097ff5f5b448466e",
+  "subject": {
+    "kind": "text",
+    "sha256": "c4a6595fef8b50a622f1e47c34342aeafd280cdff614e13e889123880cf71545",
+    "name": "epi.rs"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 120,
+    "offset": 250,
+    "path": "C:\\Users\\Dcimi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\eframe-0.31.1\\src\\epi.rs"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 33494,
+    "lines": 120,
+    "more": true,
+    "offset": 250,
+    "path": "C:\\Users\\Dcimi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\eframe-0.31.1\\src\\epi.rs",
+    "replaced_sequences": 0,
+    "text": "#[derive(Clone, Copy, Debug, PartialEq, Eq, Hash)]\npub enum HardwareAcceleration {\n    /// Require graphics acceleration.\n    Required,\n\n    /// Prefer graphics acceleration, but fall back to software.\n    Preferred,\n\n    /// Do NOT use graphics acceleration.\n    ///\n    /// On some platforms (macOS) this is ignored and treated the same as [`Self::Preferred`].\n    Off,\n}\n\n/// Options controlling the behavior of a native window.\n///\n/// Additional windows can be opened using (egui viewports)[`egui::viewport`].\n///\n/// Set the window title and size using [`Self::viewport`].\n///\n/// ### Application id\n/// [`egui::ViewportBuilder::with_app_id`] is used for determining the folder to persist the app to.\n///\n/// On native the path is picked using [`crate::storage_dir`].\n///\n/// If you don't set an app id, the title argument to [`crate::run_native`]\n/// will be used as app id instead.\n#[cfg(not(target_arch = \"wasm32\"))]\npub struct NativeOptions {\n    /// Controls the native window of the root viewport.\n    ///\n    /// This is where you set things like window title and size.\n    ///\n    /// If you don't set an icon, a default egui icon will be used.\n    /// To avoid this, set the icon to [`egui::IconData::default`].\n    pub viewport: egui::ViewportBuilder,\n\n    /// Turn on vertical syncing, limiting the FPS to the display refresh rate.\n    ///\n    /// The default is `true`.\n    pub vsync: bool,\n\n    /// Set the level of the multisampling anti-aliasing (MSAA).\n    ///\n    /// Must be a power-of-two. Higher = more smooth 3D.\n    ///\n    /// A value of `0` turns it off (default).\n    ///\n    /// `egui` already performs anti-aliasing via \"feathering\"\n    /// (controlled by [`egui::epaint::TessellationOptions`]),\n    /// but if you are embedding 3D in egui you may want to turn on multisampling.\n    pub multisampling: u16,\n\n    /// Sets the number of bits in the depth buffer.\n    ///\n    /// `egui` doesn't need the depth buffer, so the default value is 0.\n    pub depth_buffer: u8,\n\n    /// Sets the number of bits in the stencil buffer.\n    ///\n    /// `egui` doesn't need the stencil buffer, so the default value is 0.\n    pub stencil_buffer: u8,\n\n    /// Specify whether or not hardware acceleration is preferred, required, or not.\n    ///\n    /// Default: [`HardwareAcceleration::Preferred`].\n    pub hardware_acceleration: HardwareAcceleration,\n\n    /// What rendering backend to use.\n    #[cfg(any(feature = \"glow\", feature = \"wgpu\"))]\n    pub renderer: Renderer,\n\n    /// This controls what happens when you close the main eframe window.\n    ///\n    /// If `true`, execution will continue after the eframe window is closed.\n    /// If `false`, the app will close once the eframe window is closed.\n    ///\n    /// This is `true` by default, and the `false` option is only there\n    /// so we can revert if we find any bugs.\n    ///\n    /// This feature was introduced in <https://github.com/emilk/egui/pull/1889>.\n    ///\n    /// When `true`, [`winit::platform::run_on_demand::EventLoopExtRunOnDemand`] is used.\n    /// When `false`, [`winit::event_loop::EventLoop::run`] is used.\n    pub run_and_return: bool,\n\n    /// Hook into the building of an event loop before it is run.\n    ///\n    /// Specify a callback here in case you need to make platform specific changes to the\n    /// event loop before it is run.\n    ///\n    /// Note: A [`NativeOptions`] clone will not include any `event_loop_builder` hook.\n    #[cfg(any(feature = \"glow\", feature = \"wgpu\"))]\n    pub event_loop_builder: Option<EventLoopBuilderHook>,\n\n    /// Hook into the building of a window.\n    ///\n    /// Specify a callback here in case you need to make platform specific changes to the\n    /// window appearance.\n    ///\n    /// Note: A [`NativeOptions`] clone will not include any `window_builder` hook.\n    #[cfg(any(feature = \"glow\", feature = \"wgpu\"))]\n    pub window_builder: Option<WindowBuilderHook>,\n\n    #[cfg(feature = \"glow\")]\n    /// Needed for cross compiling for VirtualBox VMSVGA driver with OpenGL ES 2.0 and OpenGL 2.1 which doesn't support SRGB texture.\n    /// See <https://github.com/emilk/egui/pull/1993>.\n    ///\n    /// For OpenGL ES 2.0: set this to [`egui_glow::ShaderVersion::Es100`] to solve blank texture problem (by using the \"fallback shader\").\n    pub shader_version: Option<egui_glow::ShaderVersion>,\n\n    /// On desktop: make the window position to be centered at initialization.\n    ///\n    /// Platform specific:\n    ///\n    /// Wayland desktop currently not supported.\n    pub centered: bool,\n\n    /// Configures wgpu instance/device/adapter/surface creation and renderloop.\n    #[cfg(feature = \"wgpu\")]\n",
+    "total_lines": 908
+  },
+  "summary": "epi.rs: lines 251–370 of 908 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 120,
+    "total": 908,
+    "next_offset": 370
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Dcimi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\eframe-0.31.1\\src\\epi.rs"
+    }
+  ],
+  "links": []
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ev_7f6bb81fc9c2bc1c8baf691ee25d9bea6a2c65dbe4e44ad5e5da663907ec5284",
+  "subject": {
+    "kind": "text",
+    "sha256": "c4a6595fef8b50a622f1e47c34342aeafd280cdff614e13e889123880cf71545",
+    "name": "epi.rs"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 100,
+    "offset": 40,
+    "path": "C:\\Users\\Dcimi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\eframe-0.31.1\\src\\epi.rs"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 33494,
+    "lines": 100,
+    "more": true,
+    "offset": 40,
+    "path": "C:\\Users\\Dcimi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\eframe-0.31.1\\src\\epi.rs",
+    "replaced_sequences": 0,
+    "text": "#[cfg(any(feature = \"glow\", feature = \"wgpu\"))]\npub type WindowBuilderHook = Box<dyn FnOnce(egui::ViewportBuilder) -> egui::ViewportBuilder>;\n\ntype DynError = Box<dyn std::error::Error + Send + Sync>;\n\n/// This is how your app is created.\n///\n/// You can use the [`CreationContext`] to setup egui, restore state, setup OpenGL things, etc.\npub type AppCreator<'app> =\n    Box<dyn 'app + FnOnce(&CreationContext<'_>) -> Result<Box<dyn 'app + App>, DynError>>;\n\n/// Data that is passed to [`AppCreator`] that can be used to setup and initialize your app.\npub struct CreationContext<'s> {\n    /// The egui Context.\n    ///\n    /// You can use this to customize the look of egui, e.g to call [`egui::Context::set_fonts`],\n    /// [`egui::Context::set_visuals_of`] etc.\n    pub egui_ctx: egui::Context,\n\n    /// Information about the surrounding environment.\n    pub integration_info: IntegrationInfo,\n\n    /// You can use the storage to restore app state(requires the \"persistence\" feature).\n    pub storage: Option<&'s dyn Storage>,\n\n    /// The [`glow::Context`] allows you to initialize OpenGL resources (e.g. shaders) that\n    /// you might want to use later from a [`egui::PaintCallback`].\n    ///\n    /// Only available when compiling with the `glow` feature and using [`Renderer::Glow`].\n    #[cfg(feature = \"glow\")]\n    pub gl: Option<std::sync::Arc<glow::Context>>,\n\n    /// The `get_proc_address` wrapper of underlying GL context\n    #[cfg(feature = \"glow\")]\n    pub get_proc_address: Option<&'s dyn Fn(&std::ffi::CStr) -> *const std::ffi::c_void>,\n\n    /// The underlying WGPU render state.\n    ///\n    /// Only available when compiling with the `wgpu` feature and using [`Renderer::Wgpu`].\n    ///\n    /// Can be used to manage GPU resources for custom rendering with WGPU using [`egui::PaintCallback`]s.\n    #[cfg(feature = \"wgpu\")]\n    pub wgpu_render_state: Option<egui_wgpu::RenderState>,\n\n    /// Raw platform window handle\n    #[cfg(not(target_arch = \"wasm32\"))]\n    pub(crate) raw_window_handle: Result<RawWindowHandle, HandleError>,\n\n    /// Raw platform display handle for window\n    #[cfg(not(target_arch = \"wasm32\"))]\n    pub(crate) raw_display_handle: Result<RawDisplayHandle, HandleError>,\n}\n\n#[allow(unsafe_code)]\n#[cfg(not(target_arch = \"wasm32\"))]\nimpl HasWindowHandle for CreationContext<'_> {\n    fn window_handle(&self) -> Result<WindowHandle<'_>, HandleError> {\n        // Safety: the lifetime is correct.\n        unsafe { Ok(WindowHandle::borrow_raw(self.raw_window_handle.clone()?)) }\n    }\n}\n\n#[allow(unsafe_code)]\n#[cfg(not(target_arch = \"wasm32\"))]\nimpl HasDisplayHandle for CreationContext<'_> {\n    fn display_handle(&self) -> Result<DisplayHandle<'_>, HandleError> {\n        // Safety: the lifetime is correct.\n        unsafe { Ok(DisplayHandle::borrow_raw(self.raw_display_handle.clone()?)) }\n    }\n}\n\nimpl CreationContext<'_> {\n    /// Create a new empty [CreationContext] for testing [App]s in kittest.\n    #[doc(hidden)]\n    pub fn _new_kittest(egui_ctx: egui::Context) -> Self {\n        Self {\n            egui_ctx,\n            integration_info: IntegrationInfo::mock(),\n            storage: None,\n            #[cfg(feature = \"glow\")]\n            gl: None,\n            #[cfg(feature = \"glow\")]\n            get_proc_address: None,\n            #[cfg(feature = \"wgpu\")]\n            wgpu_render_state: None,\n            #[cfg(not(target_arch = \"wasm32\"))]\n            raw_window_handle: Err(HandleError::NotSupported),\n            #[cfg(not(target_arch = \"wasm32\"))]\n            raw_display_handle: Err(HandleError::NotSupported),\n        }\n    }\n}\n\n// ----------------------------------------------------------------------------\n\n/// Implement this trait to write apps that can be compiled for both web/wasm and desktop/native using [`eframe`](https://github.com/emilk/egui/tree/master/crates/eframe).\npub trait App {\n    /// Called each time the UI needs repainting, which may be many times per second.\n    ///\n    /// Put your widgets into a [`egui::SidePanel`], [`egui::TopBottomPanel`], [`egui::CentralPanel`], [`egui::Window`] or [`egui::Area`].\n",
+    "total_lines": 908
+  },
+  "summary": "epi.rs: lines 41–140 of 908 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 100,
+    "total": 908,
+    "next_offset": 140
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Dcimi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\eframe-0.31.1\\src\\epi.rs"
+    }
+  ],
+  "links": []
+}

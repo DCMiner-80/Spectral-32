@@ -1,0 +1,54 @@
+{
+  "id": "ev_59587643a8fdb4dcbda99698905ea619eb77c430eba48cd7210d855b9499c870",
+  "subject": {
+    "kind": "script",
+    "sha256": "1eb3834006ab081aa04220aca41b09626e73de183f560dc75e2bb16428b41f2f",
+    "name": "index.html"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 80,
+    "offset": 200,
+    "path": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\index.html"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 224121,
+    "lines": 80,
+    "more": true,
+    "offset": 200,
+    "path": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\index.html",
+    "replaced_sequences": 0,
+    "text": "  loaderReply: 2000, loaderWrite: 6000, loaderEnd: 700,\n  enterEvery: 30,        // gap between \"enter update mode\" frames (the gap that worked on this radio)\n  look: 8000,            // first look for a radio that is already on\n  find: 150000,          // waiting for the radio to be turned on\n  listen: 8000,          // waiting for the program to say it is ready\n  listenStep: 200,\n  capture: 900000,       // recording key presses: stops by itself after this long\n  quiet: 9000            // no sign of life for this long: say so\n};\n\nfunction ascii(s) { return Uint8Array.from(s, c => c.charCodeAt(0)); }\nfunction hex(bytes) { return Array.from(bytes, b => b.toString(16).padStart(2, \"0\")).join(\" \"); }\nfunction hex32(v) { return \"0x\" + (v >>> 0).toString(16).padStart(8, \"0\"); }\nfunction sleep(ms) { return new Promise(r => setTimeout(r, ms)); }\n\nfunction crc16(bytes) {\n  let crc = 0;\n  for (const b of bytes) {\n    crc ^= b << 8;\n    for (let i = 0; i < 8; i++) crc = (crc & 0x8000) ? ((crc << 1) ^ 0x1021) & 0xFFFF : (crc << 1) & 0xFFFF;\n  }\n  return crc;\n}\n\nfunction b64(bytes) {\n  let s = \"\";\n  for (let i = 0; i < bytes.length; i += 0x8000) s += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));\n  return btoa(s);\n}\n\nfunction unb64(s) { return Uint8Array.from(atob(s), c => c.charCodeAt(0)); }\n\n// ---------------------------------------------------------------------------\n// The channel list picked on this page, written into the image before it is sent.\n// ---------------------------------------------------------------------------\nconst PATCHES = [];                       // { magic, bytes }: each replaces the table that starts with `magic`\nconst STD_TONES = [670,693,719,744,770,797,825,854,885,915,948,974,1000,1035,1072,1109,1148,1188,1230,1273,1318,1365,1413,1462,1514,1567,1598,1622,1655,1679,1713,1738,1773,1799,1835,1862,1899,1928,1966,1995,2035,2065,2107,2181,2257,2291,2336,2418,2503,2541];\nconst CH_MAX = 128, CH_BYTES = 28;\n\nfunction findMagic(img, magic) {\n  let at = -1;\n  for (let i = 0; i + 4 <= img.length; i += 4)\n    if (img[i] === magic.charCodeAt(0) && img[i + 1] === magic.charCodeAt(1) && img[i + 2] === magic.charCodeAt(2) && img[i + 3] === magic.charCodeAt(3)) {\n      if (at >= 0) return -1;             // must be there exactly once\n      at = i;\n    }\n  return at;\n}\nfunction applyPatches(img) {\n  for (const p of PATCHES) {\n    const at = findMagic(img, p.magic);\n    if (at < 0 || at + p.bytes.length > img.length) throw new Error(\"IMAGE_BAD\");\n    let b = p.bytes;\n    if (p.magic === \"RPTB\" && b.length > 8 + RP_MAX * RP_BYTES) {   // 8.4c: a list saved by an older page (320 places) never runs past the table\n      b = b.slice(0, 8 + RP_MAX * RP_BYTES);\n      new DataView(b.buffer).setUint32(4, RP_MAX, true);\n    }\n    img.set(b, at);\n  }\n  return img;\n}\nfunction setPatch(magic, bytes) {\n  const i = PATCHES.findIndex(p => p.magic === magic);\n  if (i >= 0) PATCHES.splice(i, 1);\n  if (bytes) PATCHES.push({ magic, bytes });\n}\n\nfunction parseCsv(text) {\n  const rows = []; let row = [], cell = \"\", q = false;\n  for (let i = 0; i < text.length; i++) {\n    const c = text[i];\n    if (q) { if (c === '\"') { if (text[i + 1] === '\"') { cell += '\"'; i++; } else q = false; } else cell += c; }\n    else if (c === '\"') q = true;\n    else if (c === \",\") { row.push(cell); cell = \"\"; }\n    else if (c === \"\\n\" || c === \"\\r\") { if (c === \"\\r\" && text[i + 1] === \"\\n\") i++; row.push(cell); cell = \"\"; if (row.length > 1 || row[0] !== \"\") rows.push(row); row = []; }\n    else cell += c;\n  }\n  if (cell !== \"\" || row.length) { row.push(cell); rows.push(row); }\n  if (!rows.length) return [];\n  const head = rows[0];\n",
+    "total_lines": 864
+  },
+  "summary": "index.html: lines 201–280 of 864 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 80,
+    "total": 864,
+    "next_offset": 280
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\index.html"
+    }
+  ],
+  "links": []
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ev_ed201f3f52f3aa82d953bc0c32ea0dee2519b73bb5a3c270abef387fb7ea83b2",
+  "subject": {
+    "kind": "raw-binary",
+    "sha256": "70d8f96955522fc78226e72eff444682b2d0d9102a1599a7993815beb809cc5f",
+    "name": "wavex-uv32-9.0.bin"
+  },
+  "operation": "native_function_find",
+  "params": {
+    "address": "0x0801715e"
+  },
+  "result": {
+    "address": "0x801715e",
+    "function": null,
+    "reason": "not inside any discovered function"
+  },
+  "summary": "0x801715e isn't inside a known function.",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "not_found",
+      "message": "the address may be in code the engine didn't discover (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x801715e"
+    }
+  ],
+  "links": []
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ev_06eada8449125dcc4d6a9ece2d1e7cec67c682c1e5794e9c1533d404cf0289de",
+  "subject": {
+    "kind": "script",
+    "sha256": "1eb3834006ab081aa04220aca41b09626e73de183f560dc75e2bb16428b41f2f",
+    "name": "index.html"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 100,
+    "offset": 400,
+    "path": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\index.html"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 224121,
+    "lines": 100,
+    "more": true,
+    "offset": 400,
+    "path": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\index.html",
+    "replaced_sequences": 0,
+    "text": "        await sleep(20);\n        if (this.closed) break;\n        try { this.reader = this.port.readable.getReader(); } catch (e2) { this.err = e; break; }\n      }\n    }\n    this._wake();\n  }\n  _wake() { const w = this.waiters; this.waiters = []; for (const f of w) f(); }\n  _wait(ms) {\n    return new Promise(res => {\n      let done = false;\n      const fin = () => { if (!done) { done = true; clearTimeout(t); res(); } };\n      const t = setTimeout(fin, ms);\n      this.waiters.push(fin);\n    });\n  }\n  // Up to n bytes; returns fewer if the timeout passes first.\n  async read(n, timeoutMs) {\n    const deadline = performance.now() + timeoutMs;\n    while (this.buf.length < n) {\n      if (this.err) throw this.err;\n      const left = deadline - performance.now();\n      if (left <= 0) break;\n      await this._wait(left);\n    }\n    if (this.err) throw this.err;\n    return Uint8Array.from(this.buf.splice(0, Math.min(n, this.buf.length)));\n  }\n  // Everything that arrives: waits firstMs for the first byte, then until idleMs of silence.\n  async readUntilIdle(firstMs, idleMs, maxBytes) {\n    const first = await this.read(1, firstMs);\n    if (!first.length) return first;\n    const out = Array.from(first);\n    while (out.length < maxBytes) {\n      const more = await this.read(1, idleMs);\n      if (!more.length) break;\n      out.push(more[0]);\n      out.push(...this.buf.splice(0, Math.min(this.buf.length, maxBytes - out.length)));\n    }\n    return Uint8Array.from(out);\n  }\n  takeAll() { return Uint8Array.from(this.buf.splice(0)); }\n  async drain(ms) { await sleep(ms); return this.takeAll(); }\n  async write(bytes) {\n    if (this.err) throw this.err;\n    await this.writer.write(bytes instanceof Uint8Array ? bytes : Uint8Array.from(bytes));\n  }\n  async close() {\n    this.closed = true;\n    try { await this.reader.cancel(); } catch (e) {}\n    try { await this.pump; } catch (e) {}\n    try { this.reader.releaseLock(); } catch (e) {}\n    try { this.writer.releaseLock(); } catch (e) {}\n    try { await this.port.close(); } catch (e) {}\n  }\n}\n\n\n// ---------------------------------------------------------------------------\n\n// ---------------------------------------------------------------------------\n// Results, collected for the file the user can send back.\n// ---------------------------------------------------------------------------\nconst result = {\n  tool: \"uv32-fw\", version: 85, started: new Date().toISOString(),\n  userAgent: (typeof navigator !== \"undefined\" && navigator.userAgent) || \"\",\n  program: { bytes: PROGRAM.len, sha256: PROGRAM.sha256 },\n  entry: null, blocks: 0, lines: [], events: [], presses: 0, heardBytes: 0, firstHeard: \"\", afterSilence: null, failures: [], verdict: null, log: []\n};\nlet ui = { log() {}, progress() {}, say() {}, ask() {}, ready() {} };\nlet verbose = true;\n\nfunction log(msg) {\n  const line = new Date().toISOString().slice(11, 23) + \"  \" + msg;\n  result.log.push(line);\n  ui.log(line);\n}\n\nconst LOADER_ERRORS = { 0xE1: \"damaged or wrong-sized frame\", 0xE2: \"block out of order\", 0xE3: \"storing the block failed\", 0xE5: \"command not accepted now\" };\n\nfunction packFrame(cmd, arg, data) {\n  const body = Uint8Array.from([cmd, arg, (data.length >> 8) & 0xFF, data.length & 0xFF, ...data]);\n  const crc = crc16(body);\n  return Uint8Array.from([0xAA, ...body, crc >> 8, crc & 0xFF, 0xEF]);\n}\n\n// One answer from the loader: always eight bytes, AA cmd status 00 00 crc crc EF.\nasync function readLoaderFrame(link, timeoutMs) {\n  const deadline = performance.now() + timeoutMs;\n  const seen = [];\n  for (;;) {\n    const left = deadline - performance.now();\n    if (left <= 0) return { kind: seen.length ? \"garbage\" : \"timeout\", raw: Uint8Array.from(seen) };\n    const b = await link.read(1, left);\n    if (!b.length) continue;\n    seen.push(b[0]);\n    if (b[0] === 0xAA) break;\n  }\n  const rest = await link.read(7, Math.max(100, deadline - performance.now()));\n  seen.push(...rest);\n",
+    "total_lines": 864
+  },
+  "summary": "index.html: lines 401–500 of 864 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 100,
+    "total": 864,
+    "next_offset": 500
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\index.html"
+    }
+  ],
+  "links": []
+}

@@ -1,0 +1,50 @@
+{
+  "id": "ev_6313bee35150e49d8afd58b95e948114f6d978250ffada4dc4566f0664aad905",
+  "subject": {
+    "kind": "raw-binary",
+    "sha256": "70d8f96955522fc78226e72eff444682b2d0d9102a1599a7993815beb809cc5f",
+    "name": "wavex-uv32-9.0.bin"
+  },
+  "operation": "native_functions_list",
+  "params": {
+    "limit": 5000,
+    "offset": 0
+  },
+  "result": {
+    "functions": [
+      {
+        "address": "0x8001000",
+        "blocks": 1,
+        "found_by": "entry_point",
+        "instructions": 26,
+        "name": "entry",
+        "name_source": "entry_point",
+        "size": 104,
+        "thunk_of": null
+      }
+    ],
+    "total": 1
+  },
+  "summary": "1 functions (showing 1).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "static_analysis_only",
+      "message": "functions reached only through computed pointers or at run time may be missing; absence is not proof"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [],
+  "links": []
+}

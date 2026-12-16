@@ -1,0 +1,53 @@
+{
+  "id": "ev_3ef6786e70a821d066e2a39799cee662ddbdbbd506dcf57dbfad5a4b84ba880c",
+  "subject": {
+    "kind": "raw-binary",
+    "sha256": "70d8f96955522fc78226e72eff444682b2d0d9102a1599a7993815beb809cc5f",
+    "name": "wavex-uv32-9.0.bin"
+  },
+  "operation": "core_evidence_browse",
+  "params": {
+    "show": {
+      "kind": "part",
+      "name": "entry"
+    },
+    "source": {
+      "evidence_id": "ev_b7ac0b73b83c4a9616c38c3ecfe31607a3c9e7d1270253885a93958f0d2a6fac",
+      "kind": "saved"
+    }
+  },
+  "result": {
+    "coverage": {
+      "at_end": true,
+      "examined": 1,
+      "next_offset": null,
+      "status": "all-in-view",
+      "total": 1
+    },
+    "from_evidence": "ev_b7ac0b73b83c4a9616c38c3ecfe31607a3c9e7d1270253885a93958f0d2a6fac",
+    "from_tool": "native_function_pseudocode",
+    "shown": {
+      "part": "entry",
+      "value": "0x80010f9"
+    }
+  },
+  "summary": "Part of native_function_pseudocode evidence (all-in-view).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [],
+  "links": [
+    "ev_b7ac0b73b83c4a9616c38c3ecfe31607a3c9e7d1270253885a93958f0d2a6fac"
+  ]
+}

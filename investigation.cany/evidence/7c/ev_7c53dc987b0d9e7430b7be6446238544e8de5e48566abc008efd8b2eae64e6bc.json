@@ -1,0 +1,53 @@
+{
+  "id": "ev_7c53dc987b0d9e7430b7be6446238544e8de5e48566abc008efd8b2eae64e6bc",
+  "subject": {
+    "kind": "text",
+    "sha256": "cc665f12ce5963406faeeef6db811ddcfae3939bcf9b14d59121f455d78778d4",
+    "name": "BLUETOOTH.md"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 180,
+    "offset": 0,
+    "path": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\docs\\BLUETOOTH.md"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 3490,
+    "lines": 74,
+    "more": false,
+    "offset": 0,
+    "path": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\docs\\BLUETOOTH.md",
+    "replaced_sequences": 0,
+    "text": "# Bluetooth protocol\n\nThe UV-32's Bluetooth module is a BLE serial bridge. WaveX talks to it on the processor's serial port; the [Link app](../link.html) talks to it with Web Bluetooth. You can write your own client in anything that speaks BLE.\n\n## BLE side\n\n- Service `FFE0`. Characteristics: `FFE1` (read / write / write-without-response / notify): the serial data; `FF31` (write); `FFE2` (read).\n- Subscribe to notifications on `FFE1`, write commands to `FFE1`. Some modules answer on a different characteristic; the Link app listens on every notify characteristic and probes which one accepts writes.\n- Writes of up to 20 bytes are safe.\n\n## Serial side (inside the radio)\n\n- Module UART on PB6/PB7, **9600 baud 8N1** on the units seen so far. WaveX tries 9600, 4800, 2400, 19200, 14400, 38400, 57600, 28800, 115200, 230400 in turn until it sees two sensible command lines, then keeps that speed until power-off.\n- The module's link pin (PA14) goes high while a phone/PC is connected.\n\n## Commands (text lines, `\\n` terminated)\n\n| Send | Reply / effect |\n|---|---|\n| `?` | `#UV32 fw 9.0 Bluetooth` (the version the radio runs) |\n| `S` | one status line (see below) |\n| `N<name>` | rename the module, `OK` |\n| `F<hz>` | tune the VFO to that frequency in Hz, `OK` / `ERR` |\n| `T<text>` | send a TEXT message over the air; later `K` (delivered) or `X` (not delivered) |\n| `K<code>` | press a key (codes below), `OK` |\n| `G<index>` | go to channel (0-based), `OK` |\n| `C<start>` | channel list from `start`, 5 per page |\n| `U<len>,<crc32 hex>` | start a firmware update (see below) |\n| `L` | 8.5: open the link with the website, `OK`. From then on the radio speaks the binary frames described in [HARDWARE.md](HARDWARE.md) (hello, read, erase, write, finish) until the finish command or Back on the radio. Only from the home screen. |\n\nThe radio also sends on its own:\n\n- `S;…` status about every half second while linked\n- `R<text>` a TEXT message that arrived over the air\n\n### Status line\n\n```\nS;hz;name;bars;open;tx;bat%;lat,lon;mode;chan;level;sql;scan;dual;screen\n```\n\n`mode` is `C` channel, `V` VFO or `F` FM broadcast; `chan` is 1-based; `level` is the raw signal reading; `open`, `tx`, `scan`, `dual` are 0/1; `screen` is which screen is up (0 = home).\n\n### Channel lines\n\n```\nc;index;number;hz;name;flags\nc;more;next_start        (another page follows)\nc;end\n```\n\n### Key codes\n\n| Code | Key | Code | Key |\n|---|---|---|---|\n| 0 | back | 10 | 8 |\n| 1 | OK | 11 | 0 |\n| 4 | 3 | 12 | 1 |\n| 5 | 6 | 13 | 4 |\n| 6 | 9 | 14 | 7 |\n| 7 | # | 15 | * |\n| 8 | 2 | 16 | up |\n| 9 | 5 | 17 | down |\n| 18 | P2 | 19 | P1 |\n\n## Firmware update\n\n1. Send `U<length>,<crc32 of the whole image, hex>`. Refused unless the speed is settled, the image is 4 KB–120 KB, and the battery is at least 6 bars.\n2. The radio replies `OK`, shows the update screen and asks for pages: `N` + 3 hex digits (page number).\n3. Answer each request with: `A5 5A`, page number (2 bytes, little-endian), 1024 bytes of image (pad the last page with `FF`), CRC32 of those 1024 bytes (4 bytes, little-endian). CRC32 is the usual zlib/PNG one.\n4. A bad frame is simply asked for again.\n5. After the last page the radio checks the whole image: `D` = done, it restarts into the new firmware; `E` = mismatch, it starts again from page 0.\n\nPage 0 is erased first and written last, so if the update stops half way the loader sees no valid program and waits for the cable. Pages below `0x08001000` (the loader) are never erased.\n",
+    "total_lines": 74
+  },
+  "summary": "BLUETOOTH.md: lines 1–74 of 74 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 74,
+    "total": 74
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\docs\\BLUETOOTH.md"
+    }
+  ],
+  "links": []
+}

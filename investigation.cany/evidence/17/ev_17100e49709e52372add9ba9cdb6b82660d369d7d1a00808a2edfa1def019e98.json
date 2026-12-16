@@ -1,0 +1,62 @@
+{
+  "id": "ev_17100e49709e52372add9ba9cdb6b82660d369d7d1a00808a2edfa1def019e98",
+  "subject": {
+    "kind": "raw-binary",
+    "sha256": "70d8f96955522fc78226e72eff444682b2d0d9102a1599a7993815beb809cc5f",
+    "name": "wavex-uv32-9.0.bin"
+  },
+  "operation": "native_address_show",
+  "params": {
+    "address": "0x8001000"
+  },
+  "result": {
+    "address": "0x8001000",
+    "bookmarks": {
+      "reason": "not bookmarked",
+      "remediation": "Bookmark it with native_bookmark_add.",
+      "state": "unavailable"
+    },
+    "comment": {
+      "reason": "no comment here",
+      "remediation": "Add one with native_comment_write.",
+      "state": "unavailable"
+    },
+    "function": {
+      "state": "available",
+      "value": {
+        "entry": "0x8001000",
+        "name": "entry",
+        "offset": 0
+      }
+    },
+    "inline_comment": {
+      "reason": "no inline comment here",
+      "remediation": "Add one with native_inline_comment_write.",
+      "state": "unavailable"
+    },
+    "name": {
+      "state": "available",
+      "value": "entry"
+    }
+  },
+  "summary": "Context for entry.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x8001000"
+    }
+  ],
+  "links": []
+}

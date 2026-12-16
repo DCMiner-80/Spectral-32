@@ -1,0 +1,93 @@
+{
+  "id": "ev_1a9a83605e6e12e508f44324130af42ea14d49c83fa5e7e952b5bd0f0b510a87",
+  "subject": {
+    "kind": "script",
+    "sha256": "d8aefd4104920d1f17cfd92f928005a791ca54a227de2d672b665e3c9846a216",
+    "name": "link.html"
+  },
+  "operation": "core_evidence_browse",
+  "params": {
+    "show": {
+      "kind": "summary"
+    },
+    "source": {
+      "evidence_id": "ev_86782c70109c0aee14f19347dfe43ec1af7f1f791c787d172cbd4a8cbdecac54",
+      "kind": "saved"
+    }
+  },
+  "result": {
+    "coverage": {
+      "at_end": true,
+      "examined": 1,
+      "next_offset": null,
+      "status": "all-in-view",
+      "total": 1
+    },
+    "from_evidence": "ev_86782c70109c0aee14f19347dfe43ec1af7f1f791c787d172cbd4a8cbdecac54",
+    "from_tool": "js_app_map",
+    "shown": {
+      "carries_target_content": false,
+      "confidence": "derived",
+      "coverage": {
+        "examined": 1,
+        "status": "complete",
+        "total": 1
+      },
+      "evidence_id": "ev_86782c70109c0aee14f19347dfe43ec1af7f1f791c787d172cbd4a8cbdecac54",
+      "limitations": [
+        {
+          "code": "static_only",
+          "message": "Static reading only: code built at run time (eval, computed requires, remote content) is invisible; IPC pairs need literal channel names."
+        }
+      ],
+      "lists": {
+        "api_operations": 0,
+        "bundlers": 0,
+        "edges": 375,
+        "effects": 1,
+        "endpoints": 1,
+        "exposed": 0,
+        "ipc": 0,
+        "limitations": 0,
+        "modules": 2,
+        "native_modules": 0,
+        "nodes": 137,
+        "pages": 1,
+        "preloads": 0,
+        "renderers": 0,
+        "routes": 0,
+        "source_maps": 0,
+        "storage": 2,
+        "vendors": 0,
+        "windows": 0,
+        "workers": 0
+      },
+      "operation": "js_app_map",
+      "subject": {
+        "kind": "script",
+        "name": "link.html",
+        "sha256": "d8aefd4104920d1f17cfd92f928005a791ca54a227de2d672b665e3c9846a216"
+      },
+      "summary": "Web app link.html: 2 source files, 0 IPC channel(s) (0 paired), 0 window(s), 0 endpoint(s), 0 route(s)."
+    }
+  },
+  "summary": "Part of js_app_map evidence (all-in-view).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [],
+  "links": [
+    "ev_86782c70109c0aee14f19347dfe43ec1af7f1f791c787d172cbd4a8cbdecac54"
+  ]
+}

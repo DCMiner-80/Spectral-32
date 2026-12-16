@@ -1,0 +1,54 @@
+{
+  "id": "ev_cd960fbc2109f514a941c9c74fb6f1d5937323a8410c361f18ad5f2e2963139b",
+  "subject": {
+    "kind": "text",
+    "sha256": "c6685a9e320715b00124d66eb5e9be088cf1f165678e832a86459f0026d215e9",
+    "name": "macos.rs"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 70,
+    "offset": 430,
+    "path": "C:\\Users\\Dcimi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\winit-0.30.13\\src\\platform\\macos.rs"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 18909,
+    "lines": 70,
+    "more": true,
+    "offset": 430,
+    "path": "C:\\Users\\Dcimi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\winit-0.30.13\\src\\platform\\macos.rs",
+    "replaced_sequences": 0,
+    "text": "    /// Used to prevent the application from automatically activating when launched if\n    /// another application is already active.\n    ///\n    /// The default behavior is to ignore other applications and activate when launched.\n    fn with_activate_ignoring_other_apps(&mut self, ignore: bool) -> &mut Self;\n}\n\nimpl<T> EventLoopBuilderExtMacOS for EventLoopBuilder<T> {\n    #[inline]\n    fn with_activation_policy(&mut self, activation_policy: ActivationPolicy) -> &mut Self {\n        self.platform_specific.activation_policy = Some(activation_policy);\n        self\n    }\n\n    #[inline]\n    fn with_default_menu(&mut self, enable: bool) -> &mut Self {\n        self.platform_specific.default_menu = enable;\n        self\n    }\n\n    #[inline]\n    fn with_activate_ignoring_other_apps(&mut self, ignore: bool) -> &mut Self {\n        self.platform_specific.activate_ignoring_other_apps = ignore;\n        self\n    }\n}\n\n/// Additional methods on [`MonitorHandle`] that are specific to MacOS.\npub trait MonitorHandleExtMacOS {\n    /// Returns the identifier of the monitor for Cocoa.\n    fn native_id(&self) -> u32;\n    /// Returns a pointer to the NSScreen representing this monitor.\n    fn ns_screen(&self) -> Option<*mut c_void>;\n}\n\nimpl MonitorHandleExtMacOS for MonitorHandle {\n    #[inline]\n    fn native_id(&self) -> u32 {\n        self.inner.native_identifier()\n    }\n\n    fn ns_screen(&self) -> Option<*mut c_void> {\n        // SAFETY: We only use the marker to get a pointer\n        let mtm = unsafe { objc2_foundation::MainThreadMarker::new_unchecked() };\n        self.inner.ns_screen(mtm).map(|s| objc2::rc::Retained::as_ptr(&s) as _)\n    }\n}\n\n/// Additional methods on [`ActiveEventLoop`] that are specific to macOS.\npub trait ActiveEventLoopExtMacOS {\n    /// Hide the entire application. In most applications this is typically triggered with\n    /// Command-H.\n    fn hide_application(&self);\n    /// Hide the other applications. In most applications this is typically triggered with\n    /// Command+Option-H.\n    fn hide_other_applications(&self);\n    /// Set whether the system can automatically organize windows into tabs.\n    ///\n    /// <https://developer.apple.com/documentation/appkit/nswindow/1646657-allowsautomaticwindowtabbing>\n    fn set_allows_automatic_window_tabbing(&self, enabled: bool);\n    /// Returns whether the system can automatically organize windows into tabs.\n    fn allows_automatic_window_tabbing(&self) -> bool;\n}\n\nimpl ActiveEventLoopExtMacOS for ActiveEventLoop {\n    fn hide_application(&self) {\n        self.p.hide_application()\n    }\n\n    fn hide_other_applications(&self) {\n",
+    "total_lines": 531
+  },
+  "summary": "macos.rs: lines 431–500 of 531 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 70,
+    "total": 531,
+    "next_offset": 500
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Dcimi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\winit-0.30.13\\src\\platform\\macos.rs"
+    }
+  ],
+  "links": []
+}

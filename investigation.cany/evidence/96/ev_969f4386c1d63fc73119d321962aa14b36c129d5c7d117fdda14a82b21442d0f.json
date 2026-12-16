@@ -1,0 +1,53 @@
+{
+  "id": "ev_969f4386c1d63fc73119d321962aa14b36c129d5c7d117fdda14a82b21442d0f",
+  "subject": {
+    "kind": "text",
+    "sha256": "f381e314acd94b4c9c89ca6682b4b8379edb9cd2d473e00407c72ce6c1a1da74",
+    "name": "HARDWARE.md"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 120,
+    "offset": 70,
+    "path": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-2930a2338c708dbc\\wavex-uv32-9.0\\docs\\HARDWARE.md"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 11618,
+    "lines": 51,
+    "more": false,
+    "offset": 70,
+    "path": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-2930a2338c708dbc\\wavex-uv32-9.0\\docs\\HARDWARE.md",
+    "replaced_sequences": 0,
+    "text": "- `R` read (8.5): the data is the count (2 bytes, high byte first, 1 to 256). An address below `200000` reads the memory chip; `801000`–`81FFFF` reads the program and its saved pages. Answer: `06`, the bytes, their CRC-16 (high byte first).\n- `E` erases the 4 KB sector at the address. `W` writes up to 256 bytes inside one 256-byte page; the radio reads them back and compares.\n- `T` (8.5): choose the colour theme, data one byte 0 to 5 (5 = Studio).\n- `Q` finishes. The radio restarts if anything was changed (8.4: it takes up the new list and leaves the loader).\n- Answers: `06` done, or `15` and a reason: `C` bad CRC, `A` address not allowed, `T` the chip did not finish in time, `V` the read-back differs, `F` unknown command.\n- **What can be written:** 8.5 allows `E` and `W` only in `0x180000`–`0x1FFFFF` (8.4: only the channel list). The factory's data, the Heard log and the program cannot be written through the link.\n- The website writes a block's head last, so a transfer that stops half-way leaves no valid block. Before its first write to an area it reads the area's first bytes and asks before overwriting anything that is neither empty nor WaveX's own.\n\n## Screen\n\n- 240 × 320 portrait, ST7789-type controller, 8-bit parallel bus.\n- D0–D7 = PB8–PB15, CS = PC10, D/C = PC11, WR = PC12, RESET = PF6, backlight = PA4 (high = on). RGB565.\n\n## Keys\n\n- Columns PB2–PB5 (inputs, pull-ups, low = pressed); rows PB12–PB15 driven low one at a time (shared with the screen bus).\n- OK and Back connect a column straight to ground (PB3, PB2).\n- Talk button: PA10 low (shared with the cable's serial receive line: needs ~48 ms of low before it counts).\n- Side buttons: PD2 (upper), PF7 (lower). Knob: PC8 / PC9.\n\n## Radio\n\n- Radio chip register-compatible with the Beken BK4819 family, on a 3-wire bus: PC13 clock, PC14 data, PC15 select.\n- PC0 / PC3 receive paths, PC1 UHF / PC2 VHF transmit paths, PC4 speaker amplifier, PC6 red transmit lamp, PC7 receive lamp.\n- Useful registers: `0x30` power/mode, `0x38`/`0x39` frequency (10 Hz units), `0x43` receive filter (`0x3028` wide, `0x4048` narrow), `0x47` audio, `0x67` signal strength (the meter shows value/2 − 140 as dBm; not calibrated against a signal generator), `0x68` measured CTCSS (bit 15 clear = found, low 13 bits ≈ Hz × 20.65), `0x0C` status, `0x36` PA bias/gain.\n\n## Squelch, the way the factory program does it\n\n- The chip makes its own decision: bit 1 of register `0x0C` is set while a signal passes three tests at once. Strength (`0x67`) against `0x78` (open threshold in the high byte, close in the low byte), noise (`0x65`, low 7 bits) against `0x4F` (close threshold in the high byte, open in the low byte), and crackle (`0x63`) against `0x4D` / `0x4E`.\n- The factory program sets `0x78` for every frequency: open = `0x73` + squelch level − a band correction, close = open − 1. Corrections: 10 on 136–150 MHz, 8 on 150–155, 6 on 155–165, 4 on 165–170, 2 on 170–180, 30 on 400–450, 28 on 450–460, 26 on 460–470, 25 above 470. Below 130 MHz it is fixed at `0x726F`.\n- `0x4F` is `0x2827` on 130–180 MHz, `0x2928` from 400 MHz and `0x2F2E` elsewhere. `0x4D` / `0x4E` stay at `0xA015` / `0x5C10`.\n- The factory program opens after 5 positive looks in a row and closes after 10 negative ones. WaveX's Factory squelch type uses the same registers and decision, with 3 looks to open and 6 to close; the Classic type compares `0x67` with 78 + 12 × level and ignores the chip's decision.\n- Readings from one radio, for scale: an empty channel on 462 MHz gave strength 111, noise 45, crackle 48 (closed); a strong station on 162 MHz gave 178, 33, 3 (open). The values above were read out on one radio and may include its calibration.\n\n## FM broadcast\n\n- Separate FM chip on a 2-wire bus, PF4 data / PF5 clock, device byte `0x60`.\n- PA13 selects the audio: low = FM chip, high = radio chip.\n\n## GPS\n\n- Power: PB0 low = on. USART2 PA2/PA3, 9600 baud NMEA.\n\n## Bluetooth\n\n- BLE serial module. Power PC5 high = on. UART PB6/PB7 (AF0), 9600 baud. Link pin PA14 high when connected.\n- Service `FFE0`, data characteristic `FFE1`. See [BLUETOOTH.md](BLUETOOTH.md).\n\n## Battery\n\n- ADC channel 1 (PA1).\n",
+    "total_lines": 121
+  },
+  "summary": "HARDWARE.md: lines 71–121 of 121 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 51,
+    "total": 121
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-2930a2338c708dbc\\wavex-uv32-9.0\\docs\\HARDWARE.md"
+    }
+  ],
+  "links": []
+}

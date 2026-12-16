@@ -1,0 +1,540 @@
+{
+  "id": "ev_eb260fd899be8e364772c1ebc42779e55f5956661cf6a97986408c6d5d01c223",
+  "subject": {
+    "kind": "directory",
+    "sha256": "3ed1438aa626181364a1345d0c409a5aec4a7bdeba418047982c66ab622278ad",
+    "name": "craft-anything-extract-2930a2338c708dbc"
+  },
+  "operation": "core_archive_show",
+  "params": {
+    "if_tampered": true,
+    "limit": 1000,
+    "max_depth": 1,
+    "max_entries": 200000,
+    "max_total_bytes": 4294967296,
+    "offset": 0,
+    "path": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-2930a2338c708dbc"
+  },
+  "result": {
+    "by_kind": {
+      "binary": 15,
+      "directory": 10,
+      "html": 2,
+      "png": 10,
+      "text": 32
+    },
+    "containers": [],
+    "content_id": "inv_3ed1438aa626181364a1345d0c409a5aec4a7bdeba418047982c66ab622278ad",
+    "contradictions": [],
+    "entries": [
+      {
+        "depth": 0,
+        "kind": "directory",
+        "path": "wavex-uv32-9.0",
+        "size": 0
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "wavex-uv32-9.0/.gitattributes",
+        "sha256": "effea661bb9ca91781346a199a2f989cfc2b1665689ef1a4e1a125b7bcf260b4",
+        "size": 30
+      },
+      {
+        "depth": 0,
+        "kind": "directory",
+        "path": "wavex-uv32-9.0/.github",
+        "size": 0
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "wavex-uv32-9.0/.github/FUNDING.yml",
+        "sha256": "eb56f16a4467c5e5da10f466d9545d4fce740e5799322765d8db53dbcecf9352",
+        "size": 61
+      },
+      {
+        "depth": 0,
+        "kind": "directory",
+        "path": "wavex-uv32-9.0/.github/ISSUE_TEMPLATE",
+        "size": 0
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "wavex-uv32-9.0/.github/ISSUE_TEMPLATE/radio-report.md",
+        "sha256": "557105710cb51a4dbb4663435b672ac1234ab0524e2b87aa7efc86b432666ef4",
+        "size": 272
+      },
+      {
+        "depth": 0,
+        "kind": "directory",
+        "path": "wavex-uv32-9.0/.github/workflows",
+        "size": 0
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "wavex-uv32-9.0/.github/workflows/build.yml",
+        "sha256": "fb740ba49dcf0ea318d2dd369cd6ede66c11e038a5f5979bbfb7cf7b8b50ceff",
+        "size": 1106
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "wavex-uv32-9.0/.gitignore",
+        "sha256": "50ac204cde579f229c9c0664b12bee098f13f3ce4fe9b32e761f68f0e5289b44",
+        "size": 48
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "wavex-uv32-9.0/CHANGELOG.md",
+        "sha256": "9255a774ae3c6019738b7e6bad1046bd02bd067a94c3a58b2d67f7f438afe87c",
+        "size": 26670
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "wavex-uv32-9.0/LICENSE",
+        "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "size": 35149
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "wavex-uv32-9.0/README.md",
+        "sha256": "5c17b065c725a1b1fabc1629ad52b34e42d29a8f1e1c5a83982c46712b3ec33a",
+        "size": 13753
+      },
+      {
+        "depth": 0,
+        "kind": "directory",
+        "path": "wavex-uv32-9.0/assets",
+        "size": 0
+      },
+      {
+        "depth": 0,
+        "kind": "png",
+        "path": "wavex-uv32-9.0/assets/social-preview.png",
+        "sha256": "a7d74b25d3e55d9cdd73188dc96b0d22735c7d0cf1211c185dc75dce30fd3e84",
+        "size": 70038
+      },
+      {
+        "depth": 0,
+        "kind": "png",
+        "path": "wavex-uv32-9.0/assets/wavex-logo.png",
+        "sha256": "405217e60740cede79da1301abeef364eecb11ccc2ab76639cc473df544a5bd9",
+        "size": 14230
+      },
+      {
+        "depth": 0,
+        "kind": "directory",
+        "path": "wavex-uv32-9.0/docs",
+        "size": 0
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "wavex-uv32-9.0/docs/BLUETOOTH.md",
+        "sha256": "cc665f12ce5963406faeeef6db811ddcfae3939bcf9b14d59121f455d78778d4",
+        "size": 3490
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "wavex-uv32-9.0/docs/FEATURES.md",
+        "sha256": "d571877904ef8d283d81ffd487b536541fff348909397cf5aab0fe8d75c607b2",
+        "size": 13610
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "wavex-uv32-9.0/docs/HARDWARE.md",
+        "sha256": "f381e314acd94b4c9c89ca6682b4b8379edb9cd2d473e00407c72ce6c1a1da74",
+        "size": 11618
+      },
+      {
+        "depth": 0,
+        "kind": "directory",
+        "path": "wavex-uv32-9.0/firmware",
+        "size": 0
+      },
+      {
+        "depth": 0,
+        "kind": "binary",
+        "path": "wavex-uv32-9.0/firmware/wavex-uv32-6.8.bin",
+        "sha256": "186d139689857f31d84b3a18bdbe572ea99407d524aa1fc876e216c7915c332e",
+        "size": 119808
+      },
+      {
+        "depth": 0,
+        "kind": "binary",
+        "path": "wavex-uv32-9.0/firmware/wavex-uv32-7.3.bin",
+        "sha256": "d10e5eb543dd132189ea54a0bf5cbabb86c37f74fb1dfe7e761e513347bb3fb3",
+        "size": 113200
+      },
+      {
+        "depth": 0,
+        "kind": "binary",
+        "path": "wavex-uv32-9.0/firmware/wavex-uv32-7.4.bin",
+        "sha256": "2aa9a35e44536e768f7c578d30ef6d189bed298498eca8f00c62182810215a49",
+        "size": 115064
+      },
+      {
+        "depth": 0,
+        "kind": "binary",
+        "path": "wavex-uv32-9.0/firmware/wavex-uv32-8.0.bin",
+        "sha256": "d00b53249b27e8d330ae8a43cc27bde6ebbf359dc216b8d9ba830860e97eb655",
+        "size": 122692
+      },
+      {
+        "depth": 0,
+        "kind": "binary",
+        "path": "wavex-uv32-9.0/firmware/wavex-uv32-8.1.bin",
+        "sha256": "72bc9961c7e535052bf54190f23335ae2ae3ec94e7dbdc6cbb6cbfaf1492cb50",
+        "size": 122432
+      },
+      {
+        "depth": 0,
+        "kind": "binary",
+        "path": "wavex-uv32-9.0/firmware/wavex-uv32-8.2.bin",
+        "sha256": "6cfad3f6866252c463c5cc5032528ca9d6bf3bf57f5f902a2251df6bf18b7704",
+        "size": 122808
+      },
+      {
+        "depth": 0,
+        "kind": "binary",
+        "path": "wavex-uv32-9.0/firmware/wavex-uv32-8.3.bin",
+        "sha256": "c2aac9ff930b0c2ae1456d9f92b0eb35d8b8ed8e77c97dd7cd41117fd79746a6",
+        "size": 122824
+      },
+      {
+        "depth": 0,
+        "kind": "binary",
+        "path": "wavex-uv32-9.0/firmware/wavex-uv32-8.4.bin",
+        "sha256": "23a94297a831951d317cfec30f28f153057c6929eaf301b5a431d55ae9fc6203",
+        "size": 122748
+      },
+      {
+        "depth": 0,
+        "kind": "binary",
+        "path": "wavex-uv32-9.0/firmware/wavex-uv32-8.5.bin",
+        "sha256": "e74ebcc592a710d6c82e5277a5ec50a48d0cb588cb72a2da360d3cc047ccb747",
+        "size": 119504
+      },
+      {
+        "depth": 0,
+        "kind": "binary",
+        "path": "wavex-uv32-9.0/firmware/wavex-uv32-8.5a.bin",
+        "sha256": "d188f0e943af940cf9d1960589d80d354690f2de4e681b10112e5088f5b700f8",
+        "size": 120052
+      },
+      {
+        "depth": 0,
+        "kind": "binary",
+        "path": "wavex-uv32-9.0/firmware/wavex-uv32-8.5b.bin",
+        "sha256": "a22b878f21768dd4c381b7d9273518654555cd663a486c49d3a7f4aa444fed28",
+        "size": 114016
+      },
+      {
+        "depth": 0,
+        "kind": "binary",
+        "path": "wavex-uv32-9.0/firmware/wavex-uv32-8.5c.bin",
+        "sha256": "66839e2eadc56cd36cbb6ca4360af25607d931d104d75c5aafd8858d43e3aaa6",
+        "size": 115680
+      },
+      {
+        "depth": 0,
+        "kind": "binary",
+        "path": "wavex-uv32-9.0/firmware/wavex-uv32-8.5e.bin",
+        "sha256": "0f73640f3f676238fcf4d656e8ea9267e0bb501281e1670977867123f47282e5",
+        "size": 119972
+      },
+      {
+        "depth": 0,
+        "kind": "binary",
+        "path": "wavex-uv32-9.0/firmware/wavex-uv32-8.5f.bin",
+        "sha256": "2d960171dea8e3f1adaf80957c393ac3d5f6708af7b7476d7d6cbab33cf084ca",
+        "size": 120596
+      },
+      {
+        "depth": 0,
+        "kind": "binary",
+        "path": "wavex-uv32-9.0/firmware/wavex-uv32-9.0.bin",
+        "sha256": "70d8f96955522fc78226e72eff444682b2d0d9102a1599a7993815beb809cc5f",
+        "size": 122664
+      },
+      {
+        "depth": 0,
+        "kind": "html",
+        "path": "wavex-uv32-9.0/index.html",
+        "sha256": "1eb3834006ab081aa04220aca41b09626e73de183f560dc75e2bb16428b41f2f",
+        "size": 224121
+      },
+      {
+        "depth": 0,
+        "kind": "html",
+        "path": "wavex-uv32-9.0/link.html",
+        "sha256": "d8aefd4104920d1f17cfd92f928005a791ca54a227de2d672b665e3c9846a216",
+        "size": 76736
+      },
+      {
+        "depth": 0,
+        "kind": "directory",
+        "path": "wavex-uv32-9.0/screenshots",
+        "size": 0
+      },
+      {
+        "depth": 0,
+        "kind": "png",
+        "path": "wavex-uv32-9.0/screenshots/apps.png",
+        "sha256": "53f103147cd05c460e7fffb9461f7b0430cd6fe81c353dcb898194b2f4a90e9e",
+        "size": 7893
+      },
+      {
+        "depth": 0,
+        "kind": "png",
+        "path": "wavex-uv32-9.0/screenshots/auto-tone.png",
+        "sha256": "de04ababc639e0aa052d7dd98b1dc3079098333812a3ae7d18d2b968db477642",
+        "size": 7677
+      },
+      {
+        "depth": 0,
+        "kind": "png",
+        "path": "wavex-uv32-9.0/screenshots/banner.png",
+        "sha256": "524fd4478e6360b01ee714562a1c78273a44809603a83eb22c8e95177685cd7d",
+        "size": 150597
+      },
+      {
+        "depth": 0,
+        "kind": "png",
+        "path": "wavex-uv32-9.0/screenshots/fm-watch.png",
+        "sha256": "1bd87a8cb4643d1e2932702bc165e3227850a53474825a59cd14fc68a52f5912",
+        "size": 6199
+      },
+      {
+        "depth": 0,
+        "kind": "png",
+        "path": "wavex-uv32-9.0/screenshots/home.png",
+        "sha256": "51b0a53e2421c3ebb7ad2854a3f784b70df2548e4e6d150e92110649e27e397f",
+        "size": 7425
+      },
+      {
+        "depth": 0,
+        "kind": "png",
+        "path": "wavex-uv32-9.0/screenshots/repeaters.png",
+        "sha256": "3f7a94a9494760e53467620160b6af23a60536aa68057f198a5cd82a663af7bd",
+        "size": 11596
+      },
+      {
+        "depth": 0,
+        "kind": "png",
+        "path": "wavex-uv32-9.0/screenshots/settings.png",
+        "sha256": "c4c44188e741c9d4e9c08bcd51413ab0c17ef31442834608f0bbe349e20d0f37",
+        "size": 8688
+      },
+      {
+        "depth": 0,
+        "kind": "png",
+        "path": "wavex-uv32-9.0/screenshots/smeter.png",
+        "sha256": "17db7a08aee1612cd0bfea22ee4706980b1066faa5784283a79586d7c8b08be8",
+        "size": 7778
+      },
+      {
+        "depth": 0,
+        "kind": "directory",
+        "path": "wavex-uv32-9.0/src",
+        "size": 0
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "wavex-uv32-9.0/src/au_cb.h",
+        "sha256": "6038d6ea17bd6361177a3f41a18b3521df8a147b436e7a6e2c565cf5568dd49f",
+        "size": 1135
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "wavex-uv32-9.0/src/build.sh",
+        "sha256": "57b049e51c057173ef5ed25df208750f83a0ff4ec612bf517a13851f28e14ab1",
+        "size": 866
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "wavex-uv32-9.0/src/channels.csv",
+        "sha256": "9ac932864b23bc2d5cdcf76ad8b08ad2edb71d966dc0abb59572c220d6f51414",
+        "size": 2840
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "wavex-uv32-9.0/src/chans.h",
+        "sha256": "f8030320b6a07cf7af02f603ed606d9ea63c73bec14a025ddfeb1b37c26a9ffe",
+        "size": 4874
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "wavex-uv32-9.0/src/compact_fonts.py",
+        "sha256": "ed7fd17f2a58a0319011c398dd2f90ccf2800de3bfff846381c1d3c4e25b8eb3",
+        "size": 2699
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "wavex-uv32-9.0/src/fontfrq.h",
+        "sha256": "b9db2bae18b8b32eb0e24df3ee2af2ac8f50068ae1c35f7efba4654b1e9853e9",
+        "size": 5783
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "wavex-uv32-9.0/src/fonts.h",
+        "sha256": "d67d20f792b9020352709efbb94c0041020484e4db75806132494856c3db9075",
+        "size": 24505
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "wavex-uv32-9.0/src/gen_chans.py",
+        "sha256": "d642fe42575976083c9e14252fb7f2d20958ccf515cb9c0e8d054d56c7631a18",
+        "size": 2702
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "wavex-uv32-9.0/src/gen_fonts.py",
+        "sha256": "9b3a35a87595ef38214d1a9a66d622c0fbbd9ebbe1e6b186eafbff38a7050d77",
+        "size": 2103
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "wavex-uv32-9.0/src/icons.h",
+        "sha256": "3cda865564c086742d4405d5d7a2244573071cbdd72a185ca7c6d295ef295dd8",
+        "size": 3626
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "wavex-uv32-9.0/src/icons36.h",
+        "sha256": "0f4fb364d1d3f11e6f5c5cc019ddc9151adf19e22a527ed3182b35f0d61a57af",
+        "size": 13624
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "wavex-uv32-9.0/src/link.ld",
+        "sha256": "df6bc29603c94421c66187deca395e4177b135bffb58a918c50a7e25770e66bf",
+        "size": 873
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "wavex-uv32-9.0/src/logo.h",
+        "sha256": "f37b8b9194c32753e3842cf60c1b92084e87067b40247ded7740d5477997bac0",
+        "size": 2876
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "wavex-uv32-9.0/src/main.c",
+        "sha256": "3e5565f774c66dc927175baddc027499da4eb136a853270366d4d6717338572a",
+        "size": 464729
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "wavex-uv32-9.0/src/pager_app.h",
+        "sha256": "ed013b3c1402714ef79fa1e2c4b4e58cdfedf83dc5df851af2be84e345402d6a",
+        "size": 11512
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "wavex-uv32-9.0/src/pocsag_history.h",
+        "sha256": "ae6888bdbd90742874a30f6b478426a0b97a7cbaa434406f3ada937ee4a8df29",
+        "size": 920
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "wavex-uv32-9.0/src/pocsag_rx.h",
+        "sha256": "d1e9774bbc397922a4d0dcd92c1cb02cfd1f592a19f767674423ec3336c9c802",
+        "size": 3009
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "wavex-uv32-9.0/src/start.S",
+        "sha256": "83435331aa974776ff2ccd57b84360968638310f7543d5ed2fdf92366102b6c0",
+        "size": 646
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "wavex-uv32-9.0/src/t9dict.h",
+        "sha256": "eaedb8664f5d270c7d09a0972bfdc6447b7b0cf43937a266d4854ca2d5bb0d0e",
+        "size": 5518
+      },
+      {
+        "depth": 0,
+        "kind": "directory",
+        "path": "wavex-uv32-9.0/tests",
+        "size": 0
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "wavex-uv32-9.0/tests/test_au_cb.c",
+        "sha256": "6007a0f22a8adc1bbe964653dc3a99c51717381a42f1afef2d79221d1bd321af",
+        "size": 901
+      },
+      {
+        "depth": 0,
+        "kind": "text",
+        "path": "wavex-uv32-9.0/tests/test_pocsag_rx.c",
+        "sha256": "41c828c2996f042ec9d22602b4014c35dacce7bcdf256f080f43b425201a2095",
+        "size": 3480
+      }
+    ],
+    "entries_total": 69,
+    "files": 59,
+    "hashed_bytes": 3052066,
+    "path": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-2930a2338c708dbc",
+    "root": "craft-anything-extract-2930a2338c708dbc",
+    "root_kind": "directory",
+    "truncated": false,
+    "unopened_nested": 0
+  },
+  "summary": "craft-anything-extract-2930a2338c708dbc (directory) holds 59 files in 69 entries; 0 nested container(s).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "no_disk_images",
+      "message": "Disk images (DMG), installers (PKG/MSI) and compressed tarballs are listed as single files, not opened."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 69,
+    "total": 69
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-2930a2338c708dbc"
+    }
+  ],
+  "links": []
+}

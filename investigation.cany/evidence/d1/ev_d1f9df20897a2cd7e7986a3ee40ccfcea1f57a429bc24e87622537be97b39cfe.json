@@ -1,0 +1,54 @@
+{
+  "id": "ev_d1f9df20897a2cd7e7986a3ee40ccfcea1f57a429bc24e87622537be97b39cfe",
+  "subject": {
+    "kind": "text",
+    "sha256": "5c17b065c725a1b1fabc1629ad52b34e42d29a8f1e1c5a83982c46712b3ec33a",
+    "name": "README.md"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 70,
+    "offset": 0,
+    "path": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\README.md"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 13753,
+    "lines": 70,
+    "more": true,
+    "offset": 0,
+    "path": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\README.md",
+    "replaced_sequences": 0,
+    "text": "<div align=\"center\">\n\n<img src=\"assets/wavex-logo.png\" width=\"140\" alt=\"WaveX logo\">\n\n# WaveX — custom firmware for the Baofeng UV-32\n\n**A new operating system for a $30 handheld radio.** Typed repeater offsets, auto tone, FM radio that pauses when someone calls you, radio-to-radio texting, satellites, APRS, GPS, a spectrum scope, Bluetooth with a PC app, firmware updates over the air, and Pac-Man.\n\nFlash it from your browser. No software to install. The factory loader is never touched.\n\n[![Build](../../actions/workflows/build.yml/badge.svg)](../../actions/workflows/build.yml)\n![Version](https://img.shields.io/badge/firmware-9.0-2EB7FF)\n![Size](https://img.shields.io/badge/size-120%20of%20120%20KB-orange)\n![MCU](https://img.shields.io/badge/MCU-Cortex--M0%20FT32F072-blue)\n![License](https://img.shields.io/badge/license-GPL--3.0-green)\n![Views](https://komarev.com/ghpvc/?username=uv32-wavex-wavex-uv32&label=views&color=8a2be2)\n[![Discord](https://img.shields.io/badge/Discord-join%20the%20chat-5865F2?logo=discord&logoColor=white)](https://wavexradio.com/discord)\n[![Ko-fi](https://img.shields.io/badge/Ko--fi-buy%20us%20a%20coffee-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/wavexradio)\n\n**[🌐 wavexradio.com](https://wavexradio.com)** · **[⚡ Flash it now](https://uv32-wavex.github.io/wavex-uv32/)** · **[🛠 Build your radio](https://wavexradio.com/build)** · **[🔌 My radio](https://wavexradio.com/radio)** · **[🎨 Studio](https://wavexradio.com/studio)** · **[🔵 Bluetooth Link app](https://uv32-wavex.github.io/wavex-uv32/link.html)** · **[📖 Features](docs/FEATURES.md)** · **[🛠 Hardware notes](docs/HARDWARE.md)** · **[📺 YouTube](https://www.youtube.com/@WaveX-Radio)**\n\n**[▶ Watch the 2-minute video tour](https://www.youtube.com/watch?v=F-BQIUgBTlg)** · **[🎮 Try it in your browser](https://wavexradio.com/try)** · **[🩺 Radio check](https://wavexradio.com/check)** · **[💬 Discord](https://wavexradio.com/discord)** · **[☕ Support](https://ko-fi.com/wavexradio)**\n\n<img src=\"screenshots/banner.png\" alt=\"WaveX screens: home, apps, FM watch, auto tone, S-meter, settings\">\n\n</div>\n\n> [!CAUTION]\n> **One way only: there is no way back to the original Baofeng firmware.** No factory firmware file for the UV-32 is available to load back, and the radio cannot give a complete copy of its own. Once WaveX is on the radio it stays on WaveX (you can always load WaveX again, or a newer version). If you may ever want the original firmware back, **do not flash**.\n>\n> WaveX never writes the radio's first 4 KB (the update loader), so an interrupted flash can simply be repeated over the cable, but **you use this at your own risk**. Transmitting needs the right licence (amateur and/or GMRS). Read [Legal and safety](#legal-and-safety) before you key up.\n\n---\n\n## Why\n\nThe UV-32 has a big colour screen, GPS, Bluetooth, an FM broadcast chip and a capable radio chip, and the stock firmware uses very little of it. WaveX is written from scratch in C (no vendor code) for the radio's Cortex-M0, and squeezes everything into 120 KB.\n\n## Highlights\n\n| | |\n|---|---|\n| 🤫 **Squelch like the stock radio** | The radio chip decides from the signal *and* the noise, with the factory's own thresholds for each band. Level 1–3 stays quiet everywhere and the meter does not dance on noise. The older strength-only squelch is one setting away. |\n| 📡 **Nearest repeaters** | REPEAT lists the five repeaters closest to you by GPS, with offset, tone, distance and direction. OK tunes it in with offset and tone set. Send any repeater list that has coordinates from [wavexradio.com/repeaters](https://wavexradio.com/repeaters): up to 4000, no reflash. |\n| 🔁 **Repeaters, done right** | Hold **#** and type any offset (600, 5000, 1600 kHz…). Each channel keeps its own. On VFO the offset follows the band plan automatically (2 m ±600 kHz, 70 cm +5 MHz). **Hold Back** for reverse. |\n| 🎵 **Auto tone** | While you hear a repeater, WaveX reads the CTCSS tone it sends and uses it when you transmit. Shown as `A100.0` on screen. |\n| 📻 **FM watch** | Listen to FM radio; when someone talks on your other side (A/B), the music pauses, you hear them, and the music comes back when they stop. |\n| 💬 **TEXT** | Short messages radio-to-radio using the radio chip's built-in data modem, with delivery ticks, chat bubbles and a chime. |\n| 🛰 **Satellites** | [wavexradio.com/satellites](https://wavexradio.com/satellites) works out the passes for your location and sends them; the radio counts down, points you, follows Doppler, and transmits on the FM satellites' uplink with the right tone. |\n| 🔌 **My radio** | Plug in the cable and open [wavexradio.com/radio](https://wavexradio.com/radio): the radio answers by itself. Channels (up to 1000, with zones), repeaters, satellite passes, the Heard log and a backup, all without reflashing. Also over Bluetooth from a phone. |\n| 🎨 **Studio** | Your own start-up picture, every colour of the screen, your own start-up tune and roger beep, your call sign on the start-up screen, and what the side buttons do: [wavexradio.com/studio](https://wavexradio.com/studio). |\n| 🧭 **Find my group** | One key sends your GPS position as a TEXT; the other radios show how far and which way. |\n| 📍 **GPS, APRS, waypoints** | Position, speed, compass, US time zones with daylight saving, six saved waypoints with distance and direction, and an APRS position beacon (144.390 or your region's frequency). |\n| 📈 **Spectrum scope, signal hunter, range scanner** | See activity across a band, hunt a transmitter by signal strength, sweep a band and list what was found. |\n| 🔵 **Bluetooth + PC app** | Live S-meter, frequency and status on your PC, remote keypad, channel list, send and receive texts, and **firmware updates over Bluetooth**. Runs in Chrome; nothing to install. |\n| 📟 **CTCSS, DCS and MDC1200** | Separate receive and transmit tones or DCS codes, auto detect, MDC1200 caller ID and roger, DTMF decoding, squelch tail elimination. |\n| 🔋 **Everyday extras** | VOX, busy-channel lockout, talk timer, stopwatch and countdown timer, frequency counter, battery saver, scan groups with one-key skip, key lock, three power levels, 1750 Hz burst, NOAA weather alert (experimental). |\n| 🎮 **Games** | Pac-Man, Tetris, Snake and Flappy. On a radio. |\n\nFull list: **[docs/FEATURES.md](docs/FEATURES.md)**\n\n<div align=\"center\">\n<img src=\"screenshots/repeaters.png\" width=\"200\"> <img src=\"screenshots/fm-watch.png\" width=\"200\"> <img src=\"screenshots/smeter.png\" width=\"200\">\n</div>\n\n## Flash it in 2 minutes\n\nYou need: a UV-32, its USB programming cable (Kenwood-style two-pin, CH340), and **Chrome or Edge on a computer** (they support Web Serial).\n\n1. Close CHIRP if it's open, plug in the cable and turn the radio on.\n",
+    "total_lines": 147
+  },
+  "summary": "README.md: lines 1–70 of 147 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 70,
+    "total": 147,
+    "next_offset": 70
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\Dcimi\\AppData\\Local\\Temp\\craft-anything-extract-583e63e20219d47d\\wavex-uv32-9.0\\README.md"
+    }
+  ],
+  "links": []
+}

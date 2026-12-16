@@ -1,0 +1,90 @@
+{
+  "id": "ev_6964082dc657c1d932580f1e3be65a95f06ba6c1cd69116867200bc0784e465c",
+  "subject": {
+    "kind": "raw-binary",
+    "sha256": "70d8f96955522fc78226e72eff444682b2d0d9102a1599a7993815beb809cc5f",
+    "name": "wavex-uv32-9.0.bin"
+  },
+  "operation": "core_overview_show",
+  "params": {},
+  "result": {
+    "architecture": "arm",
+    "bits": 32,
+    "counts": {
+      "basic_blocks": 0,
+      "cross_references": 0,
+      "exports": 0,
+      "functions": 0,
+      "functions_with_generated_names": 0,
+      "imports": 0,
+      "instructions": 0,
+      "jump_tables": 0,
+      "strings": 2580,
+      "symbols": 0
+    },
+    "discovered_by": {},
+    "endianness": "little",
+    "entry_point": "0x8001031",
+    "file": "wavex-uv32-9.0.bin",
+    "format": "raw",
+    "image_base": "0x8001031",
+    "info": {},
+    "kind": "executable",
+    "libraries": [],
+    "mitigations": {
+      "canary": null,
+      "code_signature": null,
+      "control_flow_guard": null,
+      "encrypted": null,
+      "fortify": null,
+      "high_entropy_va": null,
+      "no_seh": null,
+      "nx": null,
+      "pie": null,
+      "relro": null,
+      "stripped": false
+    },
+    "section_count": 1,
+    "segments": [
+      {
+        "end": "0x801ef59",
+        "entropy": null,
+        "kind": "code",
+        "name": "code",
+        "perms": "rwx",
+        "size": 122664,
+        "start": "0x8001031"
+      }
+    ],
+    "toolchain_hints": [],
+    "warnings": []
+  },
+  "summary": "raw machine code executable for arm with 0 functions, 2580 strings, 0 imports from 0 libraries.",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "static_analysis_only",
+      "message": "functions reached only through computed pointers or at run time may be missing; absence is not proof"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x8001031",
+      "label": "entry point"
+    }
+  ],
+  "links": []
+}
