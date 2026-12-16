@@ -6,3 +6,15 @@ build/
 *.log
 *.bin
 *.hex
+
+# Local reference & build outputs
+_wavex_ref/
+firmware-rs/target/
+*.bin
+flash-rs/
+
+# Local reference, host tools & build artifacts
+_wavex_ref/
+flash-rs/
+firmware-rs/target/
+*.bin
