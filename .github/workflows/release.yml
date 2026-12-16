@@ -1,0 +1,50 @@
+name: Build & Release Spectral-32
+
+on:
+  push:
+    branches: [ main ]
+    tags: [ "v*" ]
+
+permissions:
+  contents: write
+
+jobs:
+  build-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Rust thumbv6m-none-eabi toolchain
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: thumbv6m-none-eabi
+          components: llvm-tools
+
+      - name: Install cargo-binutils
+        run: cargo install cargo-binutils
+
+      - name: Build spectral-32.bin
+        run: |
+          cargo build --release --manifest-path firmware-rs/Cargo.toml
+          rust-objcopy -O binary firmware-rs/target/thumbv6m-none-eabi/release/spectral-32 spectral-32.bin
+          sha256sum spectral-32.bin > spectral-32.bin.sha256
+          ls -lh spectral-32.bin
+
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: spectral-32-firmware
+          path: |
+            spectral-32.bin
+            spectral-32.bin.sha256
+
+      - name: Publish GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            spectral-32.bin
+            spectral-32.bin.sha256
+            flash_uv32.py
+          generate_release_notes: true
